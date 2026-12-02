@@ -87,8 +87,8 @@
       "targetKey": "/services/led-walls",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-11-17T23:24:04.023Z",
-      "runId": "run-28b6a06b-221b-4152-a9d1-c5ee27fb8f40"
+      "dispatchedAt": "2026-12-02T13:40:19.240Z",
+      "runId": "run-abef462e-4b50-47f6-a74c-444d28001323"
     },
     {
       "taskId": "authority.strategy_blog:event-production-roi-for-planners",
@@ -132,8 +132,8 @@
       "targetKey": "/work/heard-museum-gala",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-11-27T23:57:02.692Z",
-      "runId": "run-1a1e2de5-ef4e-4436-85ba-0feccd2d1173"
+      "dispatchedAt": "2026-12-02T13:40:19.240Z",
+      "runId": "run-18f13d71-0339-447b-8b6c-10df5a67b7bb"
     },
     {
       "taskId": "blog.national.create:product-launch-av-run-of-show",
