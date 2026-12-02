@@ -1,7 +1,7 @@
 {
   "quarter": "2026-Q3",
   "cadenceNote": "Target 22 queued strategy topics (config.topicQueues.strategyMinQueued). ResearchAgent replenishes monthly on the 1st.",
-  "lastTrendingRefresh": "2026-10-01",
+  "lastTrendingRefresh": "2026-12-01",
   "topics": [
     {
       "slug": "when-to-own-vs-rent-event-technology",
@@ -127,10 +127,11 @@
       "title": "Production Change Control When Scope Arrives Late",
       "track": "B",
       "minWords": 1200,
-      "opportunityScore": 81,
+      "opportunityScore": 83,
       "status": "queued",
       "primaryKeyword": "event production change control",
-      "serviceCta": "/contact"
+      "serviceCta": "/contact",
+      "rationale": "Score bumped 2026-12: late scope common in Q4 gala and SKO programs."
     },
     {
       "slug": "how-to-read-an-event-production-proposal",
@@ -147,10 +148,11 @@
       "title": "Internal Stakeholder Alignment for Corporate Galas",
       "track": "B",
       "minWords": 1200,
-      "opportunityScore": 79,
+      "opportunityScore": 83,
       "status": "queued",
       "primaryKeyword": "corporate gala stakeholder alignment",
-      "serviceCta": "/events/galas-awards"
+      "serviceCta": "/events/galas-awards",
+      "rationale": "Score bumped 2026-12: Q4 gala season stakeholder alignment."
     },
     {
       "slug": "measuring-attendee-engagement-from-production",
@@ -187,10 +189,11 @@
       "title": "Procurement Timelines for Flagship Events",
       "track": "B",
       "minWords": 1200,
-      "opportunityScore": 82,
+      "opportunityScore": 84,
       "status": "queued",
       "primaryKeyword": "event production procurement timeline",
-      "serviceCta": "/contact"
+      "serviceCta": "/contact",
+      "rationale": "Score bumped 2026-12: SKO and 2027 annual-meeting vendor lock window."
     },
     {
       "slug": "brand-safety-on-live-camera-and-led",
@@ -385,6 +388,39 @@
       "status": "published",
       "primaryKeyword": "keynote event production partner",
       "serviceCta": "/services/stage"
+    },
+    {
+      "slug": "portfolio-event-production-governance",
+      "title": "Portfolio Event Production Governance (When One Team Runs Twelve Flagships)",
+      "track": "B",
+      "minWords": 1200,
+      "opportunityScore": 89,
+      "status": "queued",
+      "primaryKeyword": "event production portfolio governance",
+      "serviceCta": "/nationwide-event-production",
+      "rationale": "Monthly replenish 2026-12. Enterprise marketing ops standardizing production across SKO, gala, and town-hall tiers. Complements building-a-multi-year-event-production-playbook."
+    },
+    {
+      "slug": "aligning-sales-kickoff-and-annual-meeting-standards",
+      "title": "Aligning Sales Kickoff and Annual Meeting Production Standards",
+      "track": "B",
+      "minWords": 1200,
+      "opportunityScore": 87,
+      "status": "queued",
+      "primaryKeyword": "sales kickoff annual meeting production standards",
+      "serviceCta": "/services/led-walls",
+      "rationale": "Monthly replenish 2026-12. Q4 budget lock for 2027 SKO and annual meetings — executive tiering without pricing claims."
+    },
+    {
+      "slug": "production-coverage-models-for-decentralized-marketing-teams",
+      "title": "Production Coverage Models for Decentralized Marketing Teams",
+      "track": "B",
+      "minWords": 1200,
+      "opportunityScore": 85,
+      "status": "queued",
+      "primaryKeyword": "decentralized marketing event production coverage",
+      "serviceCta": "/contact",
+      "rationale": "Monthly replenish 2026-12. Field marketing vs corporate events ownership; complements content-operations-for-multi-market-events."
     },
     {
       "slug": "production-standards-for-board-and-investor-events",
