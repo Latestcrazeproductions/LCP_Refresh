@@ -1,7 +1,7 @@
 {
   "quarter": "2026-Q3",
   "cadenceNote": "Target 45 queued capture topics (config.topicQueues.nationalCaptureMinQueued). ResearchAgent replenishes monthly on the 1st.",
-  "lastTrendingRefresh": "2026-10-01",
+  "lastTrendingRefresh": "2026-12-01",
   "topics": [
     {
       "slug": "general-session-design-tips",
@@ -341,11 +341,11 @@
       "slug": "hybrid-return-feed-for-remote-presenters",
       "title": "Hybrid Return Feeds for Remote Presenters: What to Test Before Doors",
       "track": "A",
-      "opportunityScore": 76,
+      "opportunityScore": 88,
       "status": "queued",
       "primaryKeyword": "remote presenter return feed",
       "serviceCta": "/blog/hybrid-event-av-checklist",
-      "rationale": "Complements published hybrid-event-av-checklist; do not rewrite that page."
+      "rationale": "Score bumped 2026-12: hybrid return feeds remain a top failure point per industry signals. Complements published hybrid-event-av-checklist; do not rewrite that page."
     },
     {
       "slug": "truck-pack-and-inventory-for-touring-shows",
@@ -405,10 +405,61 @@
       "slug": "gala-dinner-to-program-transition",
       "title": "Gala Dinner-to-Program Transition: Clocks, Lighting, and Comms",
       "track": "A",
-      "opportunityScore": 72,
+      "opportunityScore": 86,
       "status": "queued",
       "primaryKeyword": "gala dinner to program transition",
-      "serviceCta": "/events/galas-awards"
+      "serviceCta": "/events/galas-awards",
+      "rationale": "Score bumped 2026-12: Q4 gala season; complements live corporate-gala-production-guide."
+    },
+    {
+      "slug": "hybrid-audience-question-latency-budget",
+      "title": "Hybrid Audience Question Latency: Budgets Planners Should Put in the Run-of-Show",
+      "track": "A",
+      "opportunityScore": 90,
+      "status": "queued",
+      "primaryKeyword": "hybrid audience q and a latency",
+      "serviceCta": "/blog/hybrid-event-av-checklist",
+      "rationale": "Monthly replenish 2026-12. Q&A return paths and delay budgets for town halls — extends hybrid cluster without rewriting hybrid-event-av-checklist."
+    },
+    {
+      "slug": "asl-and-captioning-specs-for-corporate-streams",
+      "title": "ASL and Captioning Specs for Corporate Livestreams (Without Surprise Vendor Fees)",
+      "track": "A",
+      "opportunityScore": 88,
+      "status": "queued",
+      "primaryKeyword": "corporate livestream captioning asl",
+      "serviceCta": "/services/led-walls",
+      "rationale": "Monthly replenish 2026-12. Accessibility and compliance-adjacent specs for hybrid town halls; long-tail capture only."
+    },
+    {
+      "slug": "sweet-spot-marking-for-presenter-camera-blocks",
+      "title": "Sweet-Spot Marking for Presenter Camera Blocks (Tape, Lights, and Floor Plans)",
+      "track": "A",
+      "opportunityScore": 86,
+      "status": "queued",
+      "primaryKeyword": "presenter camera floor marking",
+      "serviceCta": "/services/stage",
+      "rationale": "Monthly replenish 2026-12. Broadcast-keynote cluster; complements confidence-monitor-placement and published keynote-stage-lighting-for-planners."
+    },
+    {
+      "slug": "power-distribution-map-for-ballroom-load-in",
+      "title": "Power Distribution Map for Ballroom Load-In: What Planners Should Approve",
+      "track": "A",
+      "opportunityScore": 84,
+      "status": "queued",
+      "primaryKeyword": "ballroom event power distribution",
+      "serviceCta": "/services/stage",
+      "rationale": "Monthly replenish 2026-12. Operational depth beyond power-and-rigging-asks-for-venue-contracts; contract-to-load-in bridge."
+    },
+    {
+      "slug": "distributed-rehearsal-workflow-for-multi-time-zone-keynotes",
+      "title": "Distributed Rehearsal Workflow for Multi-Time-Zone Keynotes",
+      "track": "A",
+      "opportunityScore": 83,
+      "status": "queued",
+      "primaryKeyword": "distributed keynote rehearsal workflow",
+      "serviceCta": "/services/led-walls",
+      "rationale": "Monthly replenish 2026-12. Remote exec keynotes and rehearsal blocks; pairs with hybrid-return-feed and streaming-backup topics."
     },
     {
       "slug": "multi-camera-switcher-plan-for-keynotes",
