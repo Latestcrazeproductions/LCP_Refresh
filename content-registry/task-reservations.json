@@ -42,9 +42,9 @@
       "type": "service.faq_refresh",
       "targetKey": "/services/led-walls",
       "status": "in_review",
-      "cadence": "monthly",
-      "dispatchedAt": "2026-12-02T13:43:18.102Z",
-      "runId": "run-205b871d-97cb-4395-8f61-6cb153b80e00"
+      "cadence": "daily",
+      "dispatchedAt": "2026-12-03T17:57:11.308Z",
+      "runId": "run-5bb6e48f-d9ab-49d3-83c6-3754b16419c8"
     },
     {
       "taskId": "blog.national.create:hybrid-event-av-checklist",
@@ -132,8 +132,8 @@
       "targetKey": "/work/heard-museum-gala",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-02T13:40:19.240Z",
-      "runId": "run-18f13d71-0339-447b-8b6c-10df5a67b7bb"
+      "dispatchedAt": "2026-12-03T17:57:11.308Z",
+      "runId": "run-be729961-93de-41ad-a25a-948088b5c13a"
     },
     {
       "taskId": "blog.national.create:product-launch-av-run-of-show",
