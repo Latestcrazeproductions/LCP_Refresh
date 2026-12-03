@@ -2,7 +2,7 @@
 title: Heard Museum Gala — Premium Event Production
 description: Museum gala production case study — ground-supported staging, intelligent lighting, line-array audio, IMAG, and cue-to-cue awards flow for a cultural institution fundraiser.
 track: B
-dateModified: 2026-09-30
+dateModified: 2026-12-03
 eyebrow: Arts / Cultural
 ---
 
@@ -243,11 +243,10 @@ The production team delivered measurable results across guest experience, progra
 - **Load-out completed inside the contracted window** — strike followed the written pull order; museum operations resumed on time with curatorial sign-off on surface photos
 - **Content pipeline stayed ahead of show day** — all six tribute videos and slide decks were in the playback queue 72 hours before doors, with labeled backup media at FOH
 - **Zero unplanned rigging or surface contact** — ground-supported positions and cable mats matched the advance plan; no last-minute stage resize after the 8-week footprint lock
-- **Wireless plan held through the awards block** — morning re-scan caught a campus security carrier; presenter channels were remapped in rehearsal with no dropouts during live cues
+- **Wireless plan held through reception and awards** — show-morning RF scan caught a campus security carrier; presenter channels were remapped in rehearsal with no dropouts during live cues; backup channel map was never needed, but every primary mic had a fallback assigned before doors
 - **Auction-to-awards handoff held dinner service** — lot descriptions finished inside the caterer's dessert hold window; transition to the first honoree landed as a numbered cue, not a floor negotiation
 - **Tribute video transitions held without dead air** — every pre-recorded segment played from the primary queue; video-to-live returns were rehearsed as single numbered cues with lavs open before the last frame faded
 - **Stakeholder roles stayed clear through strike** — facilities, curatorial, and production each had a named owner on comms; no mid-show debates about cable mats or house-light presets
-- **Wireless plan held through reception and awards** — show-morning RF scan caught one new interference source; backup channel map was never needed, but every primary mic had a fallback assigned before doors
 - **Power tie-in matched the advance drawing** — facilities signed off on distro positions at load-in; no mid-show breaker trips or unplanned extension cord runs across guest paths
 
 ## Lessons for museum and cultural galas
@@ -266,6 +265,20 @@ Cultural institution events reward planners who treat the venue like a collabora
 - **Write truck access and strike before load-in day** — campus galas fail when the first case arrives and nobody knows which gate is open; vehicle staging and hard out times belong in the advance packet, not a group text at midnight
 - **Treat RF as a campus problem, not a mic rental** — request security and facilities wireless inventory early; scan at load-in and again before doors when guest density changes the noise floor
 - **Submit a one-line power ask early** — amperage by position, tie-in locations, and generator rules in writing; facilities cannot approve a distro package they cannot map to breakers
+
+## Common questions — museum gala production
+
+**Can we fly truss or hang LED at a museum gala?**  
+Most cultural campuses default to ground-supported staging and lighting unless facilities have signed ceiling load data on file. Assume no overhead rigging in the RFP. Ask which surfaces accept weight, what is off-limits near preserved walls, and who approves ground-support plots. Plan IMAG and scenic height from deck build, not from a pipe that may never get permitted.
+
+**How far out should production meet with facilities and curatorial staff?**  
+Treat **12 weeks out** as the foot-print lock, not the first facility walk. Surface protection, cable paths, rigging rules, and overnight hold should be in writing before you commit scenic dimensions. Curatorial staff should sign off on clearance from cases and sculpture bases before load-in — not during truck push.
+
+**Do shallow museum rooms still need IMAG?**  
+Often yes for the money seats. Rear and side tables at fundraising galas pay the same ticket tier as the front row. Size the camera plot from the farthest paid seat first, then verify the front third. If guests in the back cannot read presenter faces during the awards block, the LED wall alone will not fix shallow sight lines.
+
+**Who owns the clock between dinner service and the awards segment?**  
+The caterer owns plated service and dessert pacing; the show caller owns program timing, auction handoff, and awards order. Put both clocks on one advance timeline with named handoff cues (for example: last lot, lighting rebuild, first honoree). The show caller should not negotiate dessert clearance from the intercom mid-cue.
 
 ## From the floor
 
