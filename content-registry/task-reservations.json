@@ -132,8 +132,8 @@
       "targetKey": "/work/heard-museum-gala",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-08T04:52:03.655Z",
-      "runId": "run-fabb6504-137b-4af2-bc55-73d9dc176483"
+      "dispatchedAt": "2026-12-09T01:43:34.476Z",
+      "runId": "run-b9696123-a445-45c1-a224-cce626c2410b"
     },
     {
       "taskId": "blog.national.create:product-launch-av-run-of-show",
@@ -222,8 +222,8 @@
       "targetKey": "/services/projection",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-11-24T02:47:52.643Z",
-      "runId": "run-13d0c876-1dbc-484e-af48-03a0be8894e3"
+      "dispatchedAt": "2026-12-09T01:43:34.476Z",
+      "runId": "run-360d0fc7-a16e-4ceb-8bbb-3aca13a5081d"
     },
     {
       "taskId": "authority.strategy_blog:post-event-production-debrief",
