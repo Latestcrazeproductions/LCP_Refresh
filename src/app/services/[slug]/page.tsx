@@ -221,6 +221,10 @@ export default async function ServiceDetailPage({ params }: Props) {
                 <Link href="/blog/led-wall-sizing-for-events" className="text-blue-400 hover:text-blue-300 underline">
                   LED wall sizing guide
                 </Link>
+                . Deciding ground stack vs flown rigging? See{' '}
+                <Link href="/blog/ground-supported-vs-flown-led-walls" className="text-blue-400 hover:text-blue-300 underline">
+                  ground-supported vs flown LED walls
+                </Link>
                 . Unsure whether you need IMAG or delay screens? See{' '}
                 <Link href="/blog/when-you-need-imag-and-delay-screens" className="text-blue-400 hover:text-blue-300 underline">
                   when to spec IMAG and delay screens
