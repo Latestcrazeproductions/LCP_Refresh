@@ -323,8 +323,8 @@ export const siteContent = {
             alt: 'Gala awards stage with intelligent lighting rig, audience seating, and scenic washes before doors',
           },
           {
-            src: 'https://images.unsplash.com/photo-1429962714459-bb934a5a40b6?q=80&w=2070&auto=format&fit=crop',
-            alt: 'Key-light and architectural uplighting on a corporate ballroom stage before doors',
+            src: 'https://images.unsplash.com/photo-1540039155733-5bb897311005?q=80&w=2070&auto=format&fit=crop',
+            alt: 'Overhead rig of intelligent moving-head fixtures and color washes on a corporate general session stage',
           },
           {
             src: 'https://images.unsplash.com/photo-1470229722913-7c0e2dbbaf53?q=80&w=2070&auto=format&fit=crop',
