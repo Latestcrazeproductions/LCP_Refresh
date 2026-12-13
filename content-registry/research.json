@@ -1,5 +1,5 @@
 {
-  "lastScanAt": "2026-10-01T20:45:00.000Z",
+  "lastScanAt": "2026-12-02T14:00:00.000Z",
   "lastScanCadence": "monthly",
   "lastCompetitorAuditAt": "2026-10-01T20:45:00.000Z",
   "lastCompetitorAuditQuarter": "2026-Q4",
@@ -8,10 +8,12 @@
   "dataSources": {
     "gscSnapshot": {
       "status": "missing",
-      "note": "No committed export in content-registry/gsc-snapshot/. 2026-08 STATUS.json still pending_export. Trending refresh uses industry signals and published-content delta; GSC-weighted re-ranking deferred until queries.csv lands.",
+      "note": "No committed GSC CSV in content-registry/gsc-snapshot/. Aug 2026 STATUS.json remains pending_export. Impression-weighted re-ranking and position 8–30 opportunities deferred until queries.csv and pages.csv land.",
       "pendingPeriods": [
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10",
+        "2026-11"
       ]
     },
     "salesIntel": {
@@ -82,8 +84,8 @@
       "layer": "national",
       "contentType": "capture",
       "proposedTitle": "Broadcast-Grade Keynote Production: A Planner's Checklist",
-      "trendDirection": "rising",
-      "opportunityScore": 94,
+      "trendDirection": "published-monitor",
+      "opportunityScore": 70,
       "signals": [
         "2026 trend: multi-camera keynotes with separate in-room vs remote audience design",
         "Buyer pain: confidence monitors, remote presenter return feeds, untested playback routes",
@@ -95,11 +97,12 @@
         "Aligns with 2026 multi-camera keynote trend; complements published when-you-need-imag-and-delay-screens",
         "Closes practical gap while /feeds/av-production-corporate-keynotes remains planned",
         "Top Oct 2026 industry signal: executives speak to camera for twelve time zones — broadcast TV standards now baseline",
-        "Competitors publishing multi-camera hybrid and keynote specs; LCP queue item still unpublished",
         "Google Trends (directional): broadcast keynote and multi-camera corporate stream hold elevated Q4 interest",
-        "Pairs with queued confidence-monitor-placement and hybrid-return-feed topics"
+        "Pairs with queued confidence-monitor-placement and hybrid-return-feed topics",
+        "Published — registry live 2026 scan; monitor GSC when snapshot lands.",
+        "Promote /feeds/av-production-corporate-keynotes create to service priority."
       ],
-      "cannibalizationNotes": "Safe — long-tail 'broadcast keynote production'. Do not target 'conference production company' head term. Link to /services/led-walls and /services/stage."
+      "cannibalizationNotes": "Published — do not assign again. faq_refresh if GSC impressions climb."
     },
     {
       "slug": "event-production-roi-for-planners",
@@ -274,8 +277,8 @@
       "layer": "national",
       "contentType": "capture",
       "proposedTitle": "House AV vs Production Vendor: How to Split Scope Without Gaps",
-      "trendDirection": "rising",
-      "opportunityScore": 91,
+      "trendDirection": "published-monitor",
+      "opportunityScore": 68,
       "signals": [
         "Queued score 83; brief exists; evergreen commercial-investigation adjacent to hire-vs-in-house strategy blog",
         "Buyer pain: scope gaps at hotel ballrooms and convention centers",
@@ -284,7 +287,7 @@
         "Evergreen buyer pain with no LCP published page; competitors rank on house-AV comparison content",
         "Aligns with Track B vendor-scorecards and proposal-reading topics in strategy queue"
       ],
-      "cannibalizationNotes": "Safe — scope/decision content. CTA to /services. Do not compete with /feeds/av-production head term."
+      "cannibalizationNotes": "Published — monitor only."
     },
     {
       "slug": "load-in-timeline-for-hotel-ballrooms",
@@ -399,19 +402,8 @@
       "keyword": null,
       "targetUrl": null,
       "description": "No GSC snapshot in content-registry/gsc-snapshot/. Cannot rank by impressions, position 8–30 opportunities, or high-impression/low-CTR pages.",
-      "recommendedAction": "Export GSC queries + pages CSV to content-registry/gsc-snapshot/2026-08/ before the next monthly cadence.",
+      "recommendedAction": "Export GSC queries + pages CSV for 2026-11 (and backfill 2026-08 through 2026-10) into content-registry/gsc-snapshot/ before January content assignment.",
       "cannibalizationRisk": null
-    },
-    {
-      "id": "tam-corporate-event-production",
-      "type": "keyword_tam_no_page",
-      "severity": "high",
-      "layer": "national",
-      "keyword": "corporate event production",
-      "targetUrl": "/services/event-production",
-      "description": "keywordTAM.json targets /services/event-production, which does not exist in pages.jsonl or the live site. Matrix aliases include this term on /feeds/event-production only.",
-      "recommendedAction": "Route corporate-event intent to /nationwide-event-production (hub) until a dedicated feed ships; do not create a competing /services/event-production head page.",
-      "cannibalizationRisk": "medium"
     },
     {
       "id": "tam-conference-av-production",
@@ -420,85 +412,9 @@
       "layer": "national",
       "keyword": "conference av production",
       "targetUrl": null,
-      "description": "Head-term gap with no registry URL. Closest matrix match is /feeds/conference-production (conference production company) and /feeds/av-production-corporate-conferences.",
-      "recommendedAction": "Prioritize /feeds/conference-production and /feeds/av-production-corporate-conferences; add targetUrl to keywordTAM.json after human review.",
+      "description": "keywordTAM.json has no targetUrl. Closest matrix owners: /feeds/conference-production (conference production company) and /feeds/av-production-corporate-conferences.",
+      "recommendedAction": "After human review, set targetUrl to /feeds/conference-production and alias in feed meta. Do not create a fourth tier-1 head page.",
       "cannibalizationRisk": "low"
-    },
-    {
-      "id": "tam-led-wall-rental",
-      "type": "keyword_tam_no_page",
-      "severity": "medium",
-      "layer": "national",
-      "keyword": "led wall rental",
-      "targetUrl": null,
-      "description": "No dedicated landing page. Live /services/led-walls exists but lacks registry keyword; matrix head page /feeds/led-walls is planned.",
-      "recommendedAction": "Ship /feeds/led-walls for head-term ownership. Keep /services/led-walls on supporting keyword only (see cannibalizationFlags).",
-      "cannibalizationRisk": "high"
-    },
-    {
-      "id": "tam-av-production-services",
-      "type": "keyword_tam_no_page",
-      "severity": "medium",
-      "layer": "national",
-      "keyword": "av production services",
-      "targetUrl": null,
-      "description": "Commercial-intent variant of AV head term with no mapped URL.",
-      "recommendedAction": "Prioritize /feeds/av-production creation; capture 'services' modifier in meta description, not a separate URL.",
-      "cannibalizationRisk": "medium"
-    },
-    {
-      "id": "registry-live-missing-keywords",
-      "type": "registry_metadata_gap",
-      "severity": "medium",
-      "layer": "mixed",
-      "keyword": null,
-      "targetUrl": null,
-      "description": "8 live service/geo/blog pages lack keyword fields in pages.jsonl, blocking gap-to-assignment tracking.",
-      "recommendedAction": "Assign secondary/supporting keywords to live pages in this scan; reserve head terms for /feeds/* matrix pages.",
-      "cannibalizationRisk": null,
-      "affectedUrls": [
-        "/phoenix-av-production",
-        "/services/led-walls",
-        "/services/lighting",
-        "/services/stage",
-        "/services/audio",
-        "/services/scenic",
-        "/services/projection",
-        "/blog/corporate-gala-production-guide"
-      ]
-    },
-    {
-      "id": "coverage-phase1-head-services",
-      "type": "coverage_gap",
-      "severity": "high",
-      "layer": "national",
-      "keyword": null,
-      "targetUrl": null,
-      "description": "All 3 tier-1 head-service matrix pages (/feeds/av-production, /feeds/conference-production, /feeds/event-production) remain planned with nextAction create. Zero national head-service pages are live beyond the nationwide hub.",
-      "recommendedAction": "Create /feeds/av-production and /feeds/conference-production in Phase 1. Hold /feeds/event-production — hub owns 'event production company'.",
-      "cannibalizationRisk": "high"
-    },
-    {
-      "id": "coverage-markets-index",
-      "type": "coverage_gap",
-      "severity": "medium",
-      "layer": "national",
-      "keyword": "event production markets",
-      "targetUrl": "/markets",
-      "description": "Markets index is planned but not live. Required before Phase 2 geo expansion per BUILD_PLAN.md.",
-      "recommendedAction": "Queue /markets for creation after first two head-service feeds.",
-      "cannibalizationRisk": "low"
-    },
-    {
-      "id": "coverage-geo-deferred",
-      "type": "phase_gate",
-      "severity": "info",
-      "layer": "geo",
-      "keyword": null,
-      "targetUrl": null,
-      "description": "66 geo matrix pages planned; only /phoenix-av-production is live. config.allowNewGeoSites is false — geo creation correctly deferred until Phase 2.",
-      "recommendedAction": "Refresh /phoenix-av-production metadata now; defer city feed creation until Phase 2 gate opens.",
-      "cannibalizationRisk": null
     },
     {
       "id": "coverage-conference-production-head",
@@ -507,8 +423,8 @@
       "layer": "national",
       "keyword": "conference production company",
       "targetUrl": "/feeds/conference-production",
-      "description": "Last remaining tier-1 head-service matrix page not live. /feeds/av-production and /feeds/event-production shipped since August scan.",
-      "recommendedAction": "Prioritize /feeds/conference-production creation in Phase 1 service sprint.",
+      "description": "Last tier-1 head-service matrix page still planned. /feeds/av-production and /feeds/event-production are live.",
+      "recommendedAction": "Prioritize /feeds/conference-production create in Phase 1 service sprint; pair with /feeds/av-production-corporate-conferences.",
       "cannibalizationRisk": "medium"
     },
     {
@@ -518,8 +434,8 @@
       "layer": "national",
       "keyword": null,
       "targetUrl": null,
-      "description": "6 of 7 tier-2 core-service feeds remain planned (/feeds/event-lighting, /feeds/staging, /feeds/audio-systems, /feeds/projection-mapping, /feeds/scenic-design, /feeds/stage-design). Only /feeds/led-walls is live.",
-      "recommendedAction": "After conference-production head page, queue /feeds/event-lighting and /feeds/staging — live /services/lighting and /services/stage are supporting pages only.",
+      "description": "6 of 7 tier-2 core-service feeds remain planned. Only /feeds/led-walls is live among core-service patterns.",
+      "recommendedAction": "Queue /feeds/event-lighting and /feeds/staging after conference-production head page. /services/* remain supporting only.",
       "cannibalizationRisk": "medium",
       "affectedUrls": [
         "/feeds/event-lighting",
@@ -531,15 +447,26 @@
       ]
     },
     {
-      "id": "tam-led-wall-rental-alias",
-      "type": "keyword_tam_alias",
-      "severity": "low",
+      "id": "coverage-markets-index",
+      "type": "coverage_gap",
+      "severity": "medium",
       "layer": "national",
-      "keyword": "led wall rental",
-      "targetUrl": "/feeds/led-walls",
-      "description": "Head term now has live target at /feeds/led-walls (keyword 'led walls for events'). Alias 'led wall rental' should appear in meta/aliases, not a separate URL.",
-      "recommendedAction": "faq_refresh /feeds/led-walls to include 'led wall rental' in description. Keep /services/led-walls on supporting keyword 'LED wall event production' only.",
-      "cannibalizationRisk": "high"
+      "keyword": "event production markets",
+      "targetUrl": "/markets",
+      "description": "Markets index is planned but not live. Required before Phase 2 geo expansion per BUILD_PLAN.md.",
+      "recommendedAction": "Queue /markets for creation after /feeds/conference-production.",
+      "cannibalizationRisk": "low"
+    },
+    {
+      "id": "coverage-geo-deferred",
+      "type": "phase_gate",
+      "severity": "info",
+      "layer": "geo",
+      "keyword": null,
+      "targetUrl": null,
+      "description": "66 geo matrix pages planned; live geo trackable URLs are /phoenix-av-production plus geo-layer blogs (Phoenix hybrid, Scottsdale venues). config.allowNewGeoSites is false.",
+      "recommendedAction": "Refresh /phoenix-av-production metadata; defer city feed creation until Phase 2 gate opens.",
+      "cannibalizationRisk": null
     },
     {
       "id": "registry-nav-keywords-empty",
@@ -548,20 +475,31 @@
       "layer": "national",
       "keyword": null,
       "targetUrl": null,
-      "description": "10 live navigation/utility pages intentionally lack keywords (/, /services, /events, /about, /contact, /digital-signage, /privacy, /terms, /blog, /work, /resources). Not SEO landing pages.",
-      "recommendedAction": "No action — by design. Gap tracking applies to service, event, blog, hub, geo, and authority types only.",
+      "description": "11 live navigation/utility pages intentionally lack keywords. Trackable service, blog, hub, and geo pages all have keywords assigned.",
+      "recommendedAction": "No action — by design.",
       "cannibalizationRisk": null
     },
     {
-      "id": "content-queue-near-target",
-      "type": "queue_status",
-      "severity": "info",
+      "id": "topic-queue-stale-published",
+      "type": "queue_hygiene",
+      "severity": "medium",
       "layer": "national",
       "keyword": null,
       "targetUrl": null,
-      "description": "National capture queue at 44/45 queued; strategy queue at 20/22 queued. topic_queue_replenish due on monthly 1st if not already run.",
-      "recommendedAction": "Run research.topic_queue_replenish to top up +5 national / +3 strategy for November cadence.",
+      "description": "18 topics remain status=queued in topic JSON but already have live /blog/{slug} registry rows (e.g. broadcast-keynote-production-checklist, house-av-vs-production-vendor-scope). Inflates queue counts and risks duplicate assignments.",
+      "recommendedAction": "Planner or orchestrator should mark published topics status=published. Remaining unpublished queue: 49 topics.",
       "cannibalizationRisk": null
+    },
+    {
+      "id": "tam-head-term-hub-vs-feed",
+      "type": "keyword_tam_alias",
+      "severity": "low",
+      "layer": "national",
+      "keyword": "event production company",
+      "targetUrl": "/nationwide-event-production",
+      "description": "keywordTAM routes head term to hub; /feeds/event-production is live on corporate event production alias. Cannibalization guard required.",
+      "recommendedAction": "Keep hub as head-term owner; /feeds/event-production holds corporate modifier only (see cannibalizationFlags).",
+      "cannibalizationRisk": "high"
     }
   ],
   "competitorNotes": [
@@ -608,7 +546,7 @@
   ],
   "priorityQueue": [
     {
-      "rank": 2,
+      "rank": 1,
       "url": "/feeds/conference-production",
       "keyword": "conference production company",
       "layer": "national",
@@ -616,35 +554,11 @@
       "pattern": "head-service",
       "phase": 1,
       "nextAction": "create",
-      "opportunityScore": 90,
-      "rationale": "Tier-1 head term; closes 'conference av production' TAM gap when paired with event-variant feed."
-    },
-    {
-      "rank": 1,
-      "url": "/feeds/av-production",
-      "keyword": "av production company",
-      "layer": "national",
-      "type": "service",
-      "pattern": "head-service",
-      "phase": 1,
-      "nextAction": "create",
       "opportunityScore": 92,
-      "rationale": "Tier-1 head term; no live page; no cannibalization conflict; keywordTAM gap for 'av production services' resolves here."
+      "rationale": "Sole remaining tier-1 head feed not live; closes conference av production TAM gap when aliased."
     },
     {
-      "rank": 3,
-      "url": "/feeds/led-walls",
-      "keyword": "led walls for events",
-      "layer": "national",
-      "type": "service",
-      "pattern": "core-service",
-      "phase": 1,
-      "nextAction": "create",
-      "opportunityScore": 85,
-      "rationale": "Core service head page; resolves 'led wall rental' TAM gap; live /services/led-walls remains supporting only."
-    },
-    {
-      "rank": 4,
+      "rank": 2,
       "url": "/feeds/av-production-corporate-conferences",
       "keyword": "av production corporate conferences",
       "layer": "national",
@@ -652,121 +566,8 @@
       "pattern": "head-service-event",
       "phase": 1,
       "nextAction": "create",
-      "opportunityScore": 78,
-      "rationale": "High-intent long tail; supports conference AV TAM gap without competing with head terms."
-    },
-    {
-      "rank": 5,
-      "url": "/markets",
-      "keyword": "event production markets",
-      "layer": "national",
-      "type": "index",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "opportunityScore": 72,
-      "rationale": "Phase 2 geo gate dependency; index page for nationwide footprint."
-    },
-    {
-      "rank": 6,
-      "url": "/blog/corporate-gala-production-guide",
-      "keyword": "corporate gala production guide",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "keyword_refresh",
-      "opportunityScore": 70,
-      "rationale": "Live capture blog missing registry keyword; aligns with /events/galas-awards and planned gala feeds."
-    },
-    {
-      "rank": 7,
-      "url": "/phoenix-av-production",
-      "keyword": "event production phoenix",
-      "layer": "geo",
-      "type": "geo_landing",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "keyword_refresh",
-      "opportunityScore": 68,
-      "rationale": "Only live geo page; keywordTAM target assigned; geo creation otherwise deferred."
-    },
-    {
-      "rank": 8,
-      "url": "/feeds/event-lighting",
-      "keyword": "event lighting for corporate events",
-      "layer": "national",
-      "type": "service",
-      "pattern": "core-service",
-      "phase": 1,
-      "nextAction": "create",
-      "opportunityScore": 65,
-      "rationale": "Core service with live /services/lighting supporting page; no head-term conflict."
-    },
-    {
-      "rank": 11,
-      "url": "/blog/building-a-multi-year-event-production-playbook",
-      "keyword": "event production playbook",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "track": "B",
-      "opportunityScore": 90,
-      "rationale": "Q4 budget-lock trending strategy topic; Track B executive playbook intent."
-    },
-    {
-      "rank": 9,
-      "url": "/blog/broadcast-keynote-production-checklist",
-      "keyword": "broadcast keynote production",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "track": "A",
-      "opportunityScore": 94,
-      "rationale": "Oct 2026 top trending capture topic — broadcast-grade keynote cluster; queued, brief pending."
-    },
-    {
-      "rank": 4,
-      "url": "/blog/production-standards-for-board-and-investor-events",
-      "keyword": "board meeting event production standards",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "track": "B",
-      "opportunityScore": 89,
-      "rationale": "New 2026-10 strategy topic; brief ready; board/investor governance tier."
-    },
-    {
-      "rank": 6,
-      "url": "/blog/streaming-backup-and-failover-for-corporate-livestreams",
-      "keyword": "corporate livestream backup failover",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "track": "A",
-      "opportunityScore": 87,
-      "rationale": "New 2026-10 capture topic; brief ready; hybrid failover gap."
-    },
-    {
-      "rank": 7,
-      "url": "/blog/governing-vendor-consolidation-for-event-technology",
-      "keyword": "event technology vendor consolidation",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "track": "B",
-      "opportunityScore": 88,
-      "rationale": "New 2026-10 strategy topic; brief ready; procurement consolidation governance."
+      "opportunityScore": 80,
+      "rationale": "Supports conference AV long-tail; no head-term conflict with live /feeds/av-production."
     },
     {
       "rank": 3,
@@ -778,10 +579,10 @@
       "phase": 1,
       "nextAction": "create",
       "opportunityScore": 84,
-      "rationale": "Aligns with broadcast-keynote checklist queue and published keynote content cluster."
+      "rationale": "Service feed for published keynote blog cluster; broadcast checklist is live."
     },
     {
-      "rank": 5,
+      "rank": 4,
       "url": "/feeds/staging",
       "keyword": "corporate event staging",
       "layer": "national",
@@ -790,22 +591,97 @@
       "phase": 1,
       "nextAction": "create",
       "opportunityScore": 76,
-      "rationale": "Core service feed; live /services/stage supporting keyword assigned this scan."
+      "rationale": "Tier-2 core feed; /services/stage is supporting only."
     },
     {
-      "rank": 10,
-      "url": "/blog/house-av-vs-production-vendor-scope",
-      "keyword": "house av vs production vendor",
+      "rank": 5,
+      "url": "/feeds/event-lighting",
+      "keyword": "event lighting for corporate events",
+      "layer": "national",
+      "type": "service",
+      "pattern": "core-service",
+      "phase": 1,
+      "nextAction": "create",
+      "opportunityScore": 74,
+      "rationale": "Tier-2 core feed; pairs with live general-session and keynote capture blogs."
+    },
+    {
+      "rank": 6,
+      "url": "/markets",
+      "keyword": "event production markets",
+      "layer": "national",
+      "type": "index",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "opportunityScore": 70,
+      "rationale": "Phase 2 geo gate dependency."
+    },
+    {
+      "rank": 7,
+      "url": "/feeds/av-production",
+      "keyword": "av production company",
+      "layer": "national",
+      "type": "service",
+      "pattern": "head-service",
+      "phase": 1,
+      "nextAction": "faq_refresh",
+      "opportunityScore": 68,
+      "rationale": "Live tier-1 head feed — refresh FAQ and case-study modules per competitor-scan Q4 patterns."
+    },
+    {
+      "rank": 8,
+      "url": "/feeds/led-walls",
+      "keyword": "led walls for events",
+      "layer": "national",
+      "type": "service",
+      "pattern": "core-service",
+      "phase": 1,
+      "nextAction": "faq_refresh",
+      "opportunityScore": 66,
+      "rationale": "Live core feed — add led wall rental alias in meta; link led-wall-sizing blog."
+    },
+    {
+      "rank": 9,
+      "url": "/blog/production-standards-for-board-and-investor-events",
+      "keyword": "board meeting event production standards",
       "layer": "national",
       "type": "blog",
       "pattern": null,
       "phase": 1,
       "nextAction": "create",
-      "opportunityScore": 91,
-      "rationale": "Q4 RFP season trending capture; scope-split buyer pain; brief exists."
+      "track": "B",
+      "opportunityScore": 89,
+      "rationale": "Top unpublished queued strategy topic; brief exists; no live page."
     },
     {
       "rank": 10,
+      "url": "/blog/governing-vendor-consolidation-for-event-technology",
+      "keyword": "event technology vendor consolidation",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "B",
+      "opportunityScore": 88,
+      "rationale": "Q4 procurement governance; complements published standardize-av-vendors blog."
+    },
+    {
+      "rank": 11,
+      "url": "/blog/streaming-backup-and-failover-for-corporate-livestreams",
+      "keyword": "corporate livestream backup failover",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "A",
+      "opportunityScore": 87,
+      "rationale": "Top unpublished capture topic; extends live hybrid-event-av-checklist cluster."
+    },
+    {
+      "rank": 12,
       "url": "/nationwide-event-production",
       "keyword": "event production company",
       "layer": "national",
@@ -814,7 +690,7 @@
       "phase": 1,
       "nextAction": "refresh",
       "opportunityScore": 65,
-      "rationale": "Hub owns head term per keywordTAM; keyword assigned this scan. Quarterly refresh due."
+      "rationale": "Hub owns head term; quarterly refresh with case-study density per SERP audit."
     }
   ],
   "lastScanTask": "research.keyword_gap_scan",
@@ -825,45 +701,50 @@
       "note": "No GSC CSV committed. Impression- and CTR-based prioritization deferred until next export per SEO_OPS_RUNBOOK.md.",
       "pendingPeriods": [
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10",
+        "2026-11"
       ],
       "expectedPaths": [
         "content-registry/gsc-snapshot/2026-08/",
-        "content-registry/gsc-snapshot/2026-09/"
+        "content-registry/gsc-snapshot/2026-09/",
+        "content-registry/gsc-snapshot/2026-10/",
+        "content-registry/gsc-snapshot/2026-11/"
       ]
     },
     "matrixPages": 1110,
-    "registryPages": 1140,
-    "livePages": 29,
-    "plannedPages": 1111,
-    "keywordTAMTerms": 6,
+    "registryPages": 1188,
+    "livePages": 80,
+    "plannedPages": 1108,
+    "keywordTAMTerms": 9,
     "matrixRegistryAligned": true,
-    "liveBlogs": 30,
-    "queuedCaptureTopics": 44,
-    "queuedStrategyTopics": 20
+    "liveBlogs": 49,
+    "queuedCaptureTopics": 45,
+    "queuedStrategyTopics": 22,
+    "topicQueueStalePublished": 18,
+    "topicQueueUnpublished": 49
   },
   "coverageSummary": {
     "phase": 1,
     "geoExpansionBlocked": true,
-    "liveToPlannedRatio": "29/1111",
+    "liveToPlannedRatio": "80/1108",
     "phase1NationalHeadCorePlanned": 10,
-    "phase1NationalHeadCoreLive": 0,
-    "keywordTAMWithLiveTarget": 2,
-    "keywordTAMWithoutPage": 4,
-    "livePagesMissingKeyword": 8,
-    "headTermCannibalizationFlags": 1,
+    "phase1NationalHeadCoreLive": 3,
+    "keywordTAMWithLiveTarget": 8,
+    "keywordTAMWithoutPage": 1,
+    "livePagesMissingKeyword": 0,
+    "headTermCannibalizationFlags": 3,
     "phase1HeadServiceLive": 2,
     "phase1HeadServicePlanned": 1,
     "liveTrackablePagesMissingKeyword": 0,
     "progressSinceLastScan": {
-      "lastScanAt": "2026-08-01T17:06:00.000Z",
-      "feedsShipped": [
-        "/feeds/av-production",
-        "/feeds/event-production",
-        "/feeds/led-walls"
+      "lastScanAt": "2026-10-01T20:45:00.000Z",
+      "livePagesDelta": 51,
+      "liveBlogsDelta": 19,
+      "feedsStillTier1Gap": [
+        "/feeds/conference-production"
       ],
-      "blogsPublished": 30,
-      "registryKeywordsAssigned": 12
+      "topicQueueHygiene": "18 queued topics already live — mark published to free planner slots"
     }
   },
   "cannibalizationFlags": [
@@ -886,24 +767,6 @@
       "resolution": "National head term routes to /feeds/av-production. Phoenix page keeps geo modifier 'event production phoenix' — no overlap."
     },
     {
-      "keyword": "event production company",
-      "ownerUrl": "/nationwide-event-production",
-      "conflictUrl": "/feeds/event-production",
-      "resolution": "Hub owns head term per keywordTAM.json (keyword now assigned on hub). /feeds/event-production keeps 'corporate event production' — matrix alias, not competing H1."
-    },
-    {
-      "keyword": "led wall rental",
-      "ownerUrl": "/feeds/led-walls",
-      "conflictUrl": "/services/led-walls",
-      "resolution": "/feeds/led-walls now live and owns head term. /services/led-walls keeps supporting keyword 'LED wall event production' only. Add 'led wall rental' to feed meta aliases."
-    },
-    {
-      "keyword": "av production company",
-      "ownerUrl": "/feeds/av-production",
-      "conflictUrl": "/phoenix-av-production",
-      "resolution": "National head term routes to /feeds/av-production (live). Phoenix page keeps geo modifier 'event production phoenix' — no overlap."
-    },
-    {
       "keyword": "corporate event production in phoenix",
       "ownerUrl": "/phoenix-av-production",
       "conflictUrl": null,
@@ -916,20 +779,9 @@
     "nationalCaptureTarget": 45,
     "strategyQueued": 22,
     "strategyTarget": 22,
-    "newTopicsAdded": {
-      "national": [
-        "streaming-backup-and-failover-for-corporate-livestreams"
-      ],
-      "strategy": [
-        "production-standards-for-board-and-investor-events",
-        "governing-vendor-consolidation-for-event-technology"
-      ]
-    },
-    "briefsWritten": [
-      "streaming-backup-and-failover-for-corporate-livestreams",
-      "production-standards-for-board-and-investor-events",
-      "governing-vendor-consolidation-for-event-technology"
-    ]
+    "stalePublishedQueued": 18,
+    "unpublishedQueued": 49,
+    "recommendedAction": "Mark 18 published slugs as status=published before next topic_queue_replenish; true backlog is 49 topics."
   },
   "lastTrendingTask": "research.trending_topics"
 }
