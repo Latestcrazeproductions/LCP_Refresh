@@ -1,5 +1,5 @@
 {
-  "lastScanAt": "2026-10-01T20:45:00.000Z",
+  "lastScanAt": "2026-12-02T13:45:00.000Z",
   "lastScanCadence": "monthly",
   "lastCompetitorAuditAt": "2026-10-01T20:45:00.000Z",
   "lastCompetitorAuditQuarter": "2026-Q4",
@@ -25,7 +25,7 @@
     },
     "industrySignals": {
       "status": "reviewed",
-      "reviewedAt": "2026-10-01",
+      "reviewedAt": "2026-12-01",
       "sources": [
         "AV industry 2026 trend roundups (hybrid baseline, immersive stage design, broadcast-grade keynotes, ROI accountability)",
         "Competitor content patterns on hybrid checklists and multi-camera keynote specs",
@@ -34,7 +34,9 @@
         "2026 AV industry consensus: hybrid as two parallel productions (not webcam-on-stage); broadcast-grade keynotes with camera-optimized lighting and redundant internet",
         "Q4 enterprise calendar: gala/awards season, SKO and annual-meeting budget lock, vendor RFP and scorecard cycles",
         "Competitor content patterns: multi-camera hybrid guides, house-AV scope splits, confidence-monitor and return-feed specs",
-        "Five topics published since Aug trending scan: hybrid-event-av-checklist, general-session-design-tips, phoenix-hybrid-event-production-guide, when-to-own-vs-rent-event-technology, production-kpis-for-annual-meetings"
+        "Five topics published since Aug trending scan: hybrid-event-av-checklist, general-session-design-tips, phoenix-hybrid-event-production-guide, when-to-own-vs-rent-event-technology, production-kpis-for-annual-meetings",
+        "Dec 2026: hybrid Q&A latency and accessibility specs rising in competitor capture content; portfolio governance and SKO/annual-meeting alignment fit Q4 2027 budget lock",
+        "GSC snapshot still missing — opportunityScore re-ranks use industry signals and competitor patterns only (directional)"
       ]
     }
   },
@@ -340,7 +342,9 @@
       "proposedTitle": "Hybrid Return Feeds for Remote Presenters: What to Test Before Doors",
       "trendDirection": "rising",
       "opportunityScore": 88,
+      "trendDirection": "rising",
       "signals": [
+        "Score re-ranked 2026-12 to 88",
         "2026 industry framing: hybrid is two parallel productions — return feeds are a documented failure point",
         "Complements published hybrid-event-av-checklist; extends hybrid cluster without rewriting that page",
         "Google Trends (directional): remote presenter and hybrid return feed terms steady post-summer"
@@ -388,6 +392,46 @@
         "Enterprise RFP cycles align with Q4 trending refresh"
       ],
       "cannibalizationNotes": "Safe — timeline/strategy intent. CTA to /contact."
+    },
+    {
+      "slug": "hybrid-audience-question-latency-budget",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Hybrid Audience Question Latency: Budgets Planners Should Put in the Run-of-Show",
+      "trendDirection": "rising",
+      "opportunityScore": 90,
+      "signals": [
+        "New 2026-12 capture topic; top score in December replenish batch",
+        "Hybrid Q&A latency a documented pain point in industry hybrid roundups",
+        "Brief ready; extends hybrid cluster"
+      ],
+      "cannibalizationNotes": "Long-tail hybrid Q&A only. Link to hybrid-event-av-checklist. No city names."
+    },
+    {
+      "slug": "portfolio-event-production-governance",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Portfolio Event Production Governance (When One Team Runs Twelve Flagships)",
+      "trendDirection": "steady-rising",
+      "opportunityScore": 89,
+      "signals": [
+        "New 2026-12 strategy topic; Q4 enterprise portfolio standardization",
+        "Brief ready; complements multi-year playbook queue leader"
+      ],
+      "cannibalizationNotes": "Strategy governance. No pricing claims. No city names."
+    },
+    {
+      "slug": "asl-and-captioning-specs-for-corporate-streams",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "ASL and Captioning Specs for Corporate Livestreams (Without Surprise Vendor Fees)",
+      "trendDirection": "rising",
+      "opportunityScore": 88,
+      "signals": [
+        "New 2026-12 capture topic; accessibility specs gap in hybrid cluster",
+        "Brief ready"
+      ],
+      "cannibalizationNotes": "Long-tail accessibility capture. No head-term conflict."
     }
   ],
   "gaps": [
@@ -559,8 +603,8 @@
       "layer": "national",
       "keyword": null,
       "targetUrl": null,
-      "description": "National capture queue at 44/45 queued; strategy queue at 20/22 queued. topic_queue_replenish due on monthly 1st if not already run.",
-      "recommendedAction": "Run research.topic_queue_replenish to top up +5 national / +3 strategy for November cadence.",
+      "description": "National capture queue at 50/45 queued; strategy queue at 25/22 queued after 2026-12 monthly replenish (+5 national, +3 strategy for next-month cadence).",
+      "recommendedAction": "Content agents consume queues; next replenish due 2027-01-01.",
       "cannibalizationRisk": null
     }
   ],
@@ -717,6 +761,32 @@
       "rationale": "Q4 budget-lock trending strategy topic; Track B executive playbook intent."
     },
     {
+      "rank": 2,
+      "url": "/blog/hybrid-audience-question-latency-budget",
+      "keyword": "hybrid audience q and a latency",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "A",
+      "opportunityScore": 90,
+      "rationale": "Dec 2026 top new capture topic; hybrid Q&A latency brief ready."
+    },
+    {
+      "rank": 3,
+      "url": "/blog/portfolio-event-production-governance",
+      "keyword": "event production portfolio governance",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "B",
+      "opportunityScore": 89,
+      "rationale": "Dec 2026 top new strategy topic; portfolio governance brief ready."
+    },
+    {
       "rank": 9,
       "url": "/blog/broadcast-keynote-production-checklist",
       "keyword": "broadcast keynote production",
@@ -817,7 +887,7 @@
       "rationale": "Hub owns head term per keywordTAM; keyword assigned this scan. Quarterly refresh due."
     }
   ],
-  "lastScanTask": "research.keyword_gap_scan",
+  "lastScanTask": "research.topic_queue_replenish",
   "scanInputs": {
     "gscSnapshot": {
       "status": "missing",
@@ -839,8 +909,8 @@
     "keywordTAMTerms": 6,
     "matrixRegistryAligned": true,
     "liveBlogs": 30,
-    "queuedCaptureTopics": 44,
-    "queuedStrategyTopics": 20
+    "queuedCaptureTopics": 50,
+    "queuedStrategyTopics": 25
   },
   "coverageSummary": {
     "phase": 1,
@@ -910,25 +980,39 @@
       "resolution": "Geo alias for Phoenix page — include in meta description alongside primary keyword 'event production phoenix'. Not a separate URL."
     }
   ],
-  "lastReplenishAt": "2026-10-01T20:00:00.000Z",
+  "lastReplenishAt": "2026-12-02T13:45:00.000Z",
   "topicQueueStatus": {
-    "nationalCaptureQueued": 45,
+    "nationalCaptureQueued": 50,
     "nationalCaptureTarget": 45,
-    "strategyQueued": 22,
+    "strategyQueued": 25,
     "strategyTarget": 22,
     "newTopicsAdded": {
       "national": [
-        "streaming-backup-and-failover-for-corporate-livestreams"
+        "hybrid-audience-question-latency-budget",
+        "asl-and-captioning-specs-for-corporate-streams",
+        "sweet-spot-marking-for-presenter-camera-blocks",
+        "power-distribution-map-for-ballroom-load-in",
+        "distributed-rehearsal-workflow-for-multi-time-zone-keynotes"
       ],
       "strategy": [
-        "production-standards-for-board-and-investor-events",
-        "governing-vendor-consolidation-for-event-technology"
+        "portfolio-event-production-governance",
+        "aligning-sales-kickoff-and-annual-meeting-standards",
+        "production-coverage-models-for-decentralized-marketing-teams"
       ]
     },
+    "scoresReranked": [
+      "hybrid-return-feed-for-remote-presenters",
+      "gala-dinner-to-program-transition",
+      "production-change-control-for-late-scope",
+      "internal-stakeholder-alignment-for-galas",
+      "procurement-timelines-for-flagship-events"
+    ],
     "briefsWritten": [
-      "streaming-backup-and-failover-for-corporate-livestreams",
-      "production-standards-for-board-and-investor-events",
-      "governing-vendor-consolidation-for-event-technology"
+      "hybrid-audience-question-latency-budget",
+      "portfolio-event-production-governance",
+      "asl-and-captioning-specs-for-corporate-streams",
+      "aligning-sales-kickoff-and-annual-meeting-standards",
+      "sweet-spot-marking-for-presenter-camera-blocks"
     ]
   },
   "lastTrendingTask": "research.trending_topics"
