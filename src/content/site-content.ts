@@ -137,8 +137,8 @@ export const siteContent = {
             alt: 'Ultra-wide seamless LED backdrop behind a presenter at a corporate general session',
           },
           {
-            src: 'https://images.unsplash.com/photo-1516450360412-c074710272a4?q=80&w=2070&auto=format&fit=crop',
-            alt: 'Ground-stacked LED wall panels flanking a keynote stage with clean sight lines from the floor',
+            src: 'https://images.unsplash.com/photo-1772587001625-1bbcccb2f030?q=80&w=2070&auto=format&fit=crop',
+            alt: 'Keynote presenter at a lectern with an ultra-wide LED wall and IMAG zones set for broadcast during rehearsal',
           },
         ] as Array<{ src: string; alt: string }>,
         details: {
