@@ -274,24 +274,14 @@ export const siteContent = {
               'Four to six weeks covers most single-market keynotes with standard rigging — send room dimensions and load-in constraints early so we can flag truck dock or ceiling issues before you sign. Multi-market tours or custom aspect builds with full-field calibration windows need 8–12 weeks. Q4 conference season and January sales kickoffs book inventory early; if your dates fall in those windows, earlier is better. Rush timelines are possible depending on inventory and venue access — contact us with your dates and we will tell you honestly what is feasible.',
           },
           {
-            question: 'What should I send when requesting an LED wall quote?',
+            question: 'What minimum type size should slides use for the farthest seat?',
             answer:
-              'Start with a floor plan or ballroom diagram: seating count, style (chevron, classroom, theater), and the farthest occupied row. Add ceiling height, rigging plot or venue tech packet, load-in and strike windows, and how content will run (slides only, IMAG, full-screen video, hybrid stream). Photos of the room beat guessing when CAD is not available. We return canvas dimensions, pitch recommendation, rigging approach, and conflict flags — not a panel count pulled from a spreadsheet.',
+              'Size for the back row, not the front VIP table. A practical benchmark: full-screen body copy needs cap height around one inch per twenty feet of viewing distance — at fifty feet, sub-half-inch type on a slide scaled to a multi-zone wall will not pass a sight-line check. Tables, footnotes, and dual-column financial slides need their own zone or larger native canvas, not a 1080p deck stretched across 32:9. We return safe zones and legibility targets with your wall spec so designers build once; our LED wall sizing guide walks viewing-distance tiers if you are comparing vendor pitches.',
           },
           {
-            question: 'What should an LED wall RFP include beyond dimensions and pixel pitch?',
+            question: 'What if wall content arrives after the agreed lock date?',
             answer:
-              'Ask for farthest-seat readability standards (e.g., minimum character height at the back row), native resolution and refresh rate for every content source, processor redundancy and who owns spares, load-in footprint (module size, case count, ground vs flown weight), and a calibration window before doors — not twenty minutes before the CEO walk-on. Request a comparable-room reference, not just a spec sheet. Bids that cannot describe a show like yours at this distance are guessing with your budget.',
-          },
-          {
-            question: 'Do presenters need confidence monitors when the room has a large LED wall?',
-            answer:
-              'Usually yes — the emissive wall behind them is bright, and turning to read slides on it reads poorly on camera. Downstage confidence monitors (often flanked, sometimes teleprompter-fed) keep eyes forward while the audience reads the upstage wall. Placement depends on camera positions, lectern height, and whether panels walk — we plot monitor lines in pre-pro alongside wall and IMAG layout so rehearsal is not the first time someone discovers they cannot see their transitions.',
-          },
-          {
-            question: 'When should wall content be locked before load-in?',
-            answer:
-              'Lock motion graphics and full-screen video at least two weeks before load-in; slide decks at least 72 hours before doors for a real QA pass on native resolution. Late renders force untested files onto the processor during calibration — the wall will play them, but nobody has checked lower-thirds, brand colors, or frame rate on camera. We publish canvas dimensions and safe zones early so your team builds once; change orders after content lock belong in the run-of-show, not in a fresh After Effects export at 6 AM.',
+              'We can usually ingest late files, but they skip the full rehearsal pass — frame-rate mismatches, wrong aspect ratios, and crushed brand colors show up on IMAG and stream feeds, not in PowerPoint preview. Late motion graphics may ship without camera and encoder checks; slide swaps after tech rehearsal need a named owner, a hard cutoff before doors, and a slot on the run-of-show. Document who approves changes, who loads playback, and whether the LED tech must re-map zones. Prevention beats a 6 AM After Effects export.',
           },
           {
             question: 'How do you split LED wall scope between house AV and a production vendor?',
