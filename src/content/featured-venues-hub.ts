@@ -56,10 +56,10 @@ export const FEATURED_VENUES_HUB: FeaturedVenuesHubContent = {
         'Load-in path — dock height, freight elevator dimensions and hours, distance from dock to ballroom, union escort rules',
         'FOH and camera positions — rear center sight lines, balcony sight lines, ADA seating sight lines, stream safe zones',
         'Noise and curfew — amplified sound cutoff, strike deadline, decibel limits during cocktail hour next door',
-        'Fire marshal and code — haze approval, sprinkler head clearance, occupancy load, egress paths with your scenic in place',
-        'Outdoor backup — rain plan location, tent tie-down points, wind speed limits for LED or flown elements, generator pad and cable trench path',
+        'Fire marshal and life safety — haze threshold, sprinkler clearance, open-flame or pyro permits, occupancy vs your seating plan, egress with scenic in place',
+        'Outdoor backup — rain plan location on contract, tent tie-down points, wind limits for LED or flown elements, generator pad and cable trench path',
         'Storage and overnight hold — where cases sit between load-in and show day, and whether the venue clears the room for another event overnight',
-        'Fire marshal and life safety — haze approval threshold, open-flame or pyro permits, crowd capacity vs your seating plan, egress paths with your stage footprint',
+        'Acoustic isolation — shared air-wall STC rating, simultaneous amplified events next door, and bleed paths at the floor plate',
         'COI and insurance — minimum liability limits, additional-insured wording, certificate delivery deadline before load-in',
         'ADA and accessibility — wheelchair zones with clear sight lines, assisted-listening RF, captioning feed path, and camera framing that includes accessible seating',
         'Obstructions at stage lip — HVAC soffits, sprinkler drops, and lighting coves that do not appear on the sales PDF centerline height',
@@ -99,6 +99,19 @@ export const FEATURED_VENUES_HUB: FeaturedVenuesHubContent = {
       ],
     },
     {
+      title: 'BEO lines and venue agreement language production should own',
+      body: 'The banquet event order is where load-in windows die quietly. Catering timelines, furniture resets, and "room available" language live there — while production assumptions live in email. If the contract and BEO do not repeat the same access windows, your vendor learns the truth at the dock.',
+      bullets: [
+        'Named load-in and strike hours — start and hard stop per day, including dock and freight elevator, not just ballroom access',
+        'Banquet vs production floor ownership — who moves chairs, when soft goods go down, and whether rigging may proceed while linen is in the room',
+        'Rehearsal and technical hold — blocked calendar time with banquet locked out; penalties if catering resets during cue-to-cue',
+        'Overnight hold and storage — where cases remain, who has keys, climate control, and whether motors may stay flown',
+        'Power and rigging addenda — amperage committed, tie-in window, house points on exhibit, and outside vendor patch fees in dollars or hours',
+        'Hybrid and IT — hardline handoff, VLAN or guest-network restrictions, and named IT contact for show day',
+        'Change-order triggers — extended rehearsal, added breakout, air-wall moves, generator after-hours; rates confirmed before sign-off',
+      ],
+    },
+    {
       title: 'Multi-day holds, room turnover, and compound layouts',
       body: 'Single-day shows are the easy math. Multi-day conferences, galas with a separate rehearsal day, and programs that span a ballroom plus three breakouts plus an outdoor dinner add storage, power, and access questions the venue sales sheet rarely covers. Ask these before you sign — not when housekeeping needs the room at 6 a.m. on day two.',
       bullets: [
@@ -108,6 +121,18 @@ export const FEATURED_VENUES_HUB: FeaturedVenuesHubContent = {
         'Power lockout — venues that kill breakers overnight; who re-energizes at load-in and whether your gear can stay patched',
         'Housekeeping and catering access — when staff can enter to reset tables while production is still in the room (it happens)',
         'Multi-day rigging holds — whether motors stay flown between days or must come down nightly per fire marshal or house policy',
+      ],
+    },
+    {
+      title: 'Outdoor, tented, and weather-dependent spaces',
+      body: 'Resort lawns and rooftop terraces look effortless in the brochure. Production sees tie-down points, wind load, and a rain plan that cannot be "move inside" if the ballroom is booked for dinner. Tented structures add their own code path — fire marshal approval, sidewall egress, and generator placement far enough from guest rooms that nobody calls the front desk.',
+      bullets: [
+        'Rain and wind holds — backup room on contract, not verbal; wind speed thresholds for LED, flown lighting, or scenic',
+        'Tent structure — house vs rental vendor; who owns stakes, ballast, and fire marshal inspection before first guest',
+        'Power and distro — generator sizing for full show load, refuel access during event, cable trench or ramp covers for guest paths',
+        'Noise bleed — amplified sound toward guest rooms or neighboring properties; curfew that starts during your awards segment',
+        'Ground conditions — cable ramps on grass, mud after rain, and whether golf-cart paths handle road-case weight',
+        'Sun and glare — afternoon keynotes on west-facing stages; scrim or tent peak height for IMAG camera angles',
       ],
     },
     {
@@ -124,10 +149,22 @@ export const FEATURED_VENUES_HUB: FeaturedVenuesHubContent = {
         'Accessible production — assisted-listening distribution, open-caption displays, and presenter mic redundancy for ADA seating zones',
       ],
     },
+    {
+      title: 'Strike, load-out, and the exit nobody schedules',
+      body: 'Planners optimize load-in and show day. Strike gets whatever hours are left — which is often less than anyone admitted when the contract was signed. A hard room flip, union overtime rules, and dock congestion at 11 p.m. all land on the same clock.',
+      bullets: [
+        'Strike window — confirmed end time in writing; whether scenic, truss, or LED must be down before housekeeping enters',
+        'Dock and elevator access — same freight restrictions as load-in; confirm weekend or holiday closures apply to strike too',
+        'Union call minimums — last-hour crew counts and whether your vendor pays house labor if strike runs past the call',
+        'Case staging during strike — hallway holds, dock cage, and whether the venue charges per pallet overnight',
+        'Damage walk-through — who signs off on floor protection, wall touch-ups, and chandelier swing clearance before final payment',
+        'Multi-day partial strike — what stays dressed between gala and general session vs what must clear for catering reset',
+      ],
+    },
   ],
   floorStory: {
     title: 'From the floor',
-    body: 'House AV ran the breakouts; the outside vendor ran general session — a common split to save money. Same ballroom for the keynote, two switchers, two RF coordinators, and no name on the run-of-show for headset authority. The CEO\'s lav hit the house receiver on the wrong channel. In-room audio was fine. The stream carried house music from the pre-show playlist until someone noticed on a phone in the green room. One show caller with patch authority across both systems would have caught it in the first cue. Split scope is workable. Split authority is not.',
+    body: 'General session and breakout shared an air wall at a convention property. Rehearsal sounded fine with the wall sealed. First keynote, the breakout next door ran a panel with open mics. The air wall leaked enough that FOH heard the neighbor\'s Q&A in the PA delay. No one had checked acoustic isolation during the site visit — only sight lines and power. Production added a second air-wall layer and gaffer-taped the gap at the floor plate. It worked. The fix took forty minutes during a live hold. Ask whether shared air walls are rated for simultaneous amplified programs, not just visual separation.',
   },
   capabilitiesTitle: 'Production capabilities by venue',
   capabilities: [
@@ -148,6 +185,7 @@ export const FEATURED_VENUES_HUB: FeaturedVenuesHubContent = {
     { href: '/blog/hybrid-event-av-checklist', label: 'Hybrid event AV checklist' },
     { href: '/blog/backstage-flow-for-corporate-events', label: 'Backstage flow for corporate events' },
     { href: '/blog/hire-vs-in-house-av-team', label: 'House AV vs production partner' },
+    { href: '/blog/load-in-timeline-for-hotel-ballrooms', label: 'Hotel ballroom load-in timeline' },
     { href: '/work', label: 'Case studies' },
   ],
 };
