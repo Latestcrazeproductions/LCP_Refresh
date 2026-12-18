@@ -43,8 +43,8 @@
       "targetKey": "/services/led-walls",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-16T22:57:13.587Z",
-      "runId": "run-f46b1e60-c31f-4fc2-839d-94fee3d5ea32"
+      "dispatchedAt": "2026-12-18T20:23:53.679Z",
+      "runId": "run-9eac1fa6-d31b-450e-869e-86241f1fb049"
     },
     {
       "taskId": "blog.national.create:hybrid-event-av-checklist",
@@ -177,8 +177,8 @@
       "targetKey": "daily-venue-guide",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-16T07:38:44.825Z",
-      "runId": "run-0309986b-7f45-4404-8d35-e39e034548c9"
+      "dispatchedAt": "2026-12-18T20:23:53.679Z",
+      "runId": "run-04ea159f-d53c-4c63-9665-06a2ebc89def"
     },
     {
       "taskId": "blog.national.create:when-you-need-imag-and-delay-screens",
