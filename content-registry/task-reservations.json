@@ -132,8 +132,8 @@
       "targetKey": "/work/heard-museum-gala",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-17T20:24:00.684Z",
-      "runId": "run-98eb70f1-eb69-4079-838d-6b5017fe8db0"
+      "dispatchedAt": "2026-12-21T22:52:47.131Z",
+      "runId": "run-a2d144ee-6109-4680-ba8c-9288e7342e9a"
     },
     {
       "taskId": "blog.national.create:product-launch-av-run-of-show",
@@ -159,8 +159,8 @@
       "targetKey": "/services/lighting",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-04T23:02:59.987Z",
-      "runId": "run-ce6f2293-54bc-4fe7-950a-82923f09510b"
+      "dispatchedAt": "2026-12-21T22:52:47.131Z",
+      "runId": "run-b57752e0-428e-4a06-8260-b1cb739cd7f3"
     },
     {
       "taskId": "authority.strategy_blog:av-budget-allocation-for-multi-city-tours",
