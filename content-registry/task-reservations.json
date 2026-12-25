@@ -132,8 +132,8 @@
       "targetKey": "/work/heard-museum-gala",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-24T21:09:22.108Z",
-      "runId": "run-350a6efb-c3dd-4576-9833-96d61949b60e"
+      "dispatchedAt": "2026-12-25T21:10:50.565Z",
+      "runId": "run-9552ec31-6f1c-4703-a617-e5dfefc6053c"
     },
     {
       "taskId": "blog.national.create:product-launch-av-run-of-show",
@@ -249,8 +249,8 @@
       "targetKey": "/services/audio",
       "status": "in_review",
       "cadence": "daily",
-      "dispatchedAt": "2026-12-12T08:04:44.268Z",
-      "runId": "run-0b9cbf2c-eb4f-4dd7-b8bd-95f78838111b"
+      "dispatchedAt": "2026-12-25T21:10:50.565Z",
+      "runId": "run-976755bc-7a14-47fe-90a5-db3562cca894"
     },
     {
       "taskId": "authority.strategy_blog:brand-consistency-across-annual-meetings",
