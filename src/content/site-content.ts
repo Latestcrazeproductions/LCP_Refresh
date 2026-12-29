@@ -356,8 +356,8 @@ export const siteContent = {
             alt: 'Wide event stage with scenic lighting rig and audience sight lines from the floor',
           },
           {
-            src: 'https://images.unsplash.com/photo-1670941371382-993b971d70c9?q=80&w=2070&auto=format&fit=crop',
-            alt: 'Full corporate event stage with center LED backdrop, scenic side columns, and lighting truss before load-in',
+            src: 'https://images.unsplash.com/photo-1522158637959-f66bbce6ec96?q=80&w=2070&auto=format&fit=crop',
+            alt: 'Branded keynote stage with scenic backdrop, downstage tread, and front-row sight lines before rehearsal',
           },
           {
             src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=2070&auto=format&fit=crop',
