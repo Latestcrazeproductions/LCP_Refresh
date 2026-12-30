@@ -2,7 +2,7 @@
 title: Heard Museum Gala — Premium Event Production
 description: Museum gala production case study — ground-supported staging, intelligent lighting, line-array audio, IMAG, and cue-to-cue awards flow for a cultural institution fundraiser.
 track: B
-dateModified: 2026-09-30
+dateModified: 2026-12-30
 eyebrow: Arts / Cultural
 ---
 
@@ -92,6 +92,21 @@ For this gala, we submitted a one-line power ask eight weeks out: total amperage
 - **First power-on sequence** — LED processors and moving lights powered in stages so facilities can verify draw before the full rig is live
 
 Ground-fault and weather matter when cocktail hour spills onto a courtyard terrace. We kept all distro under covered mats with labeled cord caps — not because the museum required it for the indoor room, but because the reception zone crossed an exterior door that stayed open for two hours.
+
+## Courtyard reception and weather contingency
+
+Museum galas often split the evening between a climate-controlled dinner room and an outdoor courtyard for cocktails. That split adds a second audio zone, a second lighting plot, and a weather decision that cannot wait until clouds appear at doors.
+
+For this event, reception lived on a paved courtyard one doorway away from the seated room. We planned three states in the advance packet — outdoor reception, indoor-only reception if wind or rain moved in, and a hybrid where cocktails stayed outside but staff could close the door without relocating FOH.
+
+- **Named weather call owner** — museum facilities and production shared one contact who could authorize moving the bar line or closing the courtyard door; show caller received milestone pings, not ambient guesses from the floor
+- **Outdoor audio on its own zone** — cocktail PA did not share the dinner trim preset; auction handoff required a documented mute and rebuild sequence on the cue sheet
+- **GFCI and cable routing for exterior spill** — all distro and extension paths on mats rated for foot traffic and moisture at the threshold; no dry indoor cable run across the wet courtyard edge
+- **Lighting for dusk, not noon** — walk-in look on courtyard facades rehearsed at the hour doors would actually open; amber practicals supplemented moving heads so donor photos did not read flat at golden hour
+- **Indoor overflow plan in writing** — if weather moved reception inside, table counts and AV sight lines were sketched before load-in so banquet could add highboys without blocking the IMAG camera lane
+- **Strike order when two zones were live** — outdoor gear pulled first on a numbered cue after the last guest entered for dinner; courtyard power killed before indoor awards so facilities could re-lock exterior doors
+
+The outdoor zone never needed the full indoor fallback. Facilities still closed the courtyard door at dinner service — which changed reception acoustics enough that we were glad the cocktail trim was isolated from the ballroom preset.
 
 ## Campus load-in, truck access, and strike logistics
 
@@ -243,11 +258,11 @@ The production team delivered measurable results across guest experience, progra
 - **Load-out completed inside the contracted window** — strike followed the written pull order; museum operations resumed on time with curatorial sign-off on surface photos
 - **Content pipeline stayed ahead of show day** — all six tribute videos and slide decks were in the playback queue 72 hours before doors, with labeled backup media at FOH
 - **Zero unplanned rigging or surface contact** — ground-supported positions and cable mats matched the advance plan; no last-minute stage resize after the 8-week footprint lock
-- **Wireless plan held through the awards block** — morning re-scan caught a campus security carrier; presenter channels were remapped in rehearsal with no dropouts during live cues
+- **Wireless plan held through reception and awards** — load-in scan found a campus security carrier; show-morning re-scan caught one new interference source; presenter channels were remapped in rehearsal with no dropouts during live cues; every primary mic had a fallback assigned before doors
 - **Auction-to-awards handoff held dinner service** — lot descriptions finished inside the caterer's dessert hold window; transition to the first honoree landed as a numbered cue, not a floor negotiation
 - **Tribute video transitions held without dead air** — every pre-recorded segment played from the primary queue; video-to-live returns were rehearsed as single numbered cues with lavs open before the last frame faded
 - **Stakeholder roles stayed clear through strike** — facilities, curatorial, and production each had a named owner on comms; no mid-show debates about cable mats or house-light presets
-- **Wireless plan held through reception and awards** — show-morning RF scan caught one new interference source; backup channel map was never needed, but every primary mic had a fallback assigned before doors
+- **Courtyard reception stayed on plan through dinner transition** — outdoor zone struck on a numbered cue; interior awards began without an unplanned audio rebuild from cocktail trim
 - **Power tie-in matched the advance drawing** — facilities signed off on distro positions at load-in; no mid-show breaker trips or unplanned extension cord runs across guest paths
 
 ## Lessons for museum and cultural galas
@@ -266,6 +281,7 @@ Cultural institution events reward planners who treat the venue like a collabora
 - **Write truck access and strike before load-in day** — campus galas fail when the first case arrives and nobody knows which gate is open; vehicle staging and hard out times belong in the advance packet, not a group text at midnight
 - **Treat RF as a campus problem, not a mic rental** — request security and facilities wireless inventory early; scan at load-in and again before doors when guest density changes the noise floor
 - **Submit a one-line power ask early** — amperage by position, tie-in locations, and generator rules in writing; facilities cannot approve a distro package they cannot map to breakers
+- **Script courtyard and weather states before load-in** — outdoor cocktail hours need their own audio zone, dusk lighting rehearsal, and an indoor overflow sketch facilities can sign off without renegotiating table count on show day
 
 ## From the floor
 
