@@ -14,9 +14,9 @@
     "atlanta-ga",
     "chicago-il"
   ],
-  "serviceRotationIndex": 80,
+  "serviceRotationIndex": 81,
   "strategyBlogWeek": false,
   "categoryDayIndex": 0,
-  "authorityRotationIndex": 80,
-  "lastAdvancedAt": "2026-12-30"
+  "authorityRotationIndex": 81,
+  "lastAdvancedAt": "2026-12-31"
 }
