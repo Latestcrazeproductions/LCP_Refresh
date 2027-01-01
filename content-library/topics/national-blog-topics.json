@@ -1,7 +1,7 @@
 {
-  "quarter": "2026-Q3",
+  "quarter": "2027-Q1",
   "cadenceNote": "Target 45 queued capture topics (config.topicQueues.nationalCaptureMinQueued). ResearchAgent replenishes monthly on the 1st.",
-  "lastTrendingRefresh": "2026-10-01",
+  "lastTrendingRefresh": "2027-01-01",
   "topics": [
     {
       "slug": "general-session-design-tips",
@@ -249,8 +249,9 @@
       "slug": "executive-town-hall-av-minimums",
       "title": "Executive Town Hall AV Minimums That Protect the Brand",
       "track": "A",
-      "opportunityScore": 62,
+      "opportunityScore": 74,
       "status": "queued",
+      "rationale": "Score bumped 2027-01: Q1 internal comms and all-hands town halls spike; complements streaming backup and captioning topics.",
       "primaryKeyword": "executive town hall av",
       "serviceCta": "/services/audio"
     },
@@ -341,11 +342,11 @@
       "slug": "hybrid-return-feed-for-remote-presenters",
       "title": "Hybrid Return Feeds for Remote Presenters: What to Test Before Doors",
       "track": "A",
-      "opportunityScore": 76,
+      "opportunityScore": 80,
       "status": "queued",
+      "rationale": "Score bumped 2027-01: hybrid return paths remain a documented failure point in Q1 town-hall season. Complements published hybrid-event-av-checklist; do not rewrite that page.",
       "primaryKeyword": "remote presenter return feed",
-      "serviceCta": "/blog/hybrid-event-av-checklist",
-      "rationale": "Complements published hybrid-event-av-checklist; do not rewrite that page."
+      "serviceCta": "/blog/hybrid-event-av-checklist"
     },
     {
       "slug": "truck-pack-and-inventory-for-touring-shows",
@@ -405,8 +406,9 @@
       "slug": "gala-dinner-to-program-transition",
       "title": "Gala Dinner-to-Program Transition: Clocks, Lighting, and Comms",
       "track": "A",
-      "opportunityScore": 72,
+      "opportunityScore": 68,
       "status": "queued",
+      "rationale": "Score adjusted 2027-01: post-holiday gala season; still queued for spring awards cycle.",
       "primaryKeyword": "gala dinner to program transition",
       "serviceCta": "/events/galas-awards"
     },
@@ -560,6 +562,56 @@
       "status": "published",
       "primaryKeyword": "corporate event audio checklist",
       "serviceCta": "/services/audio"
+    },
+    {
+      "slug": "closed-captioning-and-asl-routing-for-corporate-livestreams",
+      "title": "Closed Captioning and ASL Routing for Corporate Livestreams",
+      "track": "A",
+      "opportunityScore": 90,
+      "status": "queued",
+      "primaryKeyword": "corporate livestream closed captioning",
+      "serviceCta": "/services/led-walls",
+      "rationale": "Monthly replenish 2027-01. Accessibility and compliance specs for hybrid town halls — caption embed, ASL inset vs separate program, and archive requirements. Extends streaming cluster without rewriting hybrid checklist."
+    },
+    {
+      "slug": "dedicated-internet-and-cellular-backup-for-event-streaming",
+      "title": "Dedicated Internet and Cellular Backup for Event Streaming",
+      "track": "A",
+      "opportunityScore": 89,
+      "status": "queued",
+      "primaryKeyword": "event streaming internet backup",
+      "serviceCta": "/nationwide-event-production",
+      "rationale": "Monthly replenish 2027-01. Uplink path depth companion to streaming-backup-and-failover — bonded LTE, venue IT handoff, and bandwidth tests planners can contract for."
+    },
+    {
+      "slug": "teleprompter-setup-specs-for-executive-keynotes",
+      "title": "Teleprompter Setup Specs for Executive Keynotes",
+      "track": "A",
+      "opportunityScore": 88,
+      "status": "queued",
+      "primaryKeyword": "executive keynote teleprompter setup",
+      "serviceCta": "/services/stage",
+      "rationale": "Monthly replenish 2027-01. Scripted flagship keynote cluster — glass height, operator sight lines, content lock, and failover when teleprompter loses sync. Complements published confidence-monitor and executive-experience articles."
+    },
+    {
+      "slug": "iso-recording-deliverables-for-marketing-and-comms",
+      "title": "ISO Recording Deliverables for Marketing and Comms Teams",
+      "track": "A",
+      "opportunityScore": 87,
+      "status": "queued",
+      "primaryKeyword": "corporate event iso recording deliverables",
+      "serviceCta": "/services/led-walls",
+      "rationale": "Monthly replenish 2027-01. Specify camera ISOs, clean program mix, and handoff formats before show week — bridges capture blogs to strategy post-show-asset reuse without duplicating that article."
+    },
+    {
+      "slug": "wind-load-and-ballast-for-outdoor-corporate-stages",
+      "title": "Wind Load and Ballast for Outdoor Corporate Stages",
+      "track": "A",
+      "opportunityScore": 85,
+      "status": "queued",
+      "primaryKeyword": "outdoor corporate stage wind load ballast",
+      "serviceCta": "/services/stage",
+      "rationale": "Monthly replenish 2027-01. Practical outdoor spec for spring kickoffs and pavilion programs — engineering certs, ballast plans, and weather hold triggers. Extends queued outdoor-event-av-weather-contingency."
     }
   ]
 }

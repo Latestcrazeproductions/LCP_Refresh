@@ -1,5 +1,5 @@
 {
-  "lastScanAt": "2026-10-01T20:45:00.000Z",
+  "lastScanAt": "2027-01-01T22:07:00.000Z",
   "lastScanCadence": "monthly",
   "lastCompetitorAuditAt": "2026-10-01T20:45:00.000Z",
   "lastCompetitorAuditQuarter": "2026-Q4",
@@ -25,7 +25,7 @@
     },
     "industrySignals": {
       "status": "reviewed",
-      "reviewedAt": "2026-10-01",
+      "reviewedAt": "2027-01-01",
       "sources": [
         "AV industry 2026 trend roundups (hybrid baseline, immersive stage design, broadcast-grade keynotes, ROI accountability)",
         "Competitor content patterns on hybrid checklists and multi-camera keynote specs",
@@ -34,11 +34,56 @@
         "2026 AV industry consensus: hybrid as two parallel productions (not webcam-on-stage); broadcast-grade keynotes with camera-optimized lighting and redundant internet",
         "Q4 enterprise calendar: gala/awards season, SKO and annual-meeting budget lock, vendor RFP and scorecard cycles",
         "Competitor content patterns: multi-camera hybrid guides, house-AV scope splits, confidence-monitor and return-feed specs",
-        "Five topics published since Aug trending scan: hybrid-event-av-checklist, general-session-design-tips, phoenix-hybrid-event-production-guide, when-to-own-vs-rent-event-technology, production-kpis-for-annual-meetings"
+        "Five topics published since Aug trending scan: hybrid-event-av-checklist, general-session-design-tips, phoenix-hybrid-event-production-guide, when-to-own-vs-rent-event-technology, production-kpis-for-annual-meetings",
+        "Q1 2027 enterprise calendar: SKO and H1 annual-meeting vendor lock, board budget reviews for flagship production line items",
+        "Accessibility and captioning requirements rising in internal town-hall and hybrid keynote RFP language",
+        "Streaming uplink redundancy (dedicated internet plus cellular backup) treated separately from encoder failover in buyer specs"
       ]
     }
   },
   "trendingTopics": [
+    {
+      "slug": "production-escalation-tiers-for-flagship-events",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Production Escalation Tiers for Flagship Events (When Good Enough Stops Being Good Enough)",
+      "trendDirection": "rising",
+      "opportunityScore": 91,
+      "signals": [
+        "Q1 SKO and annual-meeting procurement — executives need written escalation before scope creep",
+        "Complements published executive-briefing-production-standards with finance-facing gates",
+        "New 2027-01 replenish; brief ready"
+      ],
+      "cannibalizationNotes": "Strategy only. No city names. No pricing claims."
+    },
+    {
+      "slug": "closed-captioning-and-asl-routing-for-corporate-livestreams",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Closed Captioning and ASL Routing for Corporate Livestreams",
+      "trendDirection": "rising",
+      "opportunityScore": 90,
+      "signals": [
+        "Accessibility specs increasingly in enterprise town-hall RFPs",
+        "Extends streaming and hybrid cluster for Q1 internal comms season",
+        "New 2027-01 replenish; brief ready"
+      ],
+      "cannibalizationNotes": "Long-tail capture. No hybrid or AV head terms."
+    },
+    {
+      "slug": "board-level-approval-framework-for-event-production-spend",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Board-Level Approval Framework for Event Production Spend",
+      "trendDirection": "seasonal-rising",
+      "opportunityScore": 90,
+      "signals": [
+        "Q1 budget and board cycles for flagship programs",
+        "Pairs with published event-production-roi and risk-register",
+        "New 2027-01 replenish; brief ready"
+      ],
+      "cannibalizationNotes": "Executive governance. No pricing claims."
+    },
     {
       "slug": "hybrid-event-av-checklist",
       "layer": "national",
@@ -553,14 +598,14 @@
       "cannibalizationRisk": null
     },
     {
-      "id": "content-queue-near-target",
+      "id": "content-queue-topped-up",
       "type": "queue_status",
       "severity": "info",
       "layer": "national",
       "keyword": null,
       "targetUrl": null,
-      "description": "National capture queue at 44/45 queued; strategy queue at 20/22 queued. topic_queue_replenish due on monthly 1st if not already run.",
-      "recommendedAction": "Run research.topic_queue_replenish to top up +5 national / +3 strategy for November cadence.",
+      "description": "National capture queue at 50/45 queued; strategy queue at 25/22 queued after 2027-01-01 topic_queue_replenish (+5 national, +3 strategy for next-month cadence).",
+      "recommendedAction": "Content agents consume highest-scored queued topics; briefs written for top 5 new topics by opportunityScore.",
       "cannibalizationRisk": null
     }
   ],
@@ -608,7 +653,33 @@
   ],
   "priorityQueue": [
     {
+      "rank": 1,
+      "url": "/blog/production-escalation-tiers-for-flagship-events",
+      "keyword": "flagship event production escalation",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "B",
+      "opportunityScore": 91,
+      "rationale": "2027-01 top new strategy topic; Q1 escalation framework; brief ready."
+    },
+    {
       "rank": 2,
+      "url": "/blog/closed-captioning-and-asl-routing-for-corporate-livestreams",
+      "keyword": "corporate livestream closed captioning",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "A",
+      "opportunityScore": 90,
+      "rationale": "2027-01 accessibility capture; town-hall season; brief ready."
+    },
+    {
+      "rank": 3,
       "url": "/feeds/conference-production",
       "keyword": "conference production company",
       "layer": "national",
@@ -817,7 +888,7 @@
       "rationale": "Hub owns head term per keywordTAM; keyword assigned this scan. Quarterly refresh due."
     }
   ],
-  "lastScanTask": "research.keyword_gap_scan",
+  "lastScanTask": "research.topic_queue_replenish",
   "scanInputs": {
     "gscSnapshot": {
       "status": "missing",
@@ -839,8 +910,8 @@
     "keywordTAMTerms": 6,
     "matrixRegistryAligned": true,
     "liveBlogs": 30,
-    "queuedCaptureTopics": 44,
-    "queuedStrategyTopics": 20
+    "queuedCaptureTopics": 50,
+    "queuedStrategyTopics": 25
   },
   "coverageSummary": {
     "phase": 1,
@@ -910,25 +981,39 @@
       "resolution": "Geo alias for Phoenix page — include in meta description alongside primary keyword 'event production phoenix'. Not a separate URL."
     }
   ],
-  "lastReplenishAt": "2026-10-01T20:00:00.000Z",
+  "lastReplenishAt": "2027-01-01T22:07:00.000Z",
   "topicQueueStatus": {
-    "nationalCaptureQueued": 45,
+    "nationalCaptureQueued": 50,
     "nationalCaptureTarget": 45,
-    "strategyQueued": 22,
+    "strategyQueued": 25,
     "strategyTarget": 22,
     "newTopicsAdded": {
       "national": [
-        "streaming-backup-and-failover-for-corporate-livestreams"
+        "closed-captioning-and-asl-routing-for-corporate-livestreams",
+        "dedicated-internet-and-cellular-backup-for-event-streaming",
+        "teleprompter-setup-specs-for-executive-keynotes",
+        "iso-recording-deliverables-for-marketing-and-comms",
+        "wind-load-and-ballast-for-outdoor-corporate-stages"
       ],
       "strategy": [
-        "production-standards-for-board-and-investor-events",
-        "governing-vendor-consolidation-for-event-technology"
+        "production-escalation-tiers-for-flagship-events",
+        "board-level-approval-framework-for-event-production-spend",
+        "measuring-hybrid-roi-without-vanity-metrics"
       ]
     },
+    "scoreAdjustments": [
+      "hybrid-return-feed-for-remote-presenters: 76→80",
+      "executive-town-hall-av-minimums: 62→74",
+      "gala-dinner-to-program-transition: 72→68",
+      "building-a-multi-year-event-production-playbook: 92→93",
+      "procurement-timelines-for-flagship-events: 82→86"
+    ],
     "briefsWritten": [
-      "streaming-backup-and-failover-for-corporate-livestreams",
-      "production-standards-for-board-and-investor-events",
-      "governing-vendor-consolidation-for-event-technology"
+      "production-escalation-tiers-for-flagship-events",
+      "board-level-approval-framework-for-event-production-spend",
+      "closed-captioning-and-asl-routing-for-corporate-livestreams",
+      "dedicated-internet-and-cellular-backup-for-event-streaming",
+      "teleprompter-setup-specs-for-executive-keynotes"
     ]
   },
   "lastTrendingTask": "research.trending_topics"
