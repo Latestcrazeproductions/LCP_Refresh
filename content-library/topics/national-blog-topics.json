@@ -18,10 +18,11 @@
       "title": "Broadcast-Grade Keynote Production: A Planner's Checklist",
       "track": "A",
       "opportunityScore": 94,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "broadcast keynote production",
       "serviceCta": "/services/led-walls",
-      "rationale": "Research 2026-08 gap: multi-camera keynotes with in-room vs remote design. Long-tail only — do not target conference production company."
+      "rationale": "Research 2026-08 gap: multi-camera keynotes with in-room vs remote design. Long-tail only — do not target conference production company.",
+      "publishedAt": "2026-09-18"
     },
     {
       "slug": "streaming-backup-and-failover-for-corporate-livestreams",
@@ -38,85 +39,94 @@
       "title": "Confidence Monitor Placement for Keynotes (Without the Presenter Squint)",
       "track": "A",
       "opportunityScore": 88,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "confidence monitor placement keynote",
       "serviceCta": "/services/stage",
-      "rationale": "Published 2026-09-21; maintain via faq_refresh. Presenter workflow and placement only — does not duplicate IMAG or LED sizing articles."
+      "rationale": "Published 2026-09-21; maintain via faq_refresh. Presenter workflow and placement only — does not duplicate IMAG or LED sizing articles.",
+      "publishedAt": "2026-09-21"
     },
     {
       "slug": "load-in-timeline-for-hotel-ballrooms",
       "title": "Hotel Ballroom Load-In Timeline: What Planners Should Put in the Contract",
       "track": "A",
       "opportunityScore": 86,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "hotel ballroom load in timeline",
       "serviceCta": "/services/stage",
-      "rationale": "Published 2026-09-22; maintain via faq_refresh."
+      "rationale": "Published 2026-09-22; maintain via faq_refresh.",
+      "publishedAt": "2026-09-22"
     },
     {
       "slug": "house-av-vs-production-vendor-scope",
       "title": "House AV vs Production Vendor: How to Split Scope Without Gaps",
       "track": "A",
       "opportunityScore": 91,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "house av vs production vendor",
-      "serviceCta": "/services"
+      "serviceCta": "/services",
+      "publishedAt": "2026-09-23"
     },
     {
       "slug": "rehearsal-day-run-of-show-for-planners",
       "title": "Rehearsal-Day Run-of-Show: What Planners Should Protect on the Clock",
       "track": "A",
       "opportunityScore": 82,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "event rehearsal run of show",
       "serviceCta": "/services/stage",
-      "rationale": "Published 2026-09-24; maintain via faq_refresh. Rehearsal-day run-of-show capture; pairs with /services/stage. Do not put a city in the title."
+      "rationale": "Published 2026-09-24; maintain via faq_refresh. Rehearsal-day run-of-show capture; pairs with /services/stage. Do not put a city in the title.",
+      "publishedAt": "2026-09-24"
     },
     {
       "slug": "ground-supported-vs-flown-led-walls",
       "title": "Ground-Supported vs Flown LED Walls: How to Choose for Corporate Rooms",
       "track": "A",
       "opportunityScore": 81,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "ground supported vs flown led wall",
       "serviceCta": "/services/led-walls",
-      "rationale": "Decision content. Do not retarget 'led wall rental' head term owned by /feeds/led-walls."
+      "rationale": "Decision content. Do not retarget 'led wall rental' head term owned by /feeds/led-walls.",
+      "publishedAt": "2026-09-25"
     },
     {
       "slug": "power-and-rigging-asks-for-venue-contracts",
       "title": "Power and Rigging Asks to Put in the Venue Contract",
       "track": "A",
       "opportunityScore": 80,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "event venue power and rigging",
-      "serviceCta": "/services/stage"
+      "serviceCta": "/services/stage",
+      "publishedAt": "2026-09-28"
     },
     {
       "slug": "content-lock-deadlines-for-event-playback",
       "title": "Content Lock Deadlines for Event Playback (and What Happens If You Miss Them)",
       "track": "A",
       "opportunityScore": 79,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "event playback content lock",
-      "serviceCta": "/services/led-walls"
+      "serviceCta": "/services/led-walls",
+      "publishedAt": "2026-09-29"
     },
     {
       "slug": "camera-platform-planning-for-corporate-livestreams",
       "title": "Camera Platform Planning for Corporate Livestreams",
       "track": "A",
       "opportunityScore": 78,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "corporate livestream camera plan",
-      "serviceCta": "/services/led-walls"
+      "serviceCta": "/services/led-walls",
+      "publishedAt": "2026-09-30"
     },
     {
       "slug": "union-labor-planning-for-corporate-events",
       "title": "Union Labor Planning for Corporate Events: What Planners Should Ask Early",
       "track": "A",
       "opportunityScore": 77,
-      "status": "queued",
+      "status": "published",
       "primaryKeyword": "union labor corporate event av",
-      "serviceCta": "/nationwide-event-production"
+      "serviceCta": "/nationwide-event-production",
+      "publishedAt": "2026-10-01"
     },
     {
       "slug": "scenic-elements-that-integrate-with-led",
