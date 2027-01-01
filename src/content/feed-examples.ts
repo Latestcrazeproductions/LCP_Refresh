@@ -290,23 +290,23 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
   '/feeds/event-production/scottsdale-az': {
     h1: 'Event Production in Scottsdale, AZ',
     eyebrow: 'Scottsdale · Resort & corporate',
-    lead: `${BRAND} produces corporate events in Scottsdale — resort ballrooms, incentive programs, and general sessions along the Scottsdale Road corridor, with gear prepped at our Phoenix warehouse before every load-in.`,
+    lead: `${BRAND} produces corporate events in Scottsdale — from Gainey Ranch ballrooms to WestWorld-scale builds — with every truck leaving our Phoenix warehouse on Magnolia St after QC, not after a guess at which dock will take a 53-foot trailer in January.`,
     primaryCta: { label: 'Request a Scottsdale production consult', href: '/contact' },
     sections: [
       {
         title: 'Resort ballrooms are the default room type',
-        body: 'Scottsdale corporate work clusters at full-service resorts — long receiving docks, golf-cart gear shuttles, and AV liaisons who know their rigging charts by heart. We load from Phoenix, walk the ballroom with house staff, and build against the actual ceiling height and chandelier positions, not a generic stage plot.',
+        body: 'Scottsdale corporate work clusters at full-service resorts along Scottsdale Road and the Camelback corridor — receiving docks that fill during auction and golf weeks, golf-cart gear shuttles when the dock is a quarter-mile from the ballroom, and AV liaisons who will ask for your rigging plot before they ask for your W-9. We walk the room with house staff and build to chandelier height and soffit depth, not a stock stage drawing.',
         bullets: [
-          'Receiving-dock appointments and resort security badging before first cart',
-          'Ballroom turnovers between general session and gala — separate cue files',
-          'Outdoor lawn and courtyard segments tied to the same show caller',
-          'Programs that list Phoenix on the RFP but load in at a Scottsdale address',
+          'Dock appointments and security badging before the first cart — Q1 weeks book early',
+          'Ballroom turnovers between general session and gala with separate cue files and lighting looks',
+          'Courtyard and lawn segments on one show-caller sheet with indoor general session',
+          'Phoenix on the contract, Scottsdale on the load-in address — we plan to the property gate',
         ],
         imageLabel: 'Scottsdale resort general session — LED and staging',
       },
       {
-        title: 'One technical standard from warehouse to resort floor',
-        body: 'Gear is prepped and QC’d at 4035 E Magnolia St in Phoenix, then trucked to Gainey Ranch, North Scottsdale resorts, Old Town hotels, or WestWorld depending on the room. When the same client adds a second market, crews travel under the same spec.',
+        title: 'Q1 on the Salt River corridor is a logistics season',
+        body: 'January through April stacks Barrett-Jackson week, WM Phoenix Open hospitality, spring-training travel, and incentive season in the same resort inventory. We lock receiving windows and rehearsal holds when the venue contract signs — not when house catering publishes the final BEO. Gear still preps at 4035 E Magnolia St; the variable is dock competition, not crew standard.',
         imageLabel: 'Scottsdale corporate gala — lighting and IMAG',
       },
     ],
@@ -335,6 +335,11 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
         answer:
           'Regularly. See nationwide event production for the touring model — same TD, same processor paths, different dock.',
       },
+      {
+        question: 'Why does Q1 load-in in Scottsdale need earlier dock booking?',
+        answer:
+          'Auction week, golf hospitality, and spring-training travel compress receiving slots at North Scottsdale resorts. We reserve dock time when the venue is selected — the show file is easier to fix than a missed truck window.',
+      },
     ],
     relatedLinks: [
       { href: '/feeds/av-production/scottsdale-az', label: 'AV production in Scottsdale' },
@@ -348,23 +353,23 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
   '/feeds/av-production/scottsdale-az': {
     h1: 'AV Production in Scottsdale, AZ',
     eyebrow: 'Scottsdale · Technical production',
-    lead: `Scottsdale AV production from ${BRAND} — LED walls, lighting, audio, and show operation for resort ballrooms and corporate programs along the Camelback corridor, with Phoenix warehouse prep and nationwide crews when the tour leaves Arizona.`,
+    lead: `Scottsdale AV production from ${BRAND} — LED, lighting, line-array audio, and show calling for resort ballrooms from Old Town boutiques to Fairmont-scale properties, with switcher paths tested at our Phoenix shop before the first cart hits a Scottsdale dock.`,
     primaryCta: { label: 'Talk to our Scottsdale AV team', href: '/contact' },
     sections: [
       {
         title: 'Resort AV is a negotiation, not a handoff',
-        body: 'Scottsdale properties run house AV exclusives, rigging policies, and after-hours rules that vary floor to floor. We write who patches the clicker, who owns the switcher, and who meets the steward at the receiving dock — before gear leaves Phoenix.',
+        body: 'Scottsdale properties run house exclusives on internet, rigging, and sometimes power distro — and the rules change between the main tower and the breakout salon. We document who patches presenter video, who owns the room DSP, and which steward meets the truck at receiving — in writing before load-out from Magnolia St.',
         bullets: [
-          'House AV liaison calls during site visit, not day-of',
-          'Ballroom rigging charts and flown-point approvals documented on the plot',
-          'Separate paths for IMAG, stream, and room audio when house shares infrastructure',
-          'Spares trucked from Magnolia St — not sourced from the resort closet',
+          'Liaison calls tied to site visit dates, not the pre-con on show morning',
+          'Flown-point weight and trim height on the plot before the resort rigging meeting',
+          'Dedicated IMAG, stream, and room-audio paths when house shares fiber or patch',
+          'Processor and wireless spares from Phoenix stock — resort closets are not a plan B',
         ],
         imageLabel: 'Scottsdale resort AV production — LED and line array',
       },
       {
         title: 'Old Town to North Scottsdale — different load-in math',
-        body: 'A boutique Old Town hotel loads through a service elevator and a 90-degree corner. A North Scottsdale resort rolls in on a golf cart from a receiving dock a quarter-mile from the ballroom. Same show, different dock plan — we scout the path that actually fits a road case.',
+        body: 'A Camelback-adjacent boutique may size gear against a single service elevator and a tight 90-degree turn. A North Scottsdale resort may require golf-cart transfer from a dock that does not accept 53-foot trailers during peak weeks. We measure the path with the largest case — then publish the dock plan the venue can actually execute.',
         imageLabel: 'Scottsdale ballroom load-in — staging and cable path',
       },
     ],
@@ -393,6 +398,11 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
         answer:
           'This page is Scottsdale-local AV. Nationwide event production is the same technical standard when your program hits Dallas, Denver, or a second resort market on the same tour.',
       },
+      {
+        question: 'How do you handle concurrent galas on one Scottsdale resort during peak season?',
+        answer:
+          'Separate RF lists, separate dock schedules, and a shared channel with house AV before any wireless is turned on. Peak weeks are a coordination problem first — gear second.',
+      },
     ],
     relatedLinks: [
       { href: '/feeds/event-production/scottsdale-az', label: 'Event production in Scottsdale' },
@@ -406,23 +416,23 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
   '/feeds/conference-production/scottsdale-az': {
     h1: 'Conference Production in Scottsdale, AZ',
     eyebrow: 'Scottsdale · Multi-day programs',
-    lead: `${BRAND} handles conference production in Scottsdale — general sessions, breakouts, and awards nights at resort campuses and expo halls, with one show file across ballroom turnovers and outdoor keynote segments.`,
+    lead: `${BRAND} handles conference production in Scottsdale — general session, breakouts, and awards on single-resort campuses and at WestWorld when attendance outgrows ballroom capacity — with one technical director owning RF, turnovers, and outdoor keynote segments.`,
     primaryCta: { label: 'Plan your Scottsdale conference', href: '/contact' },
     sections: [
       {
         title: 'Multi-day resort conferences need one show brain',
-        body: 'Scottsdale incentive and user conferences often split across a main ballroom, breakout salons, and a pool-lawn keynote. We assign a technical director who owns the master schedule, RF plan, and asset handoff between rooms — not a different freelancer per space.',
+        body: 'Scottsdale user conferences and incentives often occupy a main ballroom, three salons, and a pool-lawn general session inside one property. One technical director holds the master schedule, wireless plan, and handoff between rooms — so day-three breakout setup is not colliding with day-two gala strike.',
         bullets: [
-          'General session + breakout AV packages scoped as one program',
-          'Ballroom flip schedules with house catering and rigging in writing',
-          'Outdoor general sessions — shade, wind, and audio spill planned in site visit',
-          'WestWorld and large expo layouts when the program outgrows the resort footprint',
+          'General session and breakout AV quoted as one program, not seven mini-quotes',
+          'Written turnover clocks with catering, rigging, and housekeeping on the same page',
+          'Outdoor keynotes — shade plan, wind rating, and audio spill before content lock',
+          'Expo-hall scale builds at WestWorld when resort square footage caps registration',
         ],
         imageLabel: 'Scottsdale conference general session',
       },
       {
         title: 'Breakouts at Scottsdale resorts are not identical rooms',
-        body: 'Salon 1 has a soffit that kills rear projection. Salon 3 shares a wall with a kitchen. We walk each breakout during the site visit and publish input/output lists — so day-two sessions do not start with a 45-minute cable hunt.',
+        body: 'Salon A may kill rear projection with a low soffit; Salon C may share demising wall noise with a kitchen until 6 p.m. We site-walk every breakout, publish input lists per room, and stock spares for the salon that always loses a handheld — not the room on the pretty rendering.',
         imageLabel: 'Scottsdale resort breakout — projection and audio',
       },
     ],
@@ -446,6 +456,11 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
         answer:
           'Yes, with caveats. Wind, sun angle, and noise curfew are production variables — not afterthoughts. We plan shade, audio spill, and a weather call window in the run of show.',
       },
+      {
+        question: 'When should a Scottsdale conference move from resort to expo hall?',
+        answer:
+          'When registration, expo footprint, or rigging height exceeds what the house ballroom chart allows — often before hotel sleeping-room blocks are finalized. We scope WestWorld-style layouts early so AV is not a last-minute escalation.',
+      },
     ],
     relatedLinks: [
       { href: '/feeds/event-production/scottsdale-az', label: 'Event production in Scottsdale' },
@@ -459,23 +474,23 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
   '/feeds/led-walls/scottsdale-az': {
     h1: 'LED Walls in Scottsdale, AZ',
     eyebrow: 'Scottsdale · LED video',
-    lead: `LED walls for Scottsdale corporate events — resort ballrooms with deep sight lines, outdoor keynote backdrops, and IMAG packages sized for chandelier-heavy rooms along the Scottsdale resort corridor.`,
+    lead: `LED walls for Scottsdale corporate events — ballroom IMAG sized from the last row past the chandeliers, courtyard backdrops with wind-rated stacking, and processors burned in at Phoenix before they see a resort ballroom HVAC curve.`,
     primaryCta: { label: 'Discuss LED for your Scottsdale event', href: '/contact' },
     sections: [
       {
         title: 'Resort ballroom sight lines drive pixel pitch',
-        body: 'Scottsdale ballrooms are wide and often shallow relative to the head table. We spec pitch from the last row and the IMAG camera position — not from a catalog sheet — and document processor paths before the resort rigging meeting.',
+        body: 'Scottsdale ballrooms are wide and often shallow relative to head table — last-row distance and camera lens choice pick pitch, not a manufacturer default. We put processor redundancy and weight on the plot submitted to resort rigging, because flown approval rarely arrives the same week as content lock.',
         bullets: [
-          'Pixel pitch matched to room depth and camera distance',
-          'Ground-stack vs flown — rigging approval before the quote is final',
-          'Chandelier and soffit conflicts flagged on the site visit',
-          'Outdoor LED — brightness, wind load, and power from a named resort circuit',
+          'Pitch from last-row sight line and IMAG camera position',
+          'Ground-stack vs flown decided with house riggers before the quote closes',
+          'Chandelier grid mapped on the site visit — width losses show up on camera first',
+          'Outdoor panels — nit output, ballast, and a named resort power circuit on the rider',
         ],
         imageLabel: 'Scottsdale resort LED wall — keynote',
       },
       {
         title: 'Content rehearsal belongs in the ballroom, not the shop',
-        body: 'Resort Wi-Fi is for email. We test playback from the same processor path that runs show day, on the actual wall, after HVAC has been at show temperature — Scottsdale ballrooms drift white balance when the room finally cools down.',
+        body: 'Resort Wi-Fi is for email. We run content from the show processor on the actual wall after the room holds show temperature — Scottsdale ballrooms shift white balance when HVAC finally catches up after a sunny afternoon load-in.',
         imageLabel: 'Wide-format LED with Scottsdale ballroom lighting',
       },
     ],
@@ -499,6 +514,11 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
         answer:
           'They reduce usable width and throw shadow on wide shots. We map chandelier locations on the plot and adjust wall width or add front light so IMAG does not look like a cave.',
       },
+      {
+        question: 'Can LED live on a Scottsdale courtyard for a general session?',
+        answer:
+          'Yes with outdoor-rated panels, wind plan, and brightness for afternoon sun. Courtyard power is rarely “figure it out day-of” — we tie to a named circuit in the site visit notes.',
+      },
     ],
     relatedLinks: [
       { href: '/services/led-walls', label: 'LED walls service page' },
@@ -512,23 +532,23 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
   '/feeds/event-lighting/scottsdale-az': {
     h1: 'Event Lighting in Scottsdale, AZ',
     eyebrow: 'Scottsdale · Lighting design',
-    lead: `${BRAND} designs event lighting for Scottsdale programs — ballroom keynotes with crystal fixtures overhead, courtyard dinners with string-light competition, and awards looks that survive both camera and guest phone photos.`,
+    lead: `${BRAND} designs event lighting for Scottsdale programs — keynote keys that respect permanent crystal fixtures, gala looks with separate dinner and show cues, and courtyard plots that account for string lights the venue installed as “ambiance.”`,
     primaryCta: { label: 'Plan Scottsdale event lighting', href: '/contact' },
     sections: [
       {
         title: 'Chandeliers are a lighting instrument, not decoration',
-        body: 'Scottsdale resort ballrooms ship with permanent fixtures that read warm on camera and throw shadow on presenter faces. We plot key, fill, and backlight against the house chandelier grid — and confirm dimmer access with resort AV before load-in.',
+        body: 'Scottsdale resort ballrooms ship permanent warm fixtures that eat presenter skin tones on IMAG. We plot key, fill, and backlight relative to the house grid — and confirm which dimmers resort AV will release before our first focus.',
         bullets: [
-          'Presenter key light that does not fight permanent fixtures',
-          'Awards and gala looks with separate cue stacks for dinner vs show',
-          'Outdoor courtyard lighting — uplight, path, and stage wash as one plot',
-          'Haze policy confirmed with resort fire panel rules in writing',
+          'Presenter key that complements — not fights — installed fixtures',
+          'Separate cue stacks for dinner service vs awards show segments',
+          'Courtyard plots: uplight, path, stage wash, and spill onto guest seating',
+          'Haze and atmosphere cleared with fire panel rules per ballroom, in writing',
         ],
         imageLabel: 'Scottsdale gala lighting — stage wash and audience',
       },
       {
         title: 'Golden hour is a production deadline in Scottsdale',
-        body: 'West-facing glass and courtyard doors mean the room look at 4 p.m. rehearsal is not the look at 7 p.m. doors. We schedule a white-balance and intensity checkpoint after sun angle changes — especially October through April peak season.',
+        body: 'West-facing glass and open courtyard doors change exposure between afternoon rehearsal and evening doors — especially January through April when incentive programs pack the calendar. We hold a look checkpoint after sun angle shifts, not after the first speaker complains on comms.',
         imageLabel: 'Scottsdale outdoor corporate event — lighting',
       },
     ],
@@ -552,6 +572,11 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
         answer:
           'Yes, as one lighting design with separate cue files. Outdoor wind and dimmer distance get their own page in the plot.',
       },
+      {
+        question: 'Do Scottsdale resorts allow lighting haze in every ballroom?',
+        answer:
+          'No — detection ties to specific fire panels by room. We confirm during site visit which salons allow water-based haze and which are dry-only for the week.',
+      },
     ],
     relatedLinks: [
       { href: '/feeds/event-production/scottsdale-az', label: 'Event production in Scottsdale' },
@@ -565,23 +590,23 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
   '/feeds/audio-systems/scottsdale-az': {
     h1: 'Audio Systems in Scottsdale, AZ',
     eyebrow: 'Scottsdale · Audio & RF',
-    lead: `${BRAND} deploys audio systems for Scottsdale corporate events — line arrays for resort ballrooms, RF plans that survive crowded spectrum during peak convention weeks, and outdoor programs where pool pumps qualify as ambient noise.`,
+    lead: `${BRAND} deploys audio systems for Scottsdale corporate events — line arrays for deep resort ballrooms, RF coordinated with house AV when three galas share one property, and courtyard programs where pool mechanical noise is on the site visit checklist.`,
     primaryCta: { label: 'Discuss Scottsdale audio', href: '/contact' },
     sections: [
       {
         title: 'Resort ballrooms need RF discipline, not more mics',
-        body: 'Peak season in Scottsdale means multiple concurrent galas on one property — and RF coordination with house AV, band backline, and presenter lavs. We scan, document, and assign frequencies before the first rehearsal, with backup mics routed on the plot.',
+        body: 'Q1 in Scottsdale stacks concurrent incentive programs on single resorts — house AV, outside vendors, band backline, and exec lavs competing for clean spectrum. We scan where allowed, share lists with the liaison, and assign backup paths before rehearsal — not after the first drop.',
         bullets: [
-          'RF scan during site visit when possible; coordination with resort AV',
-          'Line-array coverage for deep ballrooms with balcony seating',
-          'Band and DJ integration with one stage patch list',
-          'Outdoor audio — spill, curfew, and wind noise on the rider',
+          'RF inventory shared with resort AV during prep week',
+          'Line-array coverage for balcony rows and deep ballroom floor plans',
+          'One stage patch list for band, DJ, and presentation playback',
+          'Outdoor: delay speakers, curfew, and wind noise documented on the rider',
         ],
         imageLabel: 'Scottsdale ballroom line-array audio',
       },
       {
         title: 'Breakout audio is where conferences lose clarity',
-        body: 'Salon breakouts at Scottsdale resorts often share air-handling noise and thin walls. We spec speech reinforcement per room — not a speaker-on-a-stand package copied from the general session quote.',
+        body: 'Salon breakouts share HVAC rumble and demising-wall bleed — speech intelligibility fails when the general session speaker package is duplicated without a room walk. We spec reinforcement per salon with measured throw, not a copied quote line.',
         imageLabel: 'Scottsdale breakout — speech reinforcement',
       },
     ],
@@ -605,6 +630,11 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
         answer:
           'Yes. Wind and ambient resort noise (pools, HVAC, nearby events) go on the site visit checklist. Delay speakers and sub placement are part of the quote, not a day-of surprise.',
       },
+      {
+        question: 'Should we RF-scan a Scottsdale resort during a busy convention week?',
+        answer:
+          'When house security allows access before load-in, yes — idle weeks lie about spectrum. When scan is not possible, we coordinate frequency blocks with resort AV on paper before wireless leaves the shop.',
+      },
     ],
     relatedLinks: [
       { href: '/feeds/av-production/scottsdale-az', label: 'AV production in Scottsdale' },
@@ -618,23 +648,23 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
   '/feeds/staging/scottsdale-az': {
     h1: 'Staging in Scottsdale, AZ',
     eyebrow: 'Scottsdale · Staging & scenic',
-    lead: `${BRAND} builds staging for Scottsdale corporate events — ballroom decks with low ceiling clearance, outdoor platforms with wind ratings, and scenic that clears resort rigging limits without shrinking the brand moment.`,
+    lead: `${BRAND} builds staging for Scottsdale corporate events — ballroom decks sized to sprinkler trim and chandelier drops, courtyard platforms with wind ratings, and scenic modularized in Phoenix when the service elevator will not take a single 8-foot deck.`,
     primaryCta: { label: 'Plan Scottsdale staging', href: '/contact' },
     sections: [
       {
         title: 'Resort stage height is a rigging conversation',
-        body: 'Scottsdale ballrooms often cap deck height or require house riggers for anything flown. We submit weight, footprint, and load-in path during the site visit — including whether a 24-foot truck can reach the receiving dock or stops at a golf-cart transfer.',
+        body: 'Scottsdale ballrooms cap deck height, require house riggers for flown scenic, and gate truck length at receiving during auction and golf weeks. We submit weight, footprint, and cart path on the site visit — including whether gear transfers at the dock or rolls straight to ballroom.',
         bullets: [
-          'Stage plot with weight and point loads for resort approval',
-          'Ramp and ADA paths that survive fire marshal walkthrough',
-          'Outdoor staging — wind load, ballast, and surface (grass, turf, hardscape)',
-          'Quick-change scenic for gala-to-general-session turnovers',
+          'Plot with point loads and trim height for resort rigging approval',
+          'ADA ramps and presenter crossovers cleared with fire marshal routes',
+          'Outdoor decks — ballast, wind load, and turf vs hardscape in the quote',
+          'Modular scenic for overnight gala-to-general-session flips',
         ],
         imageLabel: 'Scottsdale corporate stage — deck and scenic',
       },
       {
         title: 'Load-in paths vary more than the stage plot',
-        body: 'North Scottsdale resorts move gear on carts from a remote dock. Old Town properties may require elevator sizing checks for deck pieces. We measure the path that fits the largest case — not the stage drawing alone.',
+        body: 'North Scottsdale properties may ban 53-foot trailers at the dock during peak weeks; Old Town hotels may require deck sections that fit a service elevator turn. We walk the path with the widest case before scenic is built in Phoenix.',
         imageLabel: 'Scottsdale resort load-in — staging cart path',
       },
     ],
@@ -657,6 +687,11 @@ const SAMPLE_CONTENT: Record<string, FeedPageContent> = {
         question: 'Do you stage outdoor events in Scottsdale resort courtyards?',
         answer:
           'Yes. Surface, wind, and noise curfew drive deck and ballast spec. Grass after irrigation is a load-in detail someone should plan for.',
+      },
+      {
+        question: 'When should stage scenic be modular for a Scottsdale resort?',
+        answer:
+          'When the site visit shows elevator limits, tight corridor turns, or golf-cart-only paths from dock to ballroom. Modular is not cheaper — it is the version that arrives on time.',
       },
     ],
     relatedLinks: [

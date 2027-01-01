@@ -24,9 +24,9 @@
       "title": "Scottsdale Corporate Event Venues: Production Considerations",
       "siteId": "scottsdale-az",
       "track": "A",
-      "opportunityScore": 25,
-      "rationale": "Geo expansion blocked (Phase 1, allowNewGeoSites false). Re-score after Phase 2 gate.",
-      "status": "queued"
+      "opportunityScore": 50,
+      "rationale": "Live authority blog. Q1 2027 deep refresh adds calendar-pressure section; maintain via faq_refresh.",
+      "status": "published"
     }
   ]
 }
