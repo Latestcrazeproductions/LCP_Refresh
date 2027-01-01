@@ -1,8 +1,9 @@
 {
   "lastScanAt": "2026-10-01T20:45:00.000Z",
   "lastScanCadence": "monthly",
-  "lastCompetitorAuditAt": "2026-10-01T20:45:00.000Z",
-  "lastCompetitorAuditQuarter": "2026-Q4",
+  "lastCompetitorAuditAt": "2027-01-01T21:00:00.000Z",
+  "lastCompetitorAuditQuarter": "2027-Q1",
+  "lastCompetitorAuditTask": "research.competitor_audit",
   "lastTrendingScanAt": "2026-10-01T20:01:00.000Z",
   "lastTrendingCadence": "monthly-trends",
   "dataSources": {
@@ -275,14 +276,15 @@
       "contentType": "capture",
       "proposedTitle": "House AV vs Production Vendor: How to Split Scope Without Gaps",
       "trendDirection": "rising",
-      "opportunityScore": 91,
+      "opportunityScore": 92,
       "signals": [
         "Queued score 83; brief exists; evergreen commercial-investigation adjacent to hire-vs-in-house strategy blog",
         "Buyer pain: scope gaps at hotel ballrooms and convention centers",
         "Supports inbound qualification without pricing claims",
         "Q4 RFP and vendor-selection season — scope-split questions spike in enterprise procurement cycles",
         "Evergreen buyer pain with no LCP published page; competitors rank on house-AV comparison content",
-        "Aligns with Track B vendor-scorecards and proposal-reading topics in strategy queue"
+        "Aligns with Track B vendor-scorecards and proposal-reading topics in strategy queue",
+        "2027-Q1 competitor audit: house-AV comparison visible in conference AV SERP long tail — priority validated"
       ],
       "cannibalizationNotes": "Safe — scope/decision content. CTA to /services. Do not compete with /feeds/av-production head term."
     },
@@ -566,44 +568,60 @@
   ],
   "competitorNotes": [
     {
-      "id": "comp-serp-service-pages-win",
-      "severity": "high",
-      "keyword": null,
-      "summary": "Commercial head terms reward dedicated service pages with FAQ blocks, case-study proof, and strong CTAs — not blogs. Directories (EPD, DesignRush) occupy fixed slots; do not chase listicle rankings.",
-      "recommendedAction": "Refresh live /feeds/av-production, /feeds/event-production, /feeds/led-walls with competitor-style FAQ (in-house AV, multi-city, booking lead time) and case-study modules.",
-      "source": "competitor-scan.json 2026-Q4"
-    },
-    {
       "id": "comp-conference-production-gap",
       "severity": "high",
       "keyword": "conference production company",
-      "summary": "Tier-1 conference production SERP has no LCP page. Top results (ETS, Prime AV, XSEM) use venue name-drops, hybrid sections, and downloadable RFP/run-of-show templates.",
-      "recommendedAction": "Prioritize /feeds/conference-production create; model on Prime AV conference page with links to breakout-room-av and event-production-checklist.",
-      "source": "competitor-scan.json 2026-Q4"
+      "summary": "Jan 2027 SERP: still no LCP URL. Winners (Ansera, AVFX, AVSC, Prime AV) combine general session + breakout + hybrid on one page with embedded case studies and venue name-drops. 2026–2027 listicles interleave mid-SERP.",
+      "recommendedAction": "Create /feeds/conference-production before Q2 listicle refresh; link breakout-room-av, event-production-checklist, hybrid checklist cluster.",
+      "source": "competitor-scan.json 2027-Q1"
     },
     {
-      "id": "comp-geo-phoenix-venue-depth",
+      "id": "comp-hybrid-dual-production",
+      "severity": "high",
+      "keyword": "av production company",
+      "summary": "Hybrid is framed as dual-audience production with redundant stream paths and bonded internet — not 'we offer Zoom.' Competitors bundle stream/WiFi FAQ on the same URL as room AV.",
+      "recommendedAction": "faq_refresh live feeds with failover/return-feed FAQs; prioritize queued streaming-backup-and-failover and hybrid-return-feed capture topics.",
+      "source": "competitor-scan.json 2027-Q1"
+    },
+    {
+      "id": "comp-house-av-scope-serp",
+      "severity": "high",
+      "keyword": "conference av production",
+      "summary": "House AV vs outside vendor comparison content ranks in conference AV long tail (positions 7–10). LCP has house-av-vs-production-vendor-scope queued with brief — SERP validates priority.",
+      "recommendedAction": "Assign capture agent to house-av-vs-production-vendor-scope in Q1; interlink from /feeds/av-production faq_refresh when live.",
+      "source": "competitor-scan.json 2027-Q1"
+    },
+    {
+      "id": "comp-ai-vendor-discovery",
+      "severity": "medium",
+      "keyword": null,
+      "summary": "Planners use ChatGPT/Gemini for vendor shortlists; assistants favor pages with explicit scale, city, event type, and quotable FAQ bullets — vague full-service copy is under-cited.",
+      "recommendedAction": "Add structured FAQ H2s and capability lists on hub and feeds (no new URLs); mention Phoenix + conference scale on geo page for assistant retrieval.",
+      "source": "competitor-scan.json 2027-Q1"
+    },
+    {
+      "id": "comp-service-page-faq-refresh",
+      "severity": "medium",
+      "keyword": null,
+      "summary": "Commercial head terms still reward service pages with case-study cards on-page, not blogs. Directories hold fixed slots — do not chase listicles.",
+      "recommendedAction": "Q1 faq_refresh /nationwide-event-production, /feeds/av-production, /feeds/event-production, /feeds/led-walls with case-study modules and in-house AV / lead-time FAQs.",
+      "source": "competitor-scan.json 2027-Q1"
+    },
+    {
+      "id": "comp-geo-phoenix-hybrid-link",
       "severity": "medium",
       "keyword": "event production phoenix",
-      "summary": "Phoenix SERP dominated by national brands with dedicated geo landings (Meeting Tomorrow, Centric) plus local shops. Venue specificity (Convention Center, resort ballrooms, house-AV scope FAQ) separates winners.",
-      "recommendedAction": "Expand /phoenix-av-production with venue FAQ and cross-link /featured-venues Arizona entries; publish phoenix-hybrid-event-production-guide from geo queue.",
-      "source": "competitor-scan.json 2026-Q4"
-    },
-    {
-      "id": "comp-led-rental-spec-faq",
-      "severity": "medium",
-      "keyword": "led wall rental",
-      "summary": "LED rental SERP is product-page heavy: pixel pitch, package tiers, indoor/outdoor, lead-time FAQ. LCP blog covers sizing logic but feed page must surface specs above fold.",
-      "recommendedAction": "Refresh /feeds/led-walls with sizing FAQ and prominent link to /blog/led-wall-sizing-for-events; keep /services/led-walls on supporting keyword only.",
-      "source": "competitor-scan.json 2026-Q4"
+      "summary": "Geo SERP unchanged: national brands with /phoenix/ landings + venue specificity. LCP published phoenix-hybrid-event-production-guide since Q4 — geo page must link it and /featured-venues.",
+      "recommendedAction": "faq_refresh /phoenix-av-production with house-AV scope FAQ and internal links to hybrid guide.",
+      "source": "competitor-scan.json 2027-Q1"
     },
     {
       "id": "comp-lcp-blog-cluster-advantage",
       "severity": "info",
       "keyword": null,
-      "summary": "Competitors lack planner-grade capture blogs (hybrid checklists, RF mic planning, breakout scaling). LCP blog cluster is a differentiation asset — interlink from service feeds once conference production ships.",
-      "recommendedAction": "Continue capture/strategy cadence; use competitor audit to inform service-page FAQ, not duplicate blog topics.",
-      "source": "competitor-scan.json 2026-Q4"
+      "summary": "LCP capture + strategy cluster (hybrid, KPIs, own-vs-rent, vendor standardization) outpaces typical rental-heavy SERP players. Use blogs to feed FAQ sections on feeds — do not duplicate topics.",
+      "recommendedAction": "Continue cadence; tie broadcast-keynote checklist queue to planned /feeds/av-production-corporate-keynotes.",
+      "source": "competitor-scan.json 2027-Q1"
     }
   ],
   "priorityQueue": [
@@ -801,8 +819,8 @@
       "pattern": null,
       "phase": 1,
       "nextAction": "create",
-      "opportunityScore": 91,
-      "rationale": "Q4 RFP season trending capture; scope-split buyer pain; brief exists."
+      "opportunityScore": 92,
+      "rationale": "Q1 2027 competitor audit: house-AV comparison ranks in conference AV SERP; scope-split buyer pain; brief exists."
     },
     {
       "rank": 10,
