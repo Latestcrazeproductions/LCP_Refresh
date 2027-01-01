@@ -1,7 +1,7 @@
 {
   "quarter": "2026-Q3",
   "cadenceNote": "Target 22 queued strategy topics (config.topicQueues.strategyMinQueued). ResearchAgent replenishes monthly on the 1st.",
-  "lastTrendingRefresh": "2026-10-01",
+  "lastTrendingRefresh": "2027-01-01",
   "topics": [
     {
       "slug": "when-to-own-vs-rent-event-technology",
@@ -187,7 +187,7 @@
       "title": "Procurement Timelines for Flagship Events",
       "track": "B",
       "minWords": 1200,
-      "opportunityScore": 82,
+      "opportunityScore": 91,
       "status": "queued",
       "primaryKeyword": "event production procurement timeline",
       "serviceCta": "/contact"

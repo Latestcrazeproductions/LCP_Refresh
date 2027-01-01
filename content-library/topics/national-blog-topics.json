@@ -1,7 +1,7 @@
 {
   "quarter": "2026-Q3",
   "cadenceNote": "Target 45 queued capture topics (config.topicQueues.nationalCaptureMinQueued). ResearchAgent replenishes monthly on the 1st.",
-  "lastTrendingRefresh": "2026-10-01",
+  "lastTrendingRefresh": "2027-01-01",
   "topics": [
     {
       "slug": "general-session-design-tips",
@@ -27,7 +27,7 @@
       "slug": "streaming-backup-and-failover-for-corporate-livestreams",
       "title": "Streaming Backup and Failover for Corporate Livestreams",
       "track": "A",
-      "opportunityScore": 87,
+      "opportunityScore": 93,
       "status": "queued",
       "primaryKeyword": "corporate livestream backup failover",
       "serviceCta": "/services/led-walls",
@@ -240,7 +240,7 @@
       "slug": "multi-day-conference-changeover-playbook",
       "title": "Multi-Day Conference Changeover Playbook",
       "track": "A",
-      "opportunityScore": 63,
+      "opportunityScore": 83,
       "status": "queued",
       "primaryKeyword": "conference room changeover av",
       "serviceCta": "/events/conferences"
@@ -249,7 +249,7 @@
       "slug": "executive-town-hall-av-minimums",
       "title": "Executive Town Hall AV Minimums That Protect the Brand",
       "track": "A",
-      "opportunityScore": 62,
+      "opportunityScore": 84,
       "status": "queued",
       "primaryKeyword": "executive town hall av",
       "serviceCta": "/services/audio"
@@ -285,7 +285,7 @@
       "slug": "backup-playback-and-show-file-redundancy",
       "title": "Backup Playback and Show-File Redundancy for Live Programs",
       "track": "A",
-      "opportunityScore": 58,
+      "opportunityScore": 80,
       "status": "queued",
       "primaryKeyword": "event playback redundancy",
       "serviceCta": "/services/led-walls"
@@ -341,7 +341,7 @@
       "slug": "hybrid-return-feed-for-remote-presenters",
       "title": "Hybrid Return Feeds for Remote Presenters: What to Test Before Doors",
       "track": "A",
-      "opportunityScore": 76,
+      "opportunityScore": 90,
       "status": "queued",
       "primaryKeyword": "remote presenter return feed",
       "serviceCta": "/blog/hybrid-event-av-checklist",
@@ -405,7 +405,7 @@
       "slug": "gala-dinner-to-program-transition",
       "title": "Gala Dinner-to-Program Transition: Clocks, Lighting, and Comms",
       "track": "A",
-      "opportunityScore": 72,
+      "opportunityScore": 68,
       "status": "queued",
       "primaryKeyword": "gala dinner to program transition",
       "serviceCta": "/events/galas-awards"
