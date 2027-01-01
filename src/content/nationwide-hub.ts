@@ -31,7 +31,7 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
   lead:
     'Corporate event production across the United States — one technical standard, touring crews, and show operation from Phoenix HQ.',
   intro:
-    'Nationwide event production is the decision to run the same technical standard in every market — not a different AV vendor in every city who interprets your deck differently. This page covers when touring production beats local-only AV, what to lock before your RFP, how touring budgets should split core vs market-flex spend, and the questions that separate a real touring partner from a rental house with a mileage line item.',
+    'This hub is for planners shopping an event production company that can hold one technical standard across markets — not a different AV vendor in every city who reinterprets your deck. You will find when touring production beats local-only AV, what to lock before your RFP, how budgets split core vs market-flex spend, pixel pitch decisions for a traveling wall, and bid-review questions that separate a touring partner from a rental house with a mileage line item.',
   introSecondary:
     'Latest Craze Productions is headquartered in Phoenix with warehouse prep, QC, and show-ready inventory. We deploy nationwide for keynotes, conferences, galas, product launches, and multi-city programs where brand moments cannot reset between markets.',
   primaryCta: { label: 'Request a production consult', href: '/contact' },
@@ -41,10 +41,11 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
       body: 'Multi-market programs fail quietly when each city gets a different crew interpreting the same creative. Pixel pitch shifts. Color temperature drifts. Slide safe zones crop differently. The audience in market three notices — even if they cannot name why the keynote felt cheaper than market one.',
       bullets: [
         'Your program travels — sales kickoffs, roadshow keynotes, or franchise conferences on a fixed run-of-show',
-        'Brand consistency is non-negotiable — LED content, lighting looks, and IMAG framing must match market to market',
-        'One accountable partner beats a patchwork — a single TD owns cue-to-cue across venues',
-        'Load-in windows are tight — touring crews who know your show file beat a new local team at 6 a.m.',
+        'Brand consistency is non-negotiable — LED content, lighting looks, and IMAG framing must match market to market for camera and in-room audiences',
+        'One accountable partner beats a patchwork — one technical director or show caller owns cue-to-cue across venues, with authority named in the contract',
+        'Load-in windows are tight — touring crews who know your show file beat a new local team reading your packet for the first time at 6 a.m.',
         'Content reuse matters — marketing needs one capture package, not twelve incompatible cuts from regional vendors',
+        'You need advance that travels — CAD sight lines, rigging conflicts, and union rules prepped before trucks move, not discovered at load-in',
       ],
     },
     {
@@ -58,8 +59,18 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
       ],
     },
     {
+      title: 'Readable LED from every seat on tour',
+      body: 'Touring walls get sized in pre-pro once, then forced into rooms with different depths and sight lines. Lock viewing distance before you lock panel count — otherwise market two will crop your CEO. Bring your content safe zones and a one-slide font torture test to every site validation — house feeds and processor presets can shrink type even when pitch is correct.',
+      bullets: [
+        'Under 20 ft — 2.6–2.9 mm pitch is usually enough for keynote slides and lower-thirds at 1080-class native',
+        '20–35 ft — 2.9–3.9 mm is the common corporate keynote band; verify font sizes on your actual deck, not the sales render',
+        '35–50 ft — 3.9–4.8 mm unless IMAG carries all detail; the in-room wall should still read for VIP rows without squinting',
+        'Beyond 50 ft — treat the wall as environmental branding and lean on IMAG for text; do not sell critical data pixels on a distant wall alone',
+      ],
+    },
+    {
       title: 'Lock these before the RFP goes out',
-      body: 'Most nationwide RFPs list gear counts and travel days. Few list the production decisions that actually govern consistency. Define these internally first so vendors quote against a real spec — not a ballroom photo and a prayer.',
+      body: 'Most nationwide RFPs list gear counts and travel days. Few list the production decisions that actually govern consistency. Define these internally first so vendors quote against a real spec — not a ballroom photo and a prayer. A vendor who cannot describe how they maintain your standard in market four is guessing with your executive keynote.',
       bullets: [
         'Technical standard — native LED resolution, pixel pitch range, farthest-seat readability, lighting key looks within a defined foot-candle range',
         'Content pipeline — aspect ratio, safe zones, fonts, lower-thirds templates, and who owns final pixel maps',
@@ -67,6 +78,7 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
         'Spares policy — processor cards, modules, RF packs, cable kits, and backup paths for the full tour',
         'Venue minimums — load-in dimensions, rigging limits, ceiling height, power, rehearsal block length',
         'Single point of contact — one owner for run-of-show changes across all markets, named in the contract',
+        'Show-caller authority — who can stop doors, shorten rehearsal, or change cue order when the executive schedule slips',
       ],
     },
     {
@@ -83,16 +95,16 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
       title: 'How we run multi-market programs',
       body: 'Our Phoenix warehouse is where shows get built before they travel — not where they get improvised on arrival.',
       numbered: [
-        'Pre-pro and show file lock — CAD sight lines, content review, and cue structure before the first truck loads',
+        'Pre-pro and show file lock — CAD sight lines, content review, and cue structure finalized before the first truck loads',
         'Warehouse QC — LED panels cycled, processors mapped, spares packed against your show failure surface',
-        'Touring crew deployment — TD and core operators travel with the show file; local labor supplements where it helps',
+        'Touring crew deployment — TD and core operators who ran pre-pro travel with the show file; local labor supplements where it makes sense',
         'Market load-in playbook — same cable labeling, same patch, same calibration sequence in every venue',
         'Show call and strike — one show caller owns cue-to-cue; strike timed for the next market freight window',
       ],
     },
     {
       title: 'Questions to ask any touring production partner',
-      body: 'Use these in bid review. References beat spec sheets.',
+      body: 'Use these in bid review. References beat spec sheets. If the answer to site validation is "we\'ll figure it out at load-in," keep looking.',
       bullets: [
         'Show me a multi-market program at this pixel pitch and seating depth — what broke on the road?',
         'Who travels with the show file, and who has authority to change cues mid-tour?',
@@ -100,12 +112,13 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
         'How do you handle a venue whose rigging plot does not match the CAD you sold the client?',
         'What is the minimum rehearsal block before doors — and do you enforce it when the schedule slips?',
         'How do you split core touring kit vs market-flex spend in the quote — and what triggers a change order?',
+        'What is your site-validation deliverable before we sign — photos, measurements, or only a phone call?',
       ],
     },
   ],
   floorStory: {
     title: 'From the floor',
-    body: 'Market four load-in started on the CAD the client approved in pre-pro. The venue rigging plot arrived overnight with house points six feet downstage of where the LED wall was sold. The TD spent the first hour on a tablet, not on the floor, reframing content and tightening the IMAG crop so the keynote still read from row Q. The show opened on time. Nobody in the audience knew. The rigging plot had been in the venue packet since March.',
+    body: 'Stop two strike. The marketing lead asked why the keynote lower-third looked thinner on IMAG than in the deck. Same file. The house feed had passed through a processor preset left over from a basketball game the week before. We bypassed the house path, took direct from playback, and opened on time. Nobody in the room got a lecture on broadcast safe margins. The preset is still in the venue tech manual.',
   },
   capabilitiesTitle: 'Production capabilities',
   capabilities: [
@@ -128,6 +141,11 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
         'For programs hitting three or more markets, 10–12 weeks is ideal — enough time for pre-pro, content lock, and warehouse QC. Tighter timelines are possible depending on scope and inventory.',
     },
     {
+      question: 'Who owns show call on a touring program?',
+      answer:
+        'One named show caller or technical director travels with the show file and owns cue-to-cue in every market. That authority should be in your contract — not assumed on load-in day.',
+    },
+    {
       question: 'Do you hire local crew in each market?',
       answer:
         'We supplement with local labor where it makes sense — loaders, riggers, and venue-specific roles. Core show operators who own the show file travel with the production.',
@@ -146,14 +164,22 @@ export const NATIONWIDE_HUB: NationwideHubContent = {
   relatedLinks: [
     { href: '/services', label: 'All services' },
     { href: '/events', label: 'Events we create' },
+    { href: '/work', label: 'Case studies' },
+    { href: '/featured-venues', label: 'Featured venues guide' },
+    { href: '/blog/production-rfp-questions-for-marketing-leaders', label: 'Production RFP questions' },
+    {
+      href: '/blog/how-marketing-leaders-brief-production-partners',
+      label: 'Briefing production partners',
+    },
     { href: '/blog/standardize-av-vendors-across-markets', label: 'Standardize AV vendors across markets' },
     { href: '/blog/touring-show-technical-riders-for-planners', label: 'Touring show technical riders' },
     { href: '/blog/av-budget-allocation-for-multi-city-tours', label: 'AV budget for multi-city tours' },
-    { href: '/blog/brand-consistency-across-annual-meetings', label: 'Brand consistency across markets' },
+    {
+      href: '/blog/building-a-multi-year-event-production-playbook',
+      label: 'Multi-year production playbook',
+    },
     { href: '/blog/led-wall-sizing-for-events', label: 'LED wall sizing guide' },
     { href: '/resources/event-production-checklist', label: 'Production checklist' },
-    { href: '/featured-venues', label: 'Featured venues guide' },
-    { href: '/work', label: 'Case studies' },
     { href: '/feeds/event-production', label: 'Corporate event production' },
     { href: '/phoenix-av-production', label: 'Corporate event production in Phoenix' },
   ],
