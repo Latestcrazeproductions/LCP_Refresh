@@ -246,7 +246,7 @@ export const siteContent = {
           {
             question: 'When should final wall content be delivered before show day?',
             answer:
-              'Lock motion graphics and full-screen video at least one week before load-in — longer for multi-zone layouts or 32:9 canvases your team has never built before. Slide decks can arrive closer, but the master deck should be frozen before rehearsal so font substitutions and last-minute aspect-ratio surprises do not become a load-in sport. We run a content test on the actual processor path during tech rehearsal; discovering a 24fps clip on a 60 Hz wall during the CEO walk-through is avoidable with a calendar. Send ProRes or high-bitrate H.264 for video, native-resolution PNG or PDF exports for stills, and one contact who owns change control.',
+              'Treat deadlines as two gates: creative lock before load-in, then a rehearsal pass on show hardware. Motion graphics and full-screen video belong in the first gate — longer for multi-zone or 32:9 canvases your team has never built. Slide masters should be frozen before rehearsal so font substitutions do not become a load-in sport. Deliver ProRes or high-bitrate H.264 for video, native-resolution PNG or PDF for stills, and one contact who owns change control. We test on the actual processor path during tech rehearsal; a 24fps clip on a 60 Hz wall during the CEO walk-through is a calendar problem, not a wall problem.',
           },
           {
             question: 'Is this LED wall rental-only, or full production with onsite support?',
@@ -274,19 +274,14 @@ export const siteContent = {
               'Four to six weeks covers most single-market keynotes with standard rigging — send room dimensions and load-in constraints early so we can flag truck dock or ceiling issues before you sign. Multi-market tours or custom aspect builds with full-field calibration windows need 8–12 weeks. Q4 conference season and January sales kickoffs book inventory early; if your dates fall in those windows, earlier is better. Rush timelines are possible depending on inventory and venue access — contact us with your dates and we will tell you honestly what is feasible.',
           },
           {
-            question: 'What should I send when requesting an LED wall quote?',
+            question: 'How wide should the LED wall be for my room and audience?',
             answer:
-              'Start with a floor plan or ballroom diagram: seating count, style (chevron, classroom, theater), and the farthest occupied row. Add ceiling height, rigging plot or venue tech packet, load-in and strike windows, and how content will run (slides only, IMAG, full-screen video, hybrid stream). Photos of the room beat guessing when CAD is not available. We return canvas dimensions, pitch recommendation, rigging approach, and conflict flags — not a panel count pulled from a spreadsheet.',
+              'Start with sight lines, not the render. Measure throw from the first row to the farthest occupied seat, then size width so type and faces read without squinting — a wall that fills the photo but shrinks content below readable type is a common miss. Center walls often land between 24 and 40 feet wide in hotel ballrooms; wider 32:9 ribbons work when cameras and motion are built for that canvas. Ceiling height, balcony overhangs, and camera positions cap physical height before creative does. Send seating count, style, and a cross-section sketch; we return a width range and whether delay screens belong in the base spec.',
           },
           {
-            question: 'What should an LED wall RFP include beyond dimensions and pixel pitch?',
+            question: 'Can LED walls work outdoors for activations and evening events?',
             answer:
-              'Ask for farthest-seat readability standards (e.g., minimum character height at the back row), native resolution and refresh rate for every content source, processor redundancy and who owns spares, load-in footprint (module size, case count, ground vs flown weight), and a calibration window before doors — not twenty minutes before the CEO walk-on. Request a comparable-room reference, not just a spec sheet. Bids that cannot describe a show like yours at this distance are guessing with your budget.',
-          },
-          {
-            question: 'Do presenters need confidence monitors when the room has a large LED wall?',
-            answer:
-              'Usually yes — the emissive wall behind them is bright, and turning to read slides on it reads poorly on camera. Downstage confidence monitors (often flanked, sometimes teleprompter-fed) keep eyes forward while the audience reads the upstage wall. Placement depends on camera positions, lectern height, and whether panels walk — we plot monitor lines in pre-pro alongside wall and IMAG layout so rehearsal is not the first time someone discovers they cannot see their transitions.',
+              'Yes — with outdoor-rated panels, weather planning, and brightness tuned for ambient light. Daytime brand activations need higher nit output and glare management; evening builds still need wind, rain, and curfew plans. Ground ballast, cable covers, and generator or distro sizing get confirmed in the municipal or venue packet — not on load-in morning. Send sun path, audience orientation, and noise rules early; we will tell you when outdoor LED beats projection and when a tent or indoor hold is the honest answer.',
           },
           {
             question: 'When should wall content be locked before load-in?',
