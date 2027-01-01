@@ -18,7 +18,7 @@ const PAGE_PATH = '/nationwide-event-production';
 export const metadata: Metadata = {
   title: 'Nationwide Event Production',
   description:
-    'Nationwide corporate event production — one technical standard, touring crews, and show operation across the United States. When touring beats local AV, RFP specs, and budget tiers from Latest Craze Productions.',
+    'Event production company for multi-market corporate programs — one technical standard, touring crews, and show operation nationwide. When touring beats local AV, pixel pitch on touring walls, RFP specs, and budget tiers.',
   openGraph: {
     title: 'Nationwide Event Production | Latest Craze Productions',
     description:
