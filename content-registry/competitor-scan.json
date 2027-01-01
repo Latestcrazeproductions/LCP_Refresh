@@ -1,9 +1,10 @@
 {
   "_instructions": "Manual SERP review per priority keyword. Update quarterly (competitor audit) or when ResearchAgent runs keyword-gap refresh.",
-  "lastUpdated": "2026-10-01T20:45:00.000Z",
+  "lastUpdated": "2027-01-01T21:00:00.000Z",
   "auditCadence": "quarterly",
-  "auditQuarter": "2026-Q4",
+  "auditQuarter": "2027-Q1",
   "reviewedBy": "ResearchAgent",
+  "previousAuditQuarter": "2026-Q4",
   "keywords": [
     {
       "keyword": "event production company",
@@ -21,14 +22,15 @@
       "buyerQuestionCoverage": "strong",
       "ctaStrength": "high",
       "topSerpPatterns": [
-        "Full-service provider service pages (Merestone, Ansera, IDEKO, Event Solutions) with Fortune 500 proof and retention stats",
-        "Multi-city agency pages with embedded case-study galleries (Stoelt Productions)",
-        "Industry directories and listicles (EPD, DesignRush, Cvent Top 50) occupy 2–4 organic slots",
-        "Nationwide positioning with named metro hubs (LA, NYC, Miami, Austin) without deep geo content"
+        "Full-service provider pages (AVFX, Ansera, AVSC, Event Solutions) with named corporate case studies and multi-city office maps",
+        "2026–2027 listicles (Corporate Optics, industry blogs) occupy positions 3–8 — comparison tables and 'bring partner 6–12 months early' advice",
+        "Impact reporting and post-event measurement modules on premium pages (Ansera 'Measurement & Impact Reporting')",
+        "Directories (EPD, DesignRush, Clutch) still hold 2–4 slots — not pursuable",
+        "AI discovery angle: vendor blogs advise explicit scale, city, and conference-type mentions for ChatGPT/Gemini shortlists"
       ],
-      "recommendedLcpAngle": "Hub owns head term via /nationwide-event-production. Differentiate with planner checklists, venue production guides, and case-study proof — not another generic 'full-service nationwide' brochure. Emphasize show-caller accountability and multi-city consistency (CitiView/Meeting Tomorrow angle) with LCP insider technical detail.",
+      "recommendedLcpAngle": "Hub owns head term via /nationwide-event-production. Q1 refresh: embed 2–3 case-study cards on hub (not only /work), FAQ H2s with attendee scale and multi-city scope, quotable bullets planners can paste into RFPs. Link strategy blogs (KPIs, vendor scorecards) — competitors rarely pair proof with governance content.",
       "lcpOwnerUrl": "/nationwide-event-production",
-      "notes": "Oct 2026 SERP: Google rewards dedicated service landing pages with social proof, not blogs. Directories are entrenched — do not chase listicle rankings. Competitors lead with client logos, retention %, and end-to-end scope lists. LCP gap: live hub exists but lacks competitor-level case-study density and downloadable RFP/run-of-show assets on the page itself."
+      "notes": "Jan 2027 SERP: Unchanged winner type (service pages + proof). New pressure: structured, specific copy for AI-assisted vendor research — vague 'full-service nationwide' copy underperforms in assistant citations. LCP hub live but case-study density and downloadable planner assets still trail Prime AV / Ansera patterns."
     },
     {
       "keyword": "av production company",
@@ -45,14 +47,15 @@
       "buyerQuestionCoverage": "strong",
       "ctaStrength": "high",
       "topSerpPatterns": [
-        "Corporate AV service pages with FAQ blocks (Meeting Tomorrow, Catalyst, Tallen)",
-        "Nationwide + multi-city production pages emphasizing single account team (Meeting Tomorrow, CitiView AV)",
-        "Equipment-forward rental pages blending into production (Prime Line AV, Tallen)",
-        "Hybrid/virtual capability sections standard on every top result"
+        "Corporate AV production pages with modular capability lists (Audio Visual Solutions: hybrid, streaming, bonded WiFi, LED vs projection decision)",
+        "Outcome framing — 'production partner' vs equipment rental (Meeting Tomorrow, Catalyst, Prime AV)",
+        "Hybrid and livestream subsections standard; redundant internet and dedicated stream paths mentioned on mid-tier winners",
+        "Warehouse / nationwide equipment narrative (Ansera technical warehouses) for enterprise scale trust",
+        "FAQ blocks covering in-house AV comparison, lead time, and multi-room conference scope"
       ],
-      "recommendedLcpAngle": "/feeds/av-production is live — refresh with FAQ mirroring buyer questions (in-house AV, multi-city, booking lead time). Add case-study module and link capture blogs (hybrid checklist, RF mic planning) as proof of planner expertise. Avoid gear-catalog tone; lead with accountable production team model.",
+      "recommendedLcpAngle": "/feeds/av-production is live — Q1 faq_refresh: add hybrid-as-dual-production FAQ, bonded/stream path buyer question, link /blog/hybrid-event-av-checklist and /blog/streaming-backup-and-failover-for-corporate-livestreams (queued). Lead with show-caller accountability; avoid gear-catalog H1.",
       "lcpOwnerUrl": "/feeds/av-production",
-      "notes": "Oct 2026 SERP: Top results all position as 'the team accountable for the outcome, not just equipment' (Prime AV, Meeting Tomorrow). FAQ schema common. Competitors own equipment narrative; LCP should own rehearsal/show-caller and general-session execution narrative. Blog cluster supports long-tail but service page must carry commercial intent."
+      "notes": "Jan 2027 SERP: Market narrative shifted from 'we do hybrid' to 'we operate as a broadcast studio with redundant paths.' Competitors bundle WiFi/stream tech on same URL as room AV. LCP feed page must surface failover and return-feed depth via FAQ + blog links — capture queue aligns with SERP buyer questions."
     },
     {
       "keyword": "conference production company",
@@ -61,7 +64,8 @@
       "serpPageTypes": [
         "service_page",
         "regional_service_page",
-        "agency_homepage"
+        "agency_homepage",
+        "listicle"
       ],
       "competitorsUseCityPages": true,
       "competitorsUseCaseStudies": true,
@@ -69,14 +73,15 @@
       "buyerQuestionCoverage": "strong",
       "ctaStrength": "high",
       "topSerpPatterns": [
-        "Dedicated /conference-production/ URLs with hybrid/virtual sections (The Production People, XSEM, ETS, Prime AV)",
-        "Venue-name dropping in body copy (convention centers, hotel brands) for local trust",
-        "Downloadable RFP and run-of-show templates as lead magnets (Prime AV)",
-        "Set/stage design galleries with named client work"
+        "Dedicated /conference-production or /live-event-production/ URLs (Ansera, AVFX, AVSC, Prime AV)",
+        "General session + breakout + hybrid streaming on one page with named client work above fold",
+        "Venue and convention-center name-drops for trust even on national queries",
+        "Downloadable RFP / run-of-show templates as soft CTAs (Prime AV pattern persists)",
+        "Listicle entries for '2026 & 2027 national conference production companies' interleave with service URLs"
       ],
-      "recommendedLcpAngle": "Priority create for /feeds/conference-production. Model page on ETS/Prime AV: general session + breakout scope, hybrid streaming, venue FAQ, and link to /blog/breakout-room-av-that-scales and /resources/event-production-checklist. Pair with /feeds/av-production-corporate-conferences for long-tail.",
+      "recommendedLcpAngle": "Still highest-gap tier-1 head: create /feeds/conference-production. Model on AVFX/Ansera: session taxonomy, hybrid section, venue FAQ, embedded case studies, links to /blog/breakout-room-av-that-scales and /resources/event-production-checklist. Ship before Q2 listicle cycle refreshes.",
       "lcpOwnerUrl": "/feeds/conference-production",
-      "notes": "Oct 2026 SERP: No LCP page indexed. Competitors with UK/US split still rank — geographic diversity in SERP. Venue-specific paragraphs (Walter E. Washington, Gaylord National) signal local expertise even on commercial queries. Case studies embedded above fold. Highest-impact gap in tier-1 head terms."
+      "notes": "Jan 2027 SERP: No LCP URL indexed — gap unchanged from Q4. SERP adds newer national brands (AVFX, AVSC) with office-hub geography. Conference production remains the single largest commercial hole in LCP tier-1 feed set."
     },
     {
       "keyword": "corporate event production",
@@ -93,14 +98,14 @@
       "buyerQuestionCoverage": "moderate",
       "ctaStrength": "high",
       "topSerpPatterns": [
-        "Corporate-focused service pages with event-type taxonomy (retreats, SKOs, galas, activations)",
-        "ROI and measurable impact language on Event Solutions, Ansera",
-        "Fortune 500 client lists and years-in-business trust signals",
-        "National production partner positioning (CitiView, FOH Events, Willwork)"
+        "Corporate event-type taxonomies (SKO, leadership summit, gala, product launch) on service pages",
+        "ROI and measurable outcomes language increasing on premium providers",
+        "Overlap with 'event production company' SERP but H1s skew 'corporate' and 'live event production'",
+        "Speaker coaching and presentation management bundled on full-service pages (Ansera)"
       ],
-      "recommendedLcpAngle": "/feeds/event-production owns this alias (matrix). Page is live — differentiate from 'event production company' hub by emphasizing corporate event types (/events/*) and strategy blogs (ROI, RFP questions). Do not duplicate /nationwide-event-production head-term copy.",
+      "recommendedLcpAngle": "/feeds/event-production owns matrix alias — faq_refresh with /events/* modules and strategy blog links (production-kpis-for-annual-meetings, when-hybrid-is-worth-the-production-cost queued). Keep H1 distinct from nationwide hub.",
       "lcpOwnerUrl": "/feeds/event-production",
-      "notes": "Oct 2026 SERP: Overlaps heavily with 'event production company' results but skews more corporate (less festival/experiential). Competitors bundle planning + production; LCP should stay production-authority, linking to capture/strategy blogs for planning depth. Cannibalization risk with hub — keep distinct H1 and keyword focus per registry."
+      "notes": "Jan 2027 SERP: Corporate modifier pages win when event-type lists are explicit. LCP published KPI and standardization strategy blogs — competitors lack equivalent governance content; cross-link from live feed."
     },
     {
       "keyword": "conference av production",
@@ -117,14 +122,14 @@
       "buyerQuestionCoverage": "moderate",
       "ctaStrength": "medium",
       "topSerpPatterns": [
-        "Conference/meetings AV pages with general session + breakout + hybrid sections",
-        "Regional modifiers in titles (DC/VA/MD, NYC) even for national providers",
-        "IMAG, LED wall, and webcasting called out as subsections",
-        "Some informational blog posts rank positions 8–10 (checklist/how-to)"
+        "Conference AV pages with IMAG, LED, webcasting subsections (MAC Productions, Pro Connect Group)",
+        "Regional title modifiers (DC, NYC, Portland) on national providers",
+        "How-to and checklist blogs still appear positions 7–10 — house AV vs outside vendor angles rank",
+        "Breakout + general session scope split on same URL"
       ],
-      "recommendedLcpAngle": "Route to /feeds/av-production-corporate-conferences (planned) and /feeds/conference-production. Capture blogs (breakout-room-av, rf-microphone-planning, hybrid checklist) should interlink — competitors lack this content cluster. Avoid standalone blog targeting this head phrase.",
+      "recommendedLcpAngle": "Prioritize create /feeds/av-production-corporate-conferences alongside /feeds/conference-production. Promote queued /blog/house-av-vs-production-vendor-scope — SERP shows comparison content ranks; LCP has topic queued with brief. Interlink RF mic and breakout blogs.",
       "lcpOwnerUrl": "/feeds/av-production-corporate-conferences",
-      "notes": "Oct 2026 SERP: Mix of service pages and how-to content. Long-tail blog opportunity exists but head intent needs a service feed. Prime AV ranks with venue list + downloadable templates — strong pattern to emulate on conference feed."
+      "notes": "Jan 2027 SERP: House-AV scope comparison content visible in long tail — validates LCP queue priority for house-av-vs-production-vendor-scope (score 91). Head intent still requires service feeds, not blogs alone."
     },
     {
       "keyword": "led wall rental",
@@ -141,14 +146,14 @@
       "buyerQuestionCoverage": "strong",
       "ctaStrength": "high",
       "topSerpPatterns": [
-        "Product-style rental pages with pixel pitch specs and package tiers (AVR Expos, Penn Group, LED Wall Systems)",
-        "Pricing range FAQ without exact quotes ($4k–$100k+ ranges)",
-        "Indoor/outdoor and corporate vs concert use-case sections",
-        "Full-show packages bundling LED + audio + lighting"
+        "Product-style rental pages: pixel pitch, viewing distance, indoor/outdoor, package tiers",
+        "LED vs projection decision FAQ on production-company pages (not only rental shops)",
+        "Full-show bundles (LED + audio + lighting) on single URL",
+        "Lead-time and venue power rigging questions in FAQ schema"
       ],
-      "recommendedLcpAngle": "/feeds/led-walls owns head term (live). Lead with sizing/spec decision content — link /blog/led-wall-sizing-for-events prominently. Match competitor FAQ (size selection, outdoor, lead time) but avoid unapproved pricing claims; use 'contact for quote' per master plan.",
+      "recommendedLcpAngle": "/feeds/led-walls live — faq_refresh: prominent link to /blog/led-wall-sizing-for-events, add indoor ballrooms vs exhibit hall FAQ, 'contact for quote' only per master plan. /services/led-walls stays supporting keyword.",
       "lcpOwnerUrl": "/feeds/led-walls",
-      "notes": "Oct 2026 SERP: Rental intent dominates — users want specs, packages, and setup included. /services/led-walls must stay supporting only. Competitors publish pixel pitch and panel counts; LCP blog already covers sizing logic — surface that on the feed page above fold."
+      "notes": "Jan 2027 SERP: Rental cluster unchanged — spec-forward pages win. LCP advantage remains educational blog; feed must surface sizing logic above fold to match AVFX-style 'LED walls bright enough for well-lit rooms' copy."
     },
     {
       "keyword": "led walls for events",
@@ -165,14 +170,13 @@
       "buyerQuestionCoverage": "moderate",
       "ctaStrength": "medium",
       "topSerpPatterns": [
-        "Similar rental providers as 'led wall rental' with event-type use cases",
-        "Corporate events listed alongside concerts and trade shows",
-        "Technical spec tables (pitch, viewing distance)",
-        "LCP blog 'led-wall-sizing-for-events' would rank if indexed strongly — already published"
+        "Same rental providers as 'led wall rental' with corporate event use cases called out",
+        "Technical spec tables (pitch, viewing distance) on commercial pages",
+        "Informational blogs compete at tail; strong internal linking from commercial page wins cluster"
       ],
-      "recommendedLcpAngle": "Same owner as led wall rental: /feeds/led-walls. Refresh feed meta toward 'events' modifier. Blog captures informational layer; feed captures commercial. Do not publish second sizing article.",
+      "recommendedLcpAngle": "Same owner /feeds/led-walls. Meta refresh toward events modifier. One blog + one feed — no second sizing article.",
       "lcpOwnerUrl": "/feeds/led-walls",
-      "notes": "Oct 2026 SERP: Overlap with 'led wall rental' — Google treats as same cluster. LCP has both feed and blog live; ensure internal linking and distinct meta (feed = hire LCP, blog = how to size). Competitors lack strong educational content — LCP advantage if cross-linked."
+      "notes": "Jan 2027 SERP: Google still treats as one cluster with led wall rental. LCP has both assets live — confirm cross-links and distinct titles (commercial vs educational)."
     },
     {
       "keyword": "event production phoenix",
@@ -189,15 +193,15 @@
       "buyerQuestionCoverage": "strong",
       "ctaStrength": "high",
       "topSerpPatterns": [
-        "Dedicated /phoenix/ or /phoenix-event-production/ URLs (Meeting Tomorrow, Centric Events, Rhodes AV, Audio Mix Pros)",
-        "Greater Phoenix metro lists (Scottsdale, Tempe, Mesa, Chandler)",
-        "Phoenix Convention Center and resort venue name-drops",
-        "House-AV vs outside vendor FAQ (Centric Events)",
-        "National brands with local landing pages outrank pure local shops"
+        "Dedicated /phoenix/ URLs from national brands (Meeting Tomorrow, Centric) and local shops",
+        "Greater Phoenix metro coverage (Scottsdale, Tempe, Mesa) in body copy",
+        "Convention Center and resort venue specificity",
+        "House-AV vs outside vendor FAQ blocks on geo landings",
+        "Hybrid production mentioned on Phoenix pages — link to national hybrid authority"
       ],
-      "recommendedLcpAngle": "/phoenix-av-production is live — expand with convention-center-specific FAQ, resort ballroom load-in notes, and link /blog/phoenix-hybrid-event-production-guide when published. Match Centric's house-AV scope comparison without attacking hotel AV — planner-practical tone.",
+      "recommendedLcpAngle": "/phoenix-av-production faq_refresh: resort ballrooms, convention center load-in, house-AV scope FAQ, cross-link /blog/phoenix-hybrid-event-production-guide (live) and /featured-venues Arizona entries.",
       "lcpOwnerUrl": "/phoenix-av-production",
-      "notes": "Oct 2026 SERP: City in URL/title required. National providers (Meeting Tomorrow) rank above local-only shops via brand authority + dedicated geo pages. Venue specificity wins. LCP should add Scottsdale/Tempe coverage mentions and featured-venues cross-links for Arizona properties."
+      "notes": "Jan 2027 SERP: Geo pattern stable — city in URL + venue names + national brand local landing. LCP published phoenix hybrid guide since Q4; geo page should internal-link it prominently. AI vendor search favors explicit 'Phoenix' + corporate conference scale on page."
     },
     {
       "keyword": "corporate event production in phoenix",
@@ -213,34 +217,84 @@
       "buyerQuestionCoverage": "moderate",
       "ctaStrength": "high",
       "topSerpPatterns": [
-        "Same Phoenix providers as 'event production phoenix' with corporate modifier in title/H1",
-        "Corporate event type lists (SKO, leadership retreat, gala, product launch)",
-        "Certified technician and engineer credentials (Audio Mix Pros)",
-        "Resort and convention-center execution proof"
+        "Near-duplicate SERP to 'event production phoenix' with corporate modifier in title/H1",
+        "Corporate event-type lists and certified technician credentials",
+        "Resort and convention-center proof paragraphs"
       ],
-      "recommendedLcpAngle": "Same page as event production phoenix: /phoenix-av-production. Title/H1 already include 'Corporate Event Production in Phoenix'. Add corporate event-type modules linking to /events/* pages. Strategy blog on multi-market vendor standardization supports inbound from corporate planners.",
+      "recommendedLcpAngle": "Single owner /phoenix-av-production — title already aligned. Add corporate event-type module linking /events/sales-kickoffs, /events/galas-awards.",
       "lcpOwnerUrl": "/phoenix-av-production",
-      "notes": "Oct 2026 SERP: Near-identical results to 'event production phoenix' — single geo page should serve both (registry already assigns both keywords). Competitors repeat corporate modifier for relevance; LCP page title already aligned."
+      "notes": "Jan 2027 SERP: Still one page serves both keywords. No separate URL needed."
+    },
+    {
+      "keyword": "av production services",
+      "layer": "national",
+      "searchIntent": "commercial",
+      "serpPageTypes": [
+        "service_page",
+        "directory",
+        "agency_homepage"
+      ],
+      "competitorsUseCityPages": true,
+      "competitorsUseCaseStudies": true,
+      "competitorsUseVenueGuides": false,
+      "buyerQuestionCoverage": "strong",
+      "ctaStrength": "high",
+      "topSerpPatterns": [
+        "Overlaps 'av production company' SERP — 'services' modifier rarely gets a separate page from winners",
+        "Capabilities list + end-to-end production language (not rental-only)",
+        "Directory listings for 'AV production services' bundle with company head term",
+        "Hybrid/streaming listed as core service line, not add-on"
+      ],
+      "recommendedLcpAngle": "Do not create separate URL — /feeds/av-production owns cluster. Include 'av production services' in meta description and FAQ aliases. keywordTAM routes here.",
+      "lcpOwnerUrl": "/feeds/av-production",
+      "notes": "Jan 2027 SERP: Added this audit — alias of av production company. Consolidate on live feed; avoid duplicate feed page."
     }
   ],
   "crossCuttingInsights": {
     "serpWinners": [
-      "Dedicated service landing pages with FAQ schema and buyer-question H2s",
-      "Case-study galleries embedded on commercial pages (not siloed on /work only)",
-      "City landing pages from national providers for geo queries",
-      "Downloadable planner assets (RFP template, run-of-show) as soft CTAs"
+      "Dedicated service landings with FAQ schema, scale-specific H2s, and named case studies on the commercial URL",
+      "Hybrid positioned as dual-audience production (room crew + stream path), not a Zoom add-on",
+      "Quotable, structured specs (lists, tables) that survive AI assistant vendor shortlists",
+      "City landing pages from national providers for geo intents",
+      "Soft CTAs: RFP templates, checklists, renderings in 48h — where human-approved"
+    ],
+    "emergingPatterns": [
+      "AI-assisted discovery (ChatGPT, Gemini): specificity beats generality — city, attendee count, event type, platform names",
+      "Post-event impact / KPI language on premium service pages",
+      "Listicles refreshed for 2026–2027 planning cycle still capture mid-SERP clicks",
+      "Redundant stream paths and bonded internet called out on winners' hybrid sections"
     ],
     "lcpAdvantages": [
-      "Published capture blog cluster (hybrid, LED sizing, RF mics, breakouts) — most competitors lack planner-grade checklists",
-      "Strategy Track B content (ROI, RFP questions, vendor scorecards) — competitors frame AV as cost, not outcome",
-      "Venue guide (/featured-venues) — competitors use city pages but rarely venue production considerations",
-      "Three tier-1 feeds now live (av-production, event-production, led-walls) — Q3 gap partially closed"
+      "Capture blog cluster (hybrid checklist, LED sizing, RF mics, breakouts, Phoenix hybrid guide) — stronger than most AV rental SERP players",
+      "Strategy Track B (KPIs, vendor standardization, own-vs-rent, queued scorecards/playbooks) — competitors frame cost, LCP frames governance",
+      "Three tier-1 feeds live (av-production, event-production, led-walls); blog count ~30+ with Q4 strategy publishes",
+      "Queued house-av-vs-production-vendor-scope matches visible SERP comparison content in conference AV long tail"
     ],
     "priorityGaps": [
-      "/feeds/conference-production still planned — highest competitor SERP gap among tier-1 heads",
-      "Service pages need case-study modules and FAQ blocks matching Meeting Tomorrow / Prime AV pattern",
-      "Geo: Phoenix page needs venue-specific depth to compete with Centric and Meeting Tomorrow local landings",
-      "Directory/listicle slots (EPD, DesignRush) not worth pursuit — focus on service + capture content"
+      "/feeds/conference-production still planned — unchanged #1 commercial gap",
+      "Live feeds need Q1 faq_refresh: case-study modules, hybrid failover FAQs, AI-quotable capability bullets",
+      "Phoenix geo: deepen venue FAQ + link published phoenix-hybrid guide",
+      "Do not pursue directory/listicle rankings — invest in conference feed create and top queued capture (broadcast keynote, house AV scope)"
+    ]
+  },
+  "quarterlyDelta": {
+    "since": "2026-Q4",
+    "serpShifts": [
+      "AI vendor shortlists reward explicit scale, geography, and event-type copy on service pages",
+      "Hybrid messaging matures to redundant production paths and dual-audience framing",
+      "Impact reporting / measurement sections appear on enterprise-positioned competitors",
+      "New listicle entrants for 2026–2027 national conference vendors"
+    ],
+    "lcpProgress": [
+      "Live blogs added: production-kpis-for-annual-meetings, when-to-own-vs-rent-event-technology, phoenix-hybrid-event-production-guide (monitor)",
+      "conference-production feed still not shipped",
+      "Topic queue aligns with SERP: house-av scope, broadcast keynote, streaming failover"
+    ],
+    "recommendedSiteActions": [
+      "Create /feeds/conference-production (P0)",
+      "faq_refresh /feeds/av-production, /feeds/event-production, /feeds/led-walls, /nationwide-event-production",
+      "faq_refresh /phoenix-av-production with hybrid guide + venue links",
+      "Assign content agents: broadcast-keynote-production-checklist, house-av-vs-production-vendor-scope per SERP validation"
     ]
   }
 }
