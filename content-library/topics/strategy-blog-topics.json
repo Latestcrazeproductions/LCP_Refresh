@@ -1,7 +1,7 @@
 {
-  "quarter": "2026-Q3",
+  "quarter": "2027-Q1",
   "cadenceNote": "Target 22 queued strategy topics (config.topicQueues.strategyMinQueued). ResearchAgent replenishes monthly on the 1st.",
-  "lastTrendingRefresh": "2026-10-01",
+  "lastTrendingRefresh": "2027-01-01",
   "topics": [
     {
       "slug": "when-to-own-vs-rent-event-technology",
@@ -20,12 +20,12 @@
       "title": "Building a Multi-Year Event Production Playbook",
       "track": "B",
       "minWords": 1200,
-      "opportunityScore": 92,
+      "opportunityScore": 93,
       "status": "queued",
       "publishedAt": "2026-09-18",
       "primaryKeyword": "event production playbook",
       "serviceCta": "/nationwide-event-production",
-      "rationale": "Score bumped 2026-10: Q4 planning season drives multi-year playbook intent."
+      "rationale": "Score bumped 2027-01: Q1 SKO and annual-meeting calendars lock production standards for the year."
     },
     {
       "slug": "how-marketing-leaders-brief-production-partners",
@@ -187,10 +187,11 @@
       "title": "Procurement Timelines for Flagship Events",
       "track": "B",
       "minWords": 1200,
-      "opportunityScore": 82,
+      "opportunityScore": 86,
       "status": "queued",
       "primaryKeyword": "event production procurement timeline",
-      "serviceCta": "/contact"
+      "serviceCta": "/contact",
+      "rationale": "Score bumped 2027-01: Q1 vendor lock window for spring SKOs and H1 annual meetings."
     },
     {
       "slug": "brand-safety-on-live-camera-and-led",
@@ -407,6 +408,39 @@
       "primaryKeyword": "event technology vendor consolidation",
       "serviceCta": "/nationwide-event-production",
       "rationale": "Monthly replenish 2026-10. Procurement-led consolidation vs operational resilience. Complements published standardize-av-vendors-across-markets and queued touring-show-vs-local-vendor-hybrid-model."
+    },
+    {
+      "slug": "production-escalation-tiers-for-flagship-events",
+      "title": "Production Escalation Tiers for Flagship Events (When Good Enough Stops Being Good Enough)",
+      "track": "B",
+      "minWords": 1200,
+      "opportunityScore": 91,
+      "status": "queued",
+      "primaryKeyword": "flagship event production escalation",
+      "serviceCta": "/contact",
+      "rationale": "Monthly replenish 2027-01. Executive framework for when to add TD, show caller, redundancy, or rehearsal hours — complements published executive-briefing-production-standards tier model with procurement-facing gates."
+    },
+    {
+      "slug": "board-level-approval-framework-for-event-production-spend",
+      "title": "Board-Level Approval Framework for Event Production Spend",
+      "track": "B",
+      "minWords": 1200,
+      "opportunityScore": 90,
+      "status": "queued",
+      "primaryKeyword": "event production budget board approval",
+      "serviceCta": "/nationwide-event-production",
+      "rationale": "Monthly replenish 2027-01. Q1 budget season — what finance and boards need before approving flagship line items. No pricing claims; outcome and risk framing only."
+    },
+    {
+      "slug": "measuring-hybrid-roi-without-vanity-metrics",
+      "title": "Measuring Hybrid ROI Without Vanity Metrics",
+      "track": "B",
+      "minWords": 1200,
+      "opportunityScore": 88,
+      "status": "queued",
+      "primaryKeyword": "hybrid event production roi metrics",
+      "serviceCta": "/work",
+      "rationale": "Monthly replenish 2027-01. Executive decision layer after published when-hybrid-is-worth and event-production-roi — defines comparable metrics across in-room and remote cohorts. No pricing claims."
     }
   ]
 }
