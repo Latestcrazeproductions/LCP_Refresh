@@ -133,8 +133,8 @@ export const siteContent = {
             alt: 'Full general session stage with center LED wall, side column displays, and trimmed house lighting before doors',
           },
           {
-            src: 'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?q=80&w=2070&auto=format&fit=crop',
-            alt: 'Ultra-wide seamless LED backdrop behind a presenter at a corporate general session',
+            src: 'https://images.unsplash.com/photo-1772587001625-1bbcccb2f030?q=80&w=2070&auto=format&fit=crop',
+            alt: 'Center LED wall with presenter IMAG and slide content zones during a live corporate keynote',
           },
           {
             src: 'https://images.unsplash.com/photo-1516450360412-c074710272a4?q=80&w=2070&auto=format&fit=crop',
