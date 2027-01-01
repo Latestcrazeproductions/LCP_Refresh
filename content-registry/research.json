@@ -3,49 +3,329 @@
   "lastScanCadence": "monthly",
   "lastCompetitorAuditAt": "2026-10-01T20:45:00.000Z",
   "lastCompetitorAuditQuarter": "2026-Q4",
-  "lastTrendingScanAt": "2026-10-01T20:01:00.000Z",
+  "lastTrendingScanAt": "2027-01-01T18:00:00.000Z",
   "lastTrendingCadence": "monthly-trends",
   "dataSources": {
     "gscSnapshot": {
       "status": "missing",
-      "note": "No committed export in content-registry/gsc-snapshot/. 2026-08 STATUS.json still pending_export. Trending refresh uses industry signals and published-content delta; GSC-weighted re-ranking deferred until queries.csv lands.",
+      "note": "No committed GSC export in content-registry/gsc-snapshot/. 2026-08 STATUS.json still pending_export. Jan 2027 trending uses published-content delta, Q1 seasonality, and industry signals; impression-weighted re-ranking deferred until queries.csv lands.",
       "pendingPeriods": [
         "2026-08",
-        "2026-09"
+        "2026-09",
+        "2026-10",
+        "2026-11",
+        "2026-12"
       ]
     },
     "salesIntel": {
       "status": "empty",
       "lastUpdated": null,
-      "note": "sales-intel.json has no buyerQuestions, objections, or dealThemes. Trending signals weighted toward industry sources, Q4 seasonality, and Google Trends (directional only)."
+      "note": "sales-intel.json has no buyerQuestions, objections, or dealThemes. Jan 2027 weights on Q1 fiscal-year cycles, SKO execution season, and industry signals. Google Trends directional only."
     },
     "googleTrends": {
       "status": "directional",
-      "note": "Google Trends used for term comparison and seasonality only — not search volume. Compared broadcast keynote production, hybrid event production, corporate gala production, sales kickoff av, event production vendor (Sep–Oct 2026 window). Q4 gala and SKO planning terms show seasonal lift vs summer baseline."
+      "note": "Google Trends used for term comparison and seasonality only \u2014 not search volume. Compared sales kickoff av production, executive town hall av, conference changeover av, corporate livestream failover, flagship event procurement (Nov 2026\u2013Jan 2027 window). SKO execution and town-hall terms lift vs Q4 gala trough; failover/redundancy steady."
     },
     "industrySignals": {
       "status": "reviewed",
-      "reviewedAt": "2026-10-01",
+      "reviewedAt": "2027-01-01",
       "sources": [
-        "AV industry 2026 trend roundups (hybrid baseline, immersive stage design, broadcast-grade keynotes, ROI accountability)",
-        "Competitor content patterns on hybrid checklists and multi-camera keynote specs",
-        "Q4 planning season: multi-year playbook and vendor consolidation governance rising in enterprise procurement cycles",
-        "Streaming redundancy and failover specs appearing in competitor hybrid/livestream capture content",
-        "2026 AV industry consensus: hybrid as two parallel productions (not webcam-on-stage); broadcast-grade keynotes with camera-optimized lighting and redundant internet",
-        "Q4 enterprise calendar: gala/awards season, SKO and annual-meeting budget lock, vendor RFP and scorecard cycles",
-        "Competitor content patterns: multi-camera hybrid guides, house-AV scope splits, confidence-monitor and return-feed specs",
-        "Five topics published since Aug trending scan: hybrid-event-av-checklist, general-session-design-tips, phoenix-hybrid-event-production-guide, when-to-own-vs-rent-event-technology, production-kpis-for-annual-meetings"
+        "Q1 enterprise calendar: SKO and annual-meeting execution (Jan\u2013Mar), new fiscal-year production budgets, flagship vendor lock for H1 events",
+        "2026\u20132027 AV consensus: hybrid programs still run as parallel in-room and remote productions \u2014 failover, return feeds, and encoder redundancy remain documented failure points",
+        "Published since Oct trending scan: broadcast-keynote-production-checklist, house-av-vs-production-vendor-scope, union-labor-planning-for-corporate-events, scottsdale-corporate-event-venues; keynote/hybrid cluster now live \u2014 extend with failover and return-feed capture",
+        "Competitor blogs emphasize multi-day conference changeover, town-hall minimums, and procurement timelines for spring conferences",
+        "Conference production head term still a service-page gap; capture blogs should feed /feeds/conference-production when it ships",
+        "Scottsdale venue authority asset live \u2014 geo proof pattern for Phase 2 without opening new city sites"
       ]
     }
   },
   "trendingTopics": [
+    {
+      "slug": "streaming-backup-and-failover-for-corporate-livestreams",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Streaming Backup and Failover for Corporate Livestreams",
+      "trendDirection": "rising",
+      "opportunityScore": 93,
+      "signals": [
+        "Hybrid baseline makes failover specs table stakes, not premium add-on",
+        "Gap vs published hybrid checklist \u2014 encoder/redundancy depth missing",
+        "New topic added monthly replenish 2026-10",
+        "Jan 2027 top unpublished capture gap \u2014 encoder and path redundancy after hybrid baseline is live on site"
+      ],
+      "cannibalizationNotes": "Complements hybrid-event-av-checklist. Do not rewrite or compete with hybrid head intent."
+    },
+    {
+      "slug": "procurement-timelines-for-flagship-events",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Procurement Timelines for Flagship Events",
+      "trendDirection": "rising",
+      "opportunityScore": 91,
+      "signals": [
+        "Oct\u2013Nov is SKO and annual-meeting vendor lock window for Q1\u2013Q2 2027 events",
+        "Track B; complements published sales-kickoff-production-timeline (capture) with executive procurement view",
+        "Enterprise RFP cycles align with Q4 trending refresh",
+        "New fiscal year (Jan) drives H1 flagship procurement and vendor lock decisions"
+      ],
+      "cannibalizationNotes": "Safe \u2014 timeline/strategy intent. CTA to /contact."
+    },
+    {
+      "slug": "production-standards-for-board-and-investor-events",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Production Standards for Board and Investor Events",
+      "trendDirection": "rising",
+      "opportunityScore": 90,
+      "signals": [
+        "Board and investor programs carry reputational risk beyond internal town halls",
+        "Complements published executive-briefing-production-standards with governance tier",
+        "New topic added monthly replenish 2026-10",
+        "Board calendar cycles in Q1; governance-tier strategy gap remains unpublished"
+      ],
+      "cannibalizationNotes": "Safe \u2014 executive strategy. Distinct from executive briefing article. No pricing claims."
+    },
+    {
+      "slug": "hybrid-return-feed-for-remote-presenters",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Hybrid Return Feeds for Remote Presenters: What to Test Before Doors",
+      "trendDirection": "rising",
+      "opportunityScore": 90,
+      "signals": [
+        "2026 industry framing: hybrid is two parallel productions \u2014 return feeds are a documented failure point",
+        "Complements published hybrid-event-av-checklist; extends hybrid cluster without rewriting that page",
+        "Google Trends (directional): remote presenter and hybrid return feed terms steady post-summer",
+        "Q1 SKO and town halls stress return feeds; extends published keynote and hybrid cluster"
+      ],
+      "cannibalizationNotes": "Safe \u2014 technical long-tail. Internal link to /blog/hybrid-event-av-checklist. Do not cannibalize /feeds/av-production."
+    },
+    {
+      "slug": "governing-vendor-consolidation-for-event-technology",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Governing Vendor Consolidation for Event Technology (Without a Single Point of Failure)",
+      "trendDirection": "rising",
+      "opportunityScore": 88,
+      "signals": [
+        "Procurement-led vendor consolidation vs operational resilience tension in 2026",
+        "Complements standardize-av-vendors-across-markets published article",
+        "New topic added monthly replenish 2026-10",
+        "Fiscal-year vendor rationalization reviews align with January procurement windows"
+      ],
+      "cannibalizationNotes": "Strategy governance angle. Do not duplicate standardize article. No city names."
+    },
+    {
+      "slug": "executive-town-hall-av-minimums",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Executive Town Hall AV Minimums That Protect the Brand",
+      "trendDirection": "seasonal-rising",
+      "opportunityScore": 84,
+      "signals": [
+        "Q1 internal comms and all-hands season \u2014 distinct from Q4 gala capture cluster",
+        "Google Trends (directional): executive town hall av lifts Jan\u2013Feb vs Dec gala trough",
+        "No live LCP blog; complements published hybrid and keynote cluster for lower-stakes programs",
+        "Q1 internal comms season \u2014 town-hall specs spike vs Q4 external gala focus"
+      ],
+      "cannibalizationNotes": "Safe \u2014 town-hall long-tail. Do not target av production company head term. CTA /services/audio."
+    },
+    {
+      "slug": "multi-day-conference-changeover-playbook",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Multi-Day Conference Changeover Playbook",
+      "trendDirection": "seasonal-rising",
+      "opportunityScore": 83,
+      "signals": [
+        "Spring conference bookings finalize in Q1; changeover specs are competitor capture pattern",
+        "Pairs with published breakout-room-av-that-scales and planned /feeds/conference-production",
+        "Operational gap \u2014 no live LCP page on room-turn timelines",
+        "Spring conference season prep starts Q1; changeover pain rises in competitor capture content"
+      ],
+      "cannibalizationNotes": "Safe \u2014 changeover operations. Link /events/conferences and /blog/breakout-room-av-that-scales."
+    },
+    {
+      "slug": "backup-playback-and-show-file-redundancy",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Backup Playback and Show-File Redundancy for Live Programs",
+      "trendDirection": "rising",
+      "opportunityScore": 80,
+      "signals": [
+        "Sibling to streaming-backup topic \u2014 playback route redundancy for general sessions",
+        "Q1 SKO decks and locked content increase playback failure risk"
+      ],
+      "cannibalizationNotes": "Complements content-lock-deadlines-for-event-playback (published). Do not duplicate playback lock article."
+    },
+    {
+      "slug": "simultaneous-interpretation-av-for-conferences",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Simultaneous Interpretation AV for Conferences: A Planner Spec List",
+      "trendDirection": "steady-rising",
+      "opportunityScore": 79,
+      "signals": [
+        "International conference season ramps in H1; interpretation booths are recurring RFP line item",
+        "No live LCP capture on interpretation AV specs"
+      ],
+      "cannibalizationNotes": "Safe \u2014 interpretation long-tail. CTA /services/audio."
+    },
+    {
+      "slug": "broadcast-keynote-production-checklist",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Broadcast-Grade Keynote Production: A Planner's Checklist",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "2026 trend: multi-camera keynotes with separate in-room vs remote audience design",
+        "Buyer pain: confidence monitors, remote presenter return feeds, untested playback routes",
+        "No existing LCP blog or matrix page covers broadcast keynote production specs",
+        "Google Trends (directional): 'multi camera live stream corporate' interest up vs 2025",
+        "Score re-ranked 2026-10 based on sustained industry signal",
+        "Aligns with 2026 multi-camera keynote trend; complements published when-you-need-imag-and-delay-screens",
+        "Closes practical gap while /feeds/av-production-corporate-keynotes remains planned",
+        "Top Oct 2026 industry signal: executives speak to camera for twelve time zones \u2014 broadcast TV standards now baseline",
+        "Google Trends (directional): broadcast keynote and multi-camera corporate stream hold elevated Q4 interest",
+        "Pairs with queued confidence-monitor-placement and hybrid-return-feed topics",
+        "Published 2026-09-18; monitor GSC when snapshot lands; faq_refresh beats net-new keynote checklist content"
+      ],
+      "cannibalizationNotes": "Safe \u2014 long-tail 'broadcast keynote production'. Do not target 'conference production company' head term. Link to /services/led-walls and /services/stage."
+    },
+    {
+      "slug": "house-av-vs-production-vendor-scope",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "House AV vs Production Vendor: How to Split Scope Without Gaps",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Queued score 83; brief exists; evergreen commercial-investigation adjacent to hire-vs-in-house strategy blog",
+        "Buyer pain: scope gaps at hotel ballrooms and convention centers",
+        "Supports inbound qualification without pricing claims",
+        "Q4 RFP and vendor-selection season \u2014 scope-split questions spike in enterprise procurement cycles",
+        "Evergreen buyer pain with no LCP published page; competitors rank on house-AV comparison content",
+        "Aligns with Track B vendor-scorecards and proposal-reading topics in strategy queue",
+        "Published 2026-09-23; Q1 ballroom contracts still reference house-AV scope \u2014 monitor and interlink failover topics"
+      ],
+      "cannibalizationNotes": "Safe \u2014 scope/decision content. CTA to /services. Do not compete with /feeds/av-production head term."
+    },
+    {
+      "slug": "building-a-multi-year-event-production-playbook",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Building a Multi-Year Event Production Playbook",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Q4 planning season drives multi-year production standardization",
+        "Enterprise buyers consolidating vendor relationships into 2027 calendars",
+        "Track B queue leader after monthly replenish 2026-10",
+        "Top queued strategy topic (score 90); executive playbook intent",
+        "Strategy queue at 20/22 target \u2014 near capacity",
+        "Q4 budget lock for 2027 annual meetings and SKO programs \u2014 multi-year production planning is timely",
+        "Track B executive intent; complements published production-kpis-for-annual-meetings and risk-register",
+        "Industry shift: events as revenue tools requires repeatable production standards across years",
+        "Published 2026-09-18; Q1 playbook adoption aligns with fiscal planning \u2014 faq_refresh only"
+      ],
+      "cannibalizationNotes": "Safe \u2014 strategy/playbook intent. No city names. No pricing claims."
+    },
+    {
+      "slug": "vendor-scorecards-for-event-production",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Vendor Scorecards for Event Production Partners",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Q4 vendor evaluation and renewal cycles \u2014 scorecard frameworks rise with RFP season",
+        "Supports inbound qualification; pairs with house-av-vs-production-vendor-scope capture topic",
+        "Track B priority for October strategy cadence",
+        "Published 2026-09-23; pairs with governing-vendor-consolidation strategy topic in queue"
+      ],
+      "cannibalizationNotes": "Safe \u2014 procurement/strategy intent. CTA to /contact."
+    },
+    {
+      "slug": "event-production-roi-for-planners",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "Event Production ROI: What Executives Should Measure",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Enterprise planners under pressure for measurable post-event ROI in 2026",
+        "Strategy content gap \u2014 competitors frame AV as cost center; LCP can reframe as revenue/retention lever",
+        "Track B priority for monthly cadence balance"
+      ],
+      "cannibalizationNotes": "Safe \u2014 executive/strategy intent. No city names. Do not use pricing claims."
+    },
+    {
+      "slug": "confidence-monitor-placement-for-keynotes",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Confidence Monitor Placement for Keynotes (Without the Presenter Squint)",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Queued score 85; brief exists; extends keynote production cluster",
+        "Complements broadcast-keynote-production-checklist and published keynote-stage-lighting-for-planners",
+        "Broadcast-grade keynote trend drives confidence-monitor spec questions",
+        "Pairs with broadcast-keynote-production-checklist cluster"
+      ],
+      "cannibalizationNotes": "Safe \u2014 presenter-system long-tail. CTA to /services/stage."
+    },
+    {
+      "slug": "when-hybrid-is-worth-the-production-cost",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "When Hybrid Is Worth the Production Cost (and When It Is Not)",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Post-hybrid-checklist publish: buyers need ROI/decision framework, not just specs",
+        "Track B executive decision content; Q4 budget scrutiny amplifies hybrid cost questions",
+        "Industry: hybrid as baseline does not mean hybrid for every session \u2014 decision content gap"
+      ],
+      "cannibalizationNotes": "Safe \u2014 strategy/decision intent. Link to /blog/hybrid-event-av-checklist. No pricing claims."
+    },
+    {
+      "slug": "load-in-timeline-for-hotel-ballrooms",
+      "layer": "national",
+      "contentType": "capture",
+      "proposedTitle": "Hotel Ballroom Load-In Timeline: What Planners Should Put in the Contract",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Queued score 84; brief exists; operational gap no live blog covers",
+        "Pairs with power-and-rigging-asks-for-venue-contracts in queue",
+        "Featured-venues authority asset can internal-link once published",
+        "Q4 holiday party and gala load-ins peak \u2014 contract timeline content timely for planners",
+        "Brief exists; high practical value for venue negotiation season",
+        "Google Trends (directional): hotel ballroom event production steady Q4 lift"
+      ],
+      "cannibalizationNotes": "Safe \u2014 contract/planner content. CTA to /services/stage."
+    },
+    {
+      "slug": "hire-vs-in-house-av-team",
+      "layer": "national",
+      "contentType": "strategy",
+      "proposedTitle": "When to Hire an Event Production Partner vs In-House AV",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 72,
+      "signals": [
+        "Evergreen commercial investigation intent \u2014 rises when corporate travel/event budgets tighten",
+        "Supports inbound sales qualification without pricing claims"
+      ],
+      "cannibalizationNotes": "Safe \u2014 comparison/decision content. CTA to /contact and /nationwide-event-production."
+    },
     {
       "slug": "hybrid-event-av-checklist",
       "layer": "national",
       "contentType": "capture",
       "proposedTitle": "Hybrid Event AV Checklist for Corporate Teams",
       "trendDirection": "published-monitor",
-      "opportunityScore": 75,
+      "opportunityScore": 72,
       "signals": [
         "Industry consensus: hybrid is baseline standard in 2026, not optional add-on",
         "Google Trends (directional): sustained interest in hybrid event production vs pre-2024 baseline",
@@ -53,11 +333,11 @@
         "Aligns with LCP services (multi-camera, streaming, lighting-for-camera) without targeting head terms",
         "Published 2026-08-03; hybrid baseline remains industry standard",
         "Geo complement live: phoenix-hybrid-event-production-guide",
-        "Published 2026-08-03 — hybrid baseline trend validated by publication",
+        "Published 2026-08-03 \u2014 hybrid baseline trend validated by publication",
         "Monitor GSC when 2026-08 snapshot lands; faq_refresh if impressions climb",
         "Cluster extensions (return feeds, hybrid cost decision) now higher priority than net-new hybrid checklist"
       ],
-      "cannibalizationNotes": "Published — do not duplicate. Extend via hybrid-return-feed and when-hybrid-is-worth-the-production-cost."
+      "cannibalizationNotes": "Published \u2014 do not duplicate. Extend via hybrid-return-feed and when-hybrid-is-worth-the-production-cost."
     },
     {
       "slug": "general-session-design-tips",
@@ -72,65 +352,10 @@
         "Complements published led-wall-sizing-for-events without duplicating pixel-pitch content",
         "Published 2026-09-17; monitor for GSC traction when snapshot available",
         "Immersive stage design trend; complements led-wall-sizing-for-events",
-        "Published 2026-09-17 — immersive stage design trend captured",
+        "Published 2026-09-17 \u2014 immersive stage design trend captured",
         "Monitor GSC; faq_refresh as needed. Deprioritize net-new general-session content"
       ],
-      "cannibalizationNotes": "Published — monitor only. Do not publish competing general-session articles."
-    },
-    {
-      "slug": "broadcast-keynote-production-checklist",
-      "layer": "national",
-      "contentType": "capture",
-      "proposedTitle": "Broadcast-Grade Keynote Production: A Planner's Checklist",
-      "trendDirection": "rising",
-      "opportunityScore": 94,
-      "signals": [
-        "2026 trend: multi-camera keynotes with separate in-room vs remote audience design",
-        "Buyer pain: confidence monitors, remote presenter return feeds, untested playback routes",
-        "No existing LCP blog or matrix page covers broadcast keynote production specs",
-        "Google Trends (directional): 'multi camera live stream corporate' interest up vs 2025",
-        "Score re-ranked 2026-10 based on sustained industry signal",
-        "Brief exists; ready for content agent assignment",
-        "Top queued capture topic (score 86); brief exists; no live page yet",
-        "Aligns with 2026 multi-camera keynote trend; complements published when-you-need-imag-and-delay-screens",
-        "Closes practical gap while /feeds/av-production-corporate-keynotes remains planned",
-        "Top Oct 2026 industry signal: executives speak to camera for twelve time zones — broadcast TV standards now baseline",
-        "Competitors publishing multi-camera hybrid and keynote specs; LCP queue item still unpublished",
-        "Google Trends (directional): broadcast keynote and multi-camera corporate stream hold elevated Q4 interest",
-        "Pairs with queued confidence-monitor-placement and hybrid-return-feed topics"
-      ],
-      "cannibalizationNotes": "Safe — long-tail 'broadcast keynote production'. Do not target 'conference production company' head term. Link to /services/led-walls and /services/stage."
-    },
-    {
-      "slug": "event-production-roi-for-planners",
-      "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "Event Production ROI: What Executives Should Measure",
-      "trendDirection": "rising",
-      "opportunityScore": 85,
-      "signals": [
-        "Enterprise planners under pressure for measurable post-event ROI in 2026",
-        "Strategy content gap — competitors frame AV as cost center; LCP can reframe as revenue/retention lever",
-        "Track B priority for monthly cadence balance"
-      ],
-      "cannibalizationNotes": "Safe — executive/strategy intent. No city names. Do not use pricing claims."
-    },
-    {
-      "slug": "dallas-conference-production-trends",
-      "layer": "geo",
-      "contentType": "capture",
-      "siteId": "dallas-tx",
-      "proposedTitle": "Conference Production Trends in Dallas, TX",
-      "trendDirection": "deferred",
-      "opportunityScore": 55,
-      "signals": [
-        "Phase 2 pilot city — conference production is core LCP vertical",
-        "Geo layer must include city; local + national trend synthesis differentiates from national blogs",
-        "Google Trends (directional): Dallas metro shows elevated interest in corporate conference AV vs national average",
-        "Geo expansion blocked (allowNewGeoSites false) — national conference feeds take priority",
-        "Re-score when Phase 2 gate opens"
-      ],
-      "cannibalizationNotes": "Geo-safe when published — city required. Deferred until Phase 2."
+      "cannibalizationNotes": "Published \u2014 monitor only. Do not publish competing general-session articles."
     },
     {
       "slug": "phoenix-hybrid-event-production-guide",
@@ -141,211 +366,28 @@
       "trendDirection": "published-monitor",
       "opportunityScore": 70,
       "signals": [
-        "Phoenix is live geo site — immediate publish path once content agent assigned",
+        "Phoenix is live geo site \u2014 immediate publish path once content agent assigned",
         "Hybrid baseline trend + local venue/internet redundancy angles (resort ballrooms, corporate campuses)",
         "Fills geo gap while national hybrid checklist covers generic specs",
-        "Published 2026-09-14 — geo hybrid gap closed for Phoenix",
+        "Published 2026-09-14 \u2014 geo hybrid gap closed for Phoenix",
         "Monitor GSC for phoenix hybrid queries; faq_refresh if needed"
       ],
-      "cannibalizationNotes": "Published — geo-safe. Do not cannibalize /phoenix-av-production head term."
-    },
-    {
-      "slug": "hire-vs-in-house-av-team",
-      "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "When to Hire an Event Production Partner vs In-House AV",
-      "trendDirection": "steady",
-      "opportunityScore": 78,
-      "signals": [
-        "Evergreen commercial investigation intent — rises when corporate travel/event budgets tighten",
-        "Supports inbound sales qualification without pricing claims"
-      ],
-      "cannibalizationNotes": "Safe — comparison/decision content. CTA to /contact and /nationwide-event-production."
+      "cannibalizationNotes": "Published \u2014 geo-safe. Do not cannibalize /phoenix-av-production head term."
     },
     {
       "slug": "corporate-gala-production-guide",
       "layer": "national",
       "contentType": "capture",
       "proposedTitle": "Corporate Gala Production: A Planner's Guide",
-      "trendDirection": "refresh-opportunity",
+      "trendDirection": "published-monitor",
       "opportunityScore": 68,
       "signals": [
-        "Galas and awards remain tier-2 event type in matrix; live page is thin — refresh opportunity",
+        "Galas and awards remain tier-2 event type in matrix; live page is thin \u2014 refresh opportunity",
         "Less 'new trend' than hybrid/immersive, but steady Q4 gala seasonality (Google Trends directional)",
-        "Live page thin — Q4 gala season makes faq_refresh timely",
+        "Live page thin \u2014 Q4 gala season makes faq_refresh timely",
         "New queued gala-dinner-to-program-transition complements without replacing this page"
       ],
       "cannibalizationNotes": "Live but thin. nextAction faq_refresh; do not create second gala guide."
-    },
-    {
-      "slug": "scottsdale-corporate-event-venues",
-      "layer": "geo",
-      "contentType": "authority",
-      "siteId": "scottsdale-az",
-      "proposedTitle": "Scottsdale Corporate Event Venues: Production Considerations",
-      "trendDirection": "deferred",
-      "opportunityScore": 50,
-      "signals": [
-        "Venue guides are authority assets (15% content mix target)",
-        "Scottsdale resort venues common in LCP market — local proof asset for Phase 2 geo batch",
-        "Venue guides are authority assets but geo creation deferred",
-        "Q4 resort season relevant when Phase 2 opens"
-      ],
-      "cannibalizationNotes": "Geo-safe — venue guide, not service head term. No unapproved client names."
-    },
-    {
-      "slug": "led-wall-sizing-for-events",
-      "layer": "national",
-      "contentType": "capture",
-      "proposedTitle": "How to Size LED Walls for Corporate Events",
-      "trendDirection": "sustained",
-      "opportunityScore": 60,
-      "signals": [
-        "LED walls remain centerpiece trend but LCP already published strong capture content 2026-07-27",
-        "Maintain with faq_refresh; deprioritize net-new LED sizing content",
-        "Published; /feeds/led-walls now live owns head term",
-        "Deprioritize net-new LED sizing content; faq_refresh only"
-      ],
-      "cannibalizationNotes": "Published — do not publish second LED sizing article. Head term owned by /feeds/led-walls."
-    },
-    {
-      "slug": "building-a-multi-year-event-production-playbook",
-      "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "Building a Multi-Year Event Production Playbook",
-      "trendDirection": "rising",
-      "opportunityScore": 90,
-      "signals": [
-        "Q4 planning season drives multi-year production standardization",
-        "Enterprise buyers consolidating vendor relationships into 2027 calendars",
-        "Track B queue leader after monthly replenish 2026-10",
-        "Top queued strategy topic (score 90); executive playbook intent",
-        "Strategy queue at 20/22 target — near capacity",
-        "Q4 budget lock for 2027 annual meetings and SKO programs — multi-year production planning is timely",
-        "Track B executive intent; complements published production-kpis-for-annual-meetings and risk-register",
-        "Industry shift: events as revenue tools requires repeatable production standards across years"
-      ],
-      "cannibalizationNotes": "Safe — strategy/playbook intent. No city names. No pricing claims."
-    },
-    {
-      "slug": "production-standards-for-board-and-investor-events",
-      "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "Production Standards for Board and Investor Events",
-      "trendDirection": "steady-rising",
-      "opportunityScore": 89,
-      "signals": [
-        "Board and investor programs carry reputational risk beyond internal town halls",
-        "Complements published executive-briefing-production-standards with governance tier",
-        "New topic added monthly replenish 2026-10"
-      ],
-      "cannibalizationNotes": "Safe — executive strategy. Distinct from executive briefing article. No pricing claims."
-    },
-    {
-      "slug": "streaming-backup-and-failover-for-corporate-livestreams",
-      "layer": "national",
-      "contentType": "capture",
-      "proposedTitle": "Streaming Backup and Failover for Corporate Livestreams",
-      "trendDirection": "rising",
-      "opportunityScore": 87,
-      "signals": [
-        "Hybrid baseline makes failover specs table stakes, not premium add-on",
-        "Gap vs published hybrid checklist — encoder/redundancy depth missing",
-        "New topic added monthly replenish 2026-10"
-      ],
-      "cannibalizationNotes": "Complements hybrid-event-av-checklist. Do not rewrite or compete with hybrid head intent."
-    },
-    {
-      "slug": "governing-vendor-consolidation-for-event-technology",
-      "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "Governing Vendor Consolidation for Event Technology (Without a Single Point of Failure)",
-      "trendDirection": "steady-rising",
-      "opportunityScore": 88,
-      "signals": [
-        "Procurement-led vendor consolidation vs operational resilience tension in 2026",
-        "Complements standardize-av-vendors-across-markets published article",
-        "New topic added monthly replenish 2026-10"
-      ],
-      "cannibalizationNotes": "Strategy governance angle. Do not duplicate standardize article. No city names."
-    },
-    {
-      "slug": "house-av-vs-production-vendor-scope",
-      "layer": "national",
-      "contentType": "capture",
-      "proposedTitle": "House AV vs Production Vendor: How to Split Scope Without Gaps",
-      "trendDirection": "rising",
-      "opportunityScore": 91,
-      "signals": [
-        "Queued score 83; brief exists; evergreen commercial-investigation adjacent to hire-vs-in-house strategy blog",
-        "Buyer pain: scope gaps at hotel ballrooms and convention centers",
-        "Supports inbound qualification without pricing claims",
-        "Q4 RFP and vendor-selection season — scope-split questions spike in enterprise procurement cycles",
-        "Evergreen buyer pain with no LCP published page; competitors rank on house-AV comparison content",
-        "Aligns with Track B vendor-scorecards and proposal-reading topics in strategy queue"
-      ],
-      "cannibalizationNotes": "Safe — scope/decision content. CTA to /services. Do not compete with /feeds/av-production head term."
-    },
-    {
-      "slug": "load-in-timeline-for-hotel-ballrooms",
-      "layer": "national",
-      "contentType": "capture",
-      "proposedTitle": "Hotel Ballroom Load-In Timeline: What Planners Should Put in the Contract",
-      "trendDirection": "seasonal-rising",
-      "opportunityScore": 83,
-      "signals": [
-        "Queued score 84; brief exists; operational gap no live blog covers",
-        "Pairs with power-and-rigging-asks-for-venue-contracts in queue",
-        "Featured-venues authority asset can internal-link once published",
-        "Q4 holiday party and gala load-ins peak — contract timeline content timely for planners",
-        "Brief exists; high practical value for venue negotiation season",
-        "Google Trends (directional): hotel ballroom event production steady Q4 lift"
-      ],
-      "cannibalizationNotes": "Safe — contract/planner content. CTA to /services/stage."
-    },
-    {
-      "slug": "confidence-monitor-placement-for-keynotes",
-      "layer": "national",
-      "contentType": "capture",
-      "proposedTitle": "Confidence Monitor Placement for Keynotes (Without the Presenter Squint)",
-      "trendDirection": "rising",
-      "opportunityScore": 85,
-      "signals": [
-        "Queued score 85; brief exists; extends keynote production cluster",
-        "Complements broadcast-keynote-production-checklist and published keynote-stage-lighting-for-planners",
-        "Broadcast-grade keynote trend drives confidence-monitor spec questions",
-        "Brief already exists; queued for content agent — promote in October capture priority",
-        "Pairs with broadcast-keynote-production-checklist cluster"
-      ],
-      "cannibalizationNotes": "Safe — presenter-system long-tail. CTA to /services/stage."
-    },
-    {
-      "slug": "vendor-scorecards-for-event-production",
-      "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "Vendor Scorecards for Event Production Partners",
-      "trendDirection": "rising",
-      "opportunityScore": 89,
-      "signals": [
-        "Q4 vendor evaluation and renewal cycles — scorecard frameworks rise with RFP season",
-        "Supports inbound qualification; pairs with house-av-vs-production-vendor-scope capture topic",
-        "Track B priority for October strategy cadence"
-      ],
-      "cannibalizationNotes": "Safe — procurement/strategy intent. CTA to /contact."
-    },
-    {
-      "slug": "hybrid-return-feed-for-remote-presenters",
-      "layer": "national",
-      "contentType": "capture",
-      "proposedTitle": "Hybrid Return Feeds for Remote Presenters: What to Test Before Doors",
-      "trendDirection": "rising",
-      "opportunityScore": 88,
-      "signals": [
-        "2026 industry framing: hybrid is two parallel productions — return feeds are a documented failure point",
-        "Complements published hybrid-event-av-checklist; extends hybrid cluster without rewriting that page",
-        "Google Trends (directional): remote presenter and hybrid return feed terms steady post-summer"
-      ],
-      "cannibalizationNotes": "Safe — technical long-tail. Internal link to /blog/hybrid-event-av-checklist. Do not cannibalize /feeds/av-production."
     },
     {
       "slug": "gala-dinner-to-program-transition",
@@ -353,41 +395,62 @@
       "contentType": "capture",
       "proposedTitle": "Gala Dinner-to-Program Transition: Clocks, Lighting, and Comms",
       "trendDirection": "seasonal-rising",
-      "opportunityScore": 86,
+      "opportunityScore": 68,
       "signals": [
-        "Q4 gala and awards season — dinner-to-program transitions are a recurring show-caller pain point",
-        "Google Trends (directional): corporate gala production shows seasonal lift Sep–Nov vs summer trough",
+        "Q4 gala and awards season \u2014 dinner-to-program transitions are a recurring show-caller pain point",
+        "Google Trends (directional): corporate gala production shows seasonal lift Sep\u2013Nov vs summer trough",
         "Complements live /blog/corporate-gala-production-guide (thin; faq_refresh) and awards-show-cue-to-cue"
       ],
-      "cannibalizationNotes": "Safe — operational gala content. Link to /events/galas-awards. Do not retarget gala head terms."
+      "cannibalizationNotes": "Safe \u2014 operational gala content. Link to /events/galas-awards. Do not retarget gala head terms."
     },
     {
-      "slug": "when-hybrid-is-worth-the-production-cost",
+      "slug": "led-wall-sizing-for-events",
       "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "When Hybrid Is Worth the Production Cost (and When It Is Not)",
-      "trendDirection": "rising",
-      "opportunityScore": 84,
+      "contentType": "capture",
+      "proposedTitle": "How to Size LED Walls for Corporate Events",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 60,
       "signals": [
-        "Post-hybrid-checklist publish: buyers need ROI/decision framework, not just specs",
-        "Track B executive decision content; Q4 budget scrutiny amplifies hybrid cost questions",
-        "Industry: hybrid as baseline does not mean hybrid for every session — decision content gap"
+        "LED walls remain centerpiece trend but LCP already published strong capture content 2026-07-27",
+        "Maintain with faq_refresh; deprioritize net-new LED sizing content",
+        "Published; /feeds/led-walls now live owns head term",
+        "Deprioritize net-new LED sizing content; faq_refresh only"
       ],
-      "cannibalizationNotes": "Safe — strategy/decision intent. Link to /blog/hybrid-event-av-checklist. No pricing claims."
+      "cannibalizationNotes": "Published \u2014 do not publish second LED sizing article. Head term owned by /feeds/led-walls."
     },
     {
-      "slug": "procurement-timelines-for-flagship-events",
-      "layer": "national",
-      "contentType": "strategy",
-      "proposedTitle": "Procurement Timelines for Flagship Events",
-      "trendDirection": "seasonal-rising",
-      "opportunityScore": 82,
+      "slug": "dallas-conference-production-trends",
+      "layer": "geo",
+      "contentType": "capture",
+      "siteId": "dallas-tx",
+      "proposedTitle": "Conference Production Trends in Dallas, TX",
+      "trendDirection": "deferred",
+      "opportunityScore": 55,
       "signals": [
-        "Oct–Nov is SKO and annual-meeting vendor lock window for Q1–Q2 2027 events",
-        "Track B; complements published sales-kickoff-production-timeline (capture) with executive procurement view",
-        "Enterprise RFP cycles align with Q4 trending refresh"
+        "Phase 2 pilot city \u2014 conference production is core LCP vertical",
+        "Geo layer must include city; local + national trend synthesis differentiates from national blogs",
+        "Google Trends (directional): Dallas metro shows elevated interest in corporate conference AV vs national average",
+        "Geo expansion blocked (allowNewGeoSites false) \u2014 national conference feeds take priority",
+        "Re-score when Phase 2 gate opens"
       ],
-      "cannibalizationNotes": "Safe — timeline/strategy intent. CTA to /contact."
+      "cannibalizationNotes": "Geo-safe when published \u2014 city required. Deferred until Phase 2."
+    },
+    {
+      "slug": "scottsdale-corporate-event-venues",
+      "layer": "geo",
+      "contentType": "authority",
+      "siteId": "scottsdale-az",
+      "proposedTitle": "Scottsdale Corporate Event Venues: Production Considerations",
+      "trendDirection": "published-monitor",
+      "opportunityScore": 50,
+      "signals": [
+        "Venue guides are authority assets (15% content mix target)",
+        "Scottsdale resort venues common in LCP market \u2014 local proof asset for Phase 2 geo batch",
+        "Venue guides are authority assets but geo creation deferred",
+        "Q4 resort season relevant when Phase 2 opens",
+        "Published 2026-10-01; authority asset live \u2014 monitor geo performance"
+      ],
+      "cannibalizationNotes": "Geo-safe \u2014 venue guide, not service head term. No unapproved client names."
     }
   ],
   "gaps": [
@@ -398,7 +461,7 @@
       "layer": null,
       "keyword": null,
       "targetUrl": null,
-      "description": "No GSC snapshot in content-registry/gsc-snapshot/. Cannot rank by impressions, position 8–30 opportunities, or high-impression/low-CTR pages.",
+      "description": "No GSC snapshot in content-registry/gsc-snapshot/. Cannot rank by impressions, position 8\u201330 opportunities, or high-impression/low-CTR pages.",
       "recommendedAction": "Export GSC queries + pages CSV to content-registry/gsc-snapshot/2026-08/ before the next monthly cadence.",
       "cannibalizationRisk": null
     },
@@ -475,7 +538,7 @@
       "keyword": null,
       "targetUrl": null,
       "description": "All 3 tier-1 head-service matrix pages (/feeds/av-production, /feeds/conference-production, /feeds/event-production) remain planned with nextAction create. Zero national head-service pages are live beyond the nationwide hub.",
-      "recommendedAction": "Create /feeds/av-production and /feeds/conference-production in Phase 1. Hold /feeds/event-production — hub owns 'event production company'.",
+      "recommendedAction": "Create /feeds/av-production and /feeds/conference-production in Phase 1. Hold /feeds/event-production \u2014 hub owns 'event production company'.",
       "cannibalizationRisk": "high"
     },
     {
@@ -496,7 +559,7 @@
       "layer": "geo",
       "keyword": null,
       "targetUrl": null,
-      "description": "66 geo matrix pages planned; only /phoenix-av-production is live. config.allowNewGeoSites is false — geo creation correctly deferred until Phase 2.",
+      "description": "66 geo matrix pages planned; only /phoenix-av-production is live. config.allowNewGeoSites is false \u2014 geo creation correctly deferred until Phase 2.",
       "recommendedAction": "Refresh /phoenix-av-production metadata now; defer city feed creation until Phase 2 gate opens.",
       "cannibalizationRisk": null
     },
@@ -519,7 +582,7 @@
       "keyword": null,
       "targetUrl": null,
       "description": "6 of 7 tier-2 core-service feeds remain planned (/feeds/event-lighting, /feeds/staging, /feeds/audio-systems, /feeds/projection-mapping, /feeds/scenic-design, /feeds/stage-design). Only /feeds/led-walls is live.",
-      "recommendedAction": "After conference-production head page, queue /feeds/event-lighting and /feeds/staging — live /services/lighting and /services/stage are supporting pages only.",
+      "recommendedAction": "After conference-production head page, queue /feeds/event-lighting and /feeds/staging \u2014 live /services/lighting and /services/stage are supporting pages only.",
       "cannibalizationRisk": "medium",
       "affectedUrls": [
         "/feeds/event-lighting",
@@ -549,7 +612,7 @@
       "keyword": null,
       "targetUrl": null,
       "description": "10 live navigation/utility pages intentionally lack keywords (/, /services, /events, /about, /contact, /digital-signage, /privacy, /terms, /blog, /work, /resources). Not SEO landing pages.",
-      "recommendedAction": "No action — by design. Gap tracking applies to service, event, blog, hub, geo, and authority types only.",
+      "recommendedAction": "No action \u2014 by design. Gap tracking applies to service, event, blog, hub, geo, and authority types only.",
       "cannibalizationRisk": null
     },
     {
@@ -569,7 +632,7 @@
       "id": "comp-serp-service-pages-win",
       "severity": "high",
       "keyword": null,
-      "summary": "Commercial head terms reward dedicated service pages with FAQ blocks, case-study proof, and strong CTAs — not blogs. Directories (EPD, DesignRush) occupy fixed slots; do not chase listicle rankings.",
+      "summary": "Commercial head terms reward dedicated service pages with FAQ blocks, case-study proof, and strong CTAs \u2014 not blogs. Directories (EPD, DesignRush) occupy fixed slots; do not chase listicle rankings.",
       "recommendedAction": "Refresh live /feeds/av-production, /feeds/event-production, /feeds/led-walls with competitor-style FAQ (in-house AV, multi-city, booking lead time) and case-study modules.",
       "source": "competitor-scan.json 2026-Q4"
     },
@@ -601,24 +664,12 @@
       "id": "comp-lcp-blog-cluster-advantage",
       "severity": "info",
       "keyword": null,
-      "summary": "Competitors lack planner-grade capture blogs (hybrid checklists, RF mic planning, breakout scaling). LCP blog cluster is a differentiation asset — interlink from service feeds once conference production ships.",
+      "summary": "Competitors lack planner-grade capture blogs (hybrid checklists, RF mic planning, breakout scaling). LCP blog cluster is a differentiation asset \u2014 interlink from service feeds once conference production ships.",
       "recommendedAction": "Continue capture/strategy cadence; use competitor audit to inform service-page FAQ, not duplicate blog topics.",
       "source": "competitor-scan.json 2026-Q4"
     }
   ],
   "priorityQueue": [
-    {
-      "rank": 2,
-      "url": "/feeds/conference-production",
-      "keyword": "conference production company",
-      "layer": "national",
-      "type": "service",
-      "pattern": "head-service",
-      "phase": 1,
-      "nextAction": "create",
-      "opportunityScore": 90,
-      "rationale": "Tier-1 head term; closes 'conference av production' TAM gap when paired with event-variant feed."
-    },
     {
       "rank": 1,
       "url": "/feeds/av-production",
@@ -630,6 +681,18 @@
       "nextAction": "create",
       "opportunityScore": 92,
       "rationale": "Tier-1 head term; no live page; no cannibalization conflict; keywordTAM gap for 'av production services' resolves here."
+    },
+    {
+      "rank": 2,
+      "url": "/feeds/conference-production",
+      "keyword": "conference production company",
+      "layer": "national",
+      "type": "service",
+      "pattern": "head-service",
+      "phase": 1,
+      "nextAction": "create",
+      "opportunityScore": 90,
+      "rationale": "Tier-1 head term; closes 'conference av production' TAM gap when paired with event-variant feed."
     },
     {
       "rank": 3,
@@ -644,6 +707,18 @@
       "rationale": "Core service head page; resolves 'led wall rental' TAM gap; live /services/led-walls remains supporting only."
     },
     {
+      "rank": 3,
+      "url": "/feeds/av-production-corporate-keynotes",
+      "keyword": "av production corporate keynotes",
+      "layer": "national",
+      "type": "service",
+      "pattern": "head-service-event",
+      "phase": 1,
+      "nextAction": "create",
+      "opportunityScore": 84,
+      "rationale": "Aligns with broadcast-keynote checklist queue and published keynote content cluster."
+    },
+    {
       "rank": 4,
       "url": "/feeds/av-production-corporate-conferences",
       "keyword": "av production corporate conferences",
@@ -654,6 +729,18 @@
       "nextAction": "create",
       "opportunityScore": 78,
       "rationale": "High-intent long tail; supports conference AV TAM gap without competing with head terms."
+    },
+    {
+      "rank": 5,
+      "url": "/feeds/staging",
+      "keyword": "corporate event staging",
+      "layer": "national",
+      "type": "service",
+      "pattern": "core-service",
+      "phase": 1,
+      "nextAction": "create",
+      "opportunityScore": 76,
+      "rationale": "Core service feed; live /services/stage supporting keyword assigned this scan."
     },
     {
       "rank": 5,
@@ -681,6 +768,19 @@
     },
     {
       "rank": 7,
+      "url": "/blog/governing-vendor-consolidation-for-event-technology",
+      "keyword": "event technology vendor consolidation",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "B",
+      "opportunityScore": 88,
+      "rationale": "New 2026-10 strategy topic; brief ready; procurement consolidation governance."
+    },
+    {
+      "rank": 7,
       "url": "/phoenix-av-production",
       "keyword": "event production phoenix",
       "layer": "geo",
@@ -690,6 +790,19 @@
       "nextAction": "keyword_refresh",
       "opportunityScore": 68,
       "rationale": "Only live geo page; keywordTAM target assigned; geo creation otherwise deferred."
+    },
+    {
+      "rank": 8,
+      "url": "/blog/streaming-backup-and-failover-for-corporate-livestreams",
+      "keyword": "corporate livestream backup failover",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "A",
+      "opportunityScore": 93,
+      "rationale": "Jan 2027 top trending capture \u2014 hybrid failover gap after keynote/hybrid cluster published."
     },
     {
       "rank": 8,
@@ -704,17 +817,17 @@
       "rationale": "Core service with live /services/lighting supporting page; no head-term conflict."
     },
     {
-      "rank": 11,
-      "url": "/blog/building-a-multi-year-event-production-playbook",
-      "keyword": "event production playbook",
+      "url": "/blog/hybrid-return-feed-for-remote-presenters",
+      "rank": 9,
+      "keyword": "remote presenter return feed",
       "layer": "national",
       "type": "blog",
       "pattern": null,
       "phase": 1,
       "nextAction": "create",
-      "track": "B",
+      "track": "A",
       "opportunityScore": 90,
-      "rationale": "Q4 budget-lock trending strategy topic; Track B executive playbook intent."
+      "rationale": "Q1 SKO and town-hall season \u2014 return-feed specs extend published hybrid cluster."
     },
     {
       "rank": 9,
@@ -724,73 +837,23 @@
       "type": "blog",
       "pattern": null,
       "phase": 1,
-      "nextAction": "create",
+      "nextAction": "faq_refresh",
       "track": "A",
-      "opportunityScore": 94,
-      "rationale": "Oct 2026 top trending capture topic — broadcast-grade keynote cluster; queued, brief pending."
+      "opportunityScore": 75,
+      "rationale": "Oct 2026 top trending capture topic \u2014 broadcast-grade keynote cluster; queued, brief pending. Published \u2014 Jan 2027 trending refresh shifts to faq_refresh and GSC monitor when export lands."
     },
     {
-      "rank": 4,
-      "url": "/blog/production-standards-for-board-and-investor-events",
-      "keyword": "board meeting event production standards",
+      "url": "/blog/procurement-timelines-for-flagship-events",
+      "rank": 10,
+      "keyword": "event production procurement timeline",
       "layer": "national",
       "type": "blog",
       "pattern": null,
       "phase": 1,
       "nextAction": "create",
       "track": "B",
-      "opportunityScore": 89,
-      "rationale": "New 2026-10 strategy topic; brief ready; board/investor governance tier."
-    },
-    {
-      "rank": 6,
-      "url": "/blog/streaming-backup-and-failover-for-corporate-livestreams",
-      "keyword": "corporate livestream backup failover",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "track": "A",
-      "opportunityScore": 87,
-      "rationale": "New 2026-10 capture topic; brief ready; hybrid failover gap."
-    },
-    {
-      "rank": 7,
-      "url": "/blog/governing-vendor-consolidation-for-event-technology",
-      "keyword": "event technology vendor consolidation",
-      "layer": "national",
-      "type": "blog",
-      "pattern": null,
-      "phase": 1,
-      "nextAction": "create",
-      "track": "B",
-      "opportunityScore": 88,
-      "rationale": "New 2026-10 strategy topic; brief ready; procurement consolidation governance."
-    },
-    {
-      "rank": 3,
-      "url": "/feeds/av-production-corporate-keynotes",
-      "keyword": "av production corporate keynotes",
-      "layer": "national",
-      "type": "service",
-      "pattern": "head-service-event",
-      "phase": 1,
-      "nextAction": "create",
-      "opportunityScore": 84,
-      "rationale": "Aligns with broadcast-keynote checklist queue and published keynote content cluster."
-    },
-    {
-      "rank": 5,
-      "url": "/feeds/staging",
-      "keyword": "corporate event staging",
-      "layer": "national",
-      "type": "service",
-      "pattern": "core-service",
-      "phase": 1,
-      "nextAction": "create",
-      "opportunityScore": 76,
-      "rationale": "Core service feed; live /services/stage supporting keyword assigned this scan."
+      "opportunityScore": 91,
+      "rationale": "Jan fiscal-year vendor lock window \u2014 Track B flagship procurement timelines."
     },
     {
       "rank": 10,
@@ -800,9 +863,9 @@
       "type": "blog",
       "pattern": null,
       "phase": 1,
-      "nextAction": "create",
-      "opportunityScore": 91,
-      "rationale": "Q4 RFP season trending capture; scope-split buyer pain; brief exists."
+      "nextAction": "faq_refresh",
+      "opportunityScore": 75,
+      "rationale": "Q4 RFP season trending capture; scope-split buyer pain; brief exists. Published \u2014 Jan 2027 trending refresh shifts to faq_refresh and GSC monitor when export lands."
     },
     {
       "rank": 10,
@@ -815,6 +878,32 @@
       "nextAction": "refresh",
       "opportunityScore": 65,
       "rationale": "Hub owns head term per keywordTAM; keyword assigned this scan. Quarterly refresh due."
+    },
+    {
+      "rank": 11,
+      "url": "/blog/production-standards-for-board-and-investor-events",
+      "keyword": "board meeting event production standards",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "create",
+      "track": "B",
+      "opportunityScore": 90,
+      "rationale": "Top unpublished strategy topic \u2014 board/investor governance tier; brief pending."
+    },
+    {
+      "rank": 11,
+      "url": "/blog/building-a-multi-year-event-production-playbook",
+      "keyword": "event production playbook",
+      "layer": "national",
+      "type": "blog",
+      "pattern": null,
+      "phase": 1,
+      "nextAction": "faq_refresh",
+      "track": "B",
+      "opportunityScore": 75,
+      "rationale": "Q4 budget-lock trending strategy topic; Track B executive playbook intent. Published \u2014 Jan 2027 trending refresh shifts to faq_refresh and GSC monitor when export lands."
     }
   ],
   "lastScanTask": "research.keyword_gap_scan",
@@ -838,7 +927,7 @@
     "plannedPages": 1111,
     "keywordTAMTerms": 6,
     "matrixRegistryAligned": true,
-    "liveBlogs": 30,
+    "liveBlogs": 49,
     "queuedCaptureTopics": 44,
     "queuedStrategyTopics": 20
   },
@@ -883,13 +972,13 @@
       "keyword": "av production company",
       "ownerUrl": "/feeds/av-production",
       "conflictUrl": "/phoenix-av-production",
-      "resolution": "National head term routes to /feeds/av-production. Phoenix page keeps geo modifier 'event production phoenix' — no overlap."
+      "resolution": "National head term routes to /feeds/av-production. Phoenix page keeps geo modifier 'event production phoenix' \u2014 no overlap."
     },
     {
       "keyword": "event production company",
       "ownerUrl": "/nationwide-event-production",
       "conflictUrl": "/feeds/event-production",
-      "resolution": "Hub owns head term per keywordTAM.json (keyword now assigned on hub). /feeds/event-production keeps 'corporate event production' — matrix alias, not competing H1."
+      "resolution": "Hub owns head term per keywordTAM.json (keyword now assigned on hub). /feeds/event-production keeps 'corporate event production' \u2014 matrix alias, not competing H1."
     },
     {
       "keyword": "led wall rental",
@@ -901,13 +990,13 @@
       "keyword": "av production company",
       "ownerUrl": "/feeds/av-production",
       "conflictUrl": "/phoenix-av-production",
-      "resolution": "National head term routes to /feeds/av-production (live). Phoenix page keeps geo modifier 'event production phoenix' — no overlap."
+      "resolution": "National head term routes to /feeds/av-production (live). Phoenix page keeps geo modifier 'event production phoenix' \u2014 no overlap."
     },
     {
       "keyword": "corporate event production in phoenix",
       "ownerUrl": "/phoenix-av-production",
       "conflictUrl": null,
-      "resolution": "Geo alias for Phoenix page — include in meta description alongside primary keyword 'event production phoenix'. Not a separate URL."
+      "resolution": "Geo alias for Phoenix page \u2014 include in meta description alongside primary keyword 'event production phoenix'. Not a separate URL."
     }
   ],
   "lastReplenishAt": "2026-10-01T20:00:00.000Z",
@@ -931,5 +1020,27 @@
       "governing-vendor-consolidation-for-event-technology"
     ]
   },
-  "lastTrendingTask": "research.trending_topics"
+  "lastTrendingTask": "research.trending_topics",
+  "lastMonthlyTrendsKey": "monthly-trends",
+  "trendingScanMeta": {
+    "taskType": "research.trending_topics",
+    "targetKey": "monthly-trends",
+    "scannedAt": "2027-01-01T18:00:00.000Z",
+    "liveBlogSlugsCounted": 49,
+    "topUnpublishedCapture": [
+      "streaming-backup-and-failover-for-corporate-livestreams",
+      "hybrid-return-feed-for-remote-presenters"
+    ],
+    "topUnpublishedStrategy": [
+      "procurement-timelines-for-flagship-events",
+      "production-standards-for-board-and-investor-events"
+    ],
+    "publishedSinceLastTrendingScan": [
+      "broadcast-keynote-production-checklist",
+      "house-av-vs-production-vendor-scope",
+      "union-labor-planning-for-corporate-events",
+      "scottsdale-corporate-event-venues"
+    ],
+    "gscNote": "GSC-weighted re-ranking still deferred \u2014 pending_export since 2026-08."
+  }
 }
